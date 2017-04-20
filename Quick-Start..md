@@ -2,8 +2,20 @@
 
 ### Options
 
-_______How do I change the prefix?_______ Well, simple, you do ```````~>opts prefix set <prefix>``````` and you'll be set! <a href="http://i.imgur.com/OIzCHnh.png">(Example of a query)</a>
+_______How do I change the prefix?_______ Well, simple, you do `~>opts prefix set <prefix>` and you'll be set! <a href="http://i.imgur.com/OIzCHnh.png">(Example of a query)</a>
 
-_______How do I set a nsfw channel?_______ Lewdie. You do that with ```````~>opts nsfw toggle```````, <a href="http://i.imgur.com/d8bLVzm.png">as follows.</a>
+_______How do I set a nsfw channel?_______ Lewdie. You do that with `~>opts nsfw toggle`, <a href="http://i.imgur.com/d8bLVzm.png">as follows.</a>
 
-_______Can I lock custom command creation to only admins/managers?_______ Yup. Just do ```````~>opts admincustom true```````, <a href="http://i.imgur.com/QxQHoKP.png">as follows.</a>
+_______Can I lock custom command creation to only admins/managers?_______ Yup. Just do `~>opts admincustom true`, <a href="http://i.imgur.com/QxQHoKP.png">as follows.</a>
+
+_______How about setting up a message for all the people who joins/leaves my server?_______ You can do that using `~>opts usermessage channel <channel name>` <a href="http://i.imgur.com/eLsc4Zy.png">like this</a> and then you can set the messages using `~>opts usermessage joinmessage <message>` and `~>opts usermessage leavemessage <message>` <a href="http://i.imgur.com/ipFEBzv.png">as follows</a>. Avaliable args are: 
+* $(event.user.mention) _Mentions the user who joined_
+* $(event.user.name) _Says the name of the person who joined/left_
+* $(event.guild.name) _Says the name of the server the person joined/left_
+* $(event.channel.mention) Mentions the channel the bot said that in_
+
+To disable this just do `~>opts usermessage resetdata`.
+
+_**What's all that with the birthday announcer?**_ Well. That works by announcing in the specified channel who is a year older in x day (when that day comes), you can enable it by doing `~>opts birthday enable <channel> <role>`, <a href="http://i.imgur.com/HGQMN9Q.png">like this</a>. It needs a role because in the birthday day the bot will assign the role to the person and then it will need the role to check if the person was already marked as birthday. Remember to follow the example. To disable this just do `~>opts birthday disable`
+
+_**Can this bot assign a role automatically when x user joins?**_ Yup she can. Just do `~>opts autorole set <role>`, <a href="http://i.imgur.com/koNFKk5.png">like this</a>. If it gives you a selection box just type the number of the role you want and click enter. To disable this just do `~>opts autorole unbind`.
