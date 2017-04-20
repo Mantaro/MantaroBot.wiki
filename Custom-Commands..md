@@ -40,5 +40,6 @@ There are a few things to consider, but let's start with the modifiers. You can 
 * image:"image url" `A large image which will show at the bottom.`
 * fields:[{name:"name of the first field", value:"value of the first field"}, {name:"name of the second field", value:"value of the second field", inline:false}] `Fields, they're a JSON array ([]) of values ({}) with modifiers in them. name and value speaks by themselves, inline is whether the field will join space with any other neighbor fields. You might wanna fiddle around with this to see what fits you better.`
 * color:"color name" `What color should display on it. You can use hex values on it too. For example color:"red" or color:"0xff69b4"`
+* footer:"footer" `The thing it says at the very bottom.`
 
-A example of a finished one can be seen <a href="">here</a>
+A example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>
