@@ -42,4 +42,6 @@ There are a few things to consider, but let's start with the modifiers. You can 
 * color:"color name" `What color should display on it. You can use hex values on it too. For example color:"red" or color:"0xff69b4"`
 * footer:"footer" `The thing it says at the very bottom.`
 
+To use them you need to first separate them with commas, a example being `embed:title:"hello",description:"wew"`
+
 A example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>
