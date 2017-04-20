@@ -32,9 +32,13 @@ To create a command with those modifiers just create a command and use those. (<
 ### Let's go to the final level. Embedded commands.
 To be honest, you can make a lot of things with this command, but since this is an tutorial, I'll explain what each variable does before starting. To use this mode, start your command response with `embed:`
 
-There are a few things to consider, but let's start with the modifiers.
+There are a few things to consider, but let's start with the modifiers. You can reference where each of those go <a href="http://imgur.com/aQEWvtG">here</a>. As a note, you don't have to use all of those, only the ones you need
+
 * title:"title" `The title of the embed.`
-* 
-* 
-* 
-* 
+* description:"description" `The description of the embed.`
+* thumbnail:"image url" `The image that shows on the side.`
+* image:"image url" `A large image which will show at the bottom.`
+* fields:[{name:"name of the first field", value:"value of the first field"}, {name:"name of the second field", value:"value of the second field", inline:false}] `Fields, they're a JSON array ([]) of values ({}) with modifiers in them. name and value speaks by themselves, inline is whether the field will join space with any other neighbor fields. You might wanna fiddle around with this to see what fits you better.`
+* color:"color name" `What color should display on it. You can use hex values on it too. For example color:"red" or color:"0xff69b4"`
+
+A example of a finished one can be seen <a href="">here</a>
