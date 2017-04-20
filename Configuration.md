@@ -20,6 +20,9 @@ _**What's all that with the birthday announcer?**_ Well. That works by announcin
 
 _**Can this bot assign a role automatically when x user joins?**_ Yup she can. Just do `~>opts autorole set <role>`, <a href="http://i.imgur.com/koNFKk5.png">like this</a>. If it gives you a selection box just type the number of the role you want and click enter. To disable this just do `~>opts autorole unbind`.
 
-_**Can I disable commands?**_ Yes you can, tho I wouldn't know why you would want to have less features! Never the less, just do `~>opts server command disallow <command name>` <a href="http://i.imgur.com/amdL6VW.png">like this</a>. To enable the command, following the example you'd have to do `~>opts server command allow about`. Replace about with the command you want to re-enable. (<a href="http://i.imgur.com/isEvyce.png">Example</a>)
+_**Can I disable commands?**_ Yes you can, tho I wouldn't know why you would want to have less features! Nevertheless, just do `~>opts server command disallow <command name>` <a href="http://i.imgur.com/amdL6VW.png">like this</a>. To enable the command, following the example you'd have to do `~>opts server command allow about`. Replace about with the command you want to re-enable. (<a href="http://i.imgur.com/isEvyce.png">Example</a>)
 
 You can also disable channels from completely listening to command doing `~>opts server channel disallow <channel name>` <a href="http://i.imgur.com/Rn6sdXQ.png">like this</a>. Doing the same but with `allow` instead of disallow will revert this.
+
+
+More in the next section, _FAQ_
