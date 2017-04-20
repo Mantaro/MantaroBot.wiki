@@ -12,6 +12,11 @@ Let's say you want a command that posts an image. Well, that's actually easy too
 
 To see what are the contents of a command just do `~>custom raw` <a href="http://i.imgur.com/76Ro4Nh.png">like this</a>  and it will show the exact content you put for the ~~magic~~ command to work.
 
+### Wanna add a playlist to a custom command?
+Yup you can. Just use `~>custom add <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. Actually, it can even be a single song if you want.
+
+A example can be found <a href="http://i.imgur.com/iHyQ4Ix.png">here</a> and <a href="http://i.imgur.com/Ldli4Ad.png">the command in action.</a>
+
 ### Wanna jump even higher?
 Custom commands support what's called *modifiers*, which are a set of predeterminated custom command actions which might make your commands *spicier* and better. 
 A list of those can be found in https://hastebin.com/xolijewitu.http, so here we will see examples on how they work.
