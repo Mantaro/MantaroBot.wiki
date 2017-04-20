@@ -49,4 +49,4 @@ There are a few things to consider, but let's start with the modifiers. You can 
 
 To use them you need to first separate them with commas, a example being `embed:title:"hello",description:"wew"`
 
-A example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>
+A example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>. Yes, you can also use <a href="http://i.imgur.com/mtJEc7F.png">modifiers</a> in them.
