@@ -10,6 +10,8 @@ To add multiple replies to it just create a command with replies separated with 
 ### Let's jump a little bit higher.
 Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom add <name> imgembed:<image>` <a href="http://i.imgur.com/QOlznhA.png">like this (easy, huh?)</a>.
 
+**Note:** Also works with `img:`.
+
 To see what are the contents of a command just do `~>custom raw` <a href="http://i.imgur.com/76Ro4Nh.png">like this</a>  and it will show the exact content you put for the ~~magic~~ command to work.
 
 ### Wanna add a playlist to a custom command?
@@ -33,6 +35,12 @@ The most useful ones are:
 _Basically, you can use those in any form of command._
 
 To create a command with those modifiers just create a command and use those. (<a href="http://i.imgur.com/ygRHxMR.png">Example</a>). Works with multiple responses too.
+
+### Automating autorole (aka automating ~>iam and ~>iamnot)
+Yes you can. Though, you'd have to add it to the ~>iam and ~>iamnot list. (With `~>opts autoroles add <name> <role name>`)
+To make this work you need to make a command like `~>custom add iam:<name>`. <a href="http://i.imgur.com/lbfZMzj.png">Just like in this example!</a>. `iamnot:` works in the same way, but removes the role.
+
+**The role has to be in the ~>iam list page.**
 
 ### Let's go to the final level. Embedded commands.
 To be honest, you can make a lot of things with this command, but since this is an tutorial, I'll explain what each variable does before starting. To use this mode, start your command response with `embed:`
