@@ -1,6 +1,6 @@
 **1- The bot isn't working??? pls fix**
 
-_R: Check channel permissions. If the bot works here do ~>shardinfo and if any shard shows L: > 00:00 (for example L:02:45) it means it's dead, only in that case ping us. Otherwise check permissions in channel._
+_R: Check channel permissions. If the bot works on the support guild do ~>shardinfo and if any shard shows L: > 00:00 (for example L:02:45) it means it's dead, only in that case ping us. Otherwise check permissions in channel._
 
 _Reminder: *Channel permissions > server permissions*_
 
