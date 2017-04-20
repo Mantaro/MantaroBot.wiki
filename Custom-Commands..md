@@ -3,7 +3,7 @@
 **The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
 
 ### Simple command example:
-Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom add <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (Also they support markdown, so you can send bold, cursive and striked, messages if you want)
+Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom add <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (Also they support markdown, so you can send bold, cursive and striked messages if you want)
 
 To add multiple replies to it just create a command with replies separated with `;`, <a href="http://i.imgur.com/91L8gOm.png">like this</a>.
 
@@ -14,4 +14,27 @@ To see what are the contents of a command just do `~>custom raw` <a href="http:/
 
 ### Wanna jump even higher?
 Custom commands support what's called *modifiers*, which are a set of predeterminated custom command actions which might make your commands *spicier* and better. 
-A list of those can be found 
+A list of those can be found in https://hastebin.com/xolijewitu.http, so here we will see examples on how they work.
+The most useful ones are:
+* $(event.author.mention) `Mentions the person who executed the command.`
+* $(event.me.mention) `Mentions mantaro.`
+* $(event.message.raw) `Basically you can use this to make a ~>say command. Repeats what's after the command.`
+* $(event.channel.mention) `Mentions the channel the command was executed on.`
+* $(event.channel.topic) `Says the channel topic.`
+* $(event.guild.name) `The name of your server.`
+* $(event.guild.owner.name) `The server owner's name.`
+* $(event.guild.region) `The server region.`
+
+_Basically, you can use those in any form of command._
+
+To create a command with those modifiers just create a command and use those. (<a href="http://i.imgur.com/ygRHxMR.png">Example</a>). Works with multiple responses too.
+
+### Let's go to the final level. Embedded commands.
+To be honest, you can make a lot of things with this command, but since this is an tutorial, I'll explain what each variable does before starting. To use this mode, start your command response with `embed:`
+
+There are a few things to consider, but let's start with the modifiers.
+* title:"title" `The title of the embed.`
+* 
+* 
+* 
+* 
