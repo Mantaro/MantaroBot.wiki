@@ -24,5 +24,8 @@ _**Can I disable commands?**_ Yes you can, tho I wouldn't know why you would wan
 
 You can also disable channels from completely listening to command doing `~>opts server channel disallow <channel name>` <a href="http://i.imgur.com/Rn6sdXQ.png">like this</a>. Doing the same but with `allow` instead of disallow will revert this.
 
+_**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log channel name>` <a href="http://i.imgur.com/dF7b0R8.png">like this.</a> You're good to go! To disable them just do `~>opts logs disable`
+
+_**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it will tell you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`)
 
 More in the next section, _FAQ_
