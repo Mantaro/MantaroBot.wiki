@@ -28,4 +28,6 @@ _**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log 
 
 _**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it will tell you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`)
 
+_**Can I exclude a channel from logs?**_ Yup. You just do `~>opts logs exclude <name>` <a href="http://i.imgur.com/bQVmM48.png">like this.</a> Also, you can use `~>opts logs exclude remove <name>`<a href="http://i.imgur.com/1CQqVrU.png">like this.</a> To clear all of them just do `~>opts logs exclude clear`
+
 More in the next section, _FAQ_
