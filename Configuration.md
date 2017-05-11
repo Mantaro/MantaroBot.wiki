@@ -32,4 +32,7 @@ _**Can I exclude a channel from logs?**_ Yup. You just do `~>opts logs exclude <
 
 _**How do I add autoroles to ~>iam?**_ You do `~>opts autoroles add <name to show> <name of the role>` <a href="http://i.imgur.com/Vr7JsUw.png">like this.</a>. That's it, now it should show in `~>iam list` and be auto-assignable. To remove it just do `~>opts autoroles remove <name>`
 
+_**My game isn't getting timeout'd!**_ Just do `~>opts lobby reset` as described in <a href="https://github.com/Mantaro/MantaroBot/issues/19
+">Issue #19</a>.
+
 More in the next section, _FAQ_
