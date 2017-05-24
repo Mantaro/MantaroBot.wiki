@@ -57,27 +57,27 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>action <bleach/facedesk/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating. Example: `~>action facedesk`
 
-`~>bite <@mention>: Bite someone on the server. Example: `~>bite @Kodehawa#3457`
+`~>bite <@mention>: Bite someone on the server.` **Example:** `~>bite @Kodehawa#3457`
 
-`~>bloodsuck <@mention>: Suck someones blood on the server. Example: `~>bloodsuck @Kodehawa#3457`
+`~>bloodsuck <@mention>: Suck someones blood on the server.` **Example:** `~>bloodsuck @Kodehawa#3457`
 
-`~>kiss <@mention>: Kiss someone on the server. Example: `~>kiss @Kodehawa#3457`
+`~>kiss <@mention>: Kiss someone on the server.` **Example:** `~>kiss @Kodehawa#3457`
 
-`~>hug <@mention>: Hug someone on the server. Example: `~>hug @Kodehawa#3457`
+`~>hug <@mention>: Hug someone on the server.` **Example:** `~>hug @Kodehawa#3457`
 
-`~>pat <@mention>: Pat someone on the server. Example: `~>pat @Kodehawa#3457`
+`~>pat <@mention>: Pat someone on the server.` **Example:** `~>pat @Kodehawa#3457`
 
-`~>poke <@mention>: Poke someone on the server. Example: `~>poke @Kodehawa#3457`
+`~>poke <@mention>: Poke someone on the server.` **Example:** `~>poke @Kodehawa#3457`
 
-`~>slap <@mention>: Slap someone on the server. Example: `~>slap @Kodehawa#3457`
+`~>slap <@mention>: Slap someone on the server.` **Example:** `~>slap @Kodehawa#3457`
 
-`~>tickle <@mention>: Tickle someone on the server. Example: `~>tickle @Kodehawa#3457`
+`~>tickle <@mention>: Tickle someone on the server.` **Example:** `~>tickle @Kodehawa#3457`
 
-`~>highfive <@mention>: Highfive someone on the server. Example: `~>highfive @Kodehawa#3457`
+`~>highfive <@mention>: Highfive someone on the server.` **Example:** `~>highfive @Kodehawa#3457`
 
-`~>lewd {@mention}: Call something or someone lewd. Example: `~>lewd or ~>lewd @Kodehawa#3457`
+`~>lewd {@mention}: Call something or someone lewd.` **Example:** `~>lewd` or `~>lewd @Kodehawa#3457`
 
-`~>meow {@mention}: Meow at something or someone. Example: `~>meow or ~>meow @Kodehawa#3457`
+`~>meow {@mention}: Meow at something or someone. **Example:** `~>meow` or `~>meow @Kodehawa#3457`
 
 `~>greet`: Send a greeting on a random langauge.
 
