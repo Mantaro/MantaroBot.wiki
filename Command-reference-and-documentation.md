@@ -75,9 +75,9 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>highfive <@mention>: Highfive someone on the server. Example: `~>highfive @Kodehawa#3457`
 
-`~>lewd {@mention}: Call something or someone lewd. Exmaple: `~>lewd` or `~>lewd @Kodehawa#3457`
+`~>lewd {@mention}: Call something or someone lewd. Example: `~>lewd or ~>lewd @Kodehawa#3457`
 
-`~>meow {@mention}: Meow at something or someone. Exmaple: `~>meow` or `~>meow @Kodehawa#3457`
+`~>meow {@mention}: Meow at something or someone. Example: `~>meow or ~>meow @Kodehawa#3457`
 
 `~>greet`: Send a greeting on a random langauge.
 
