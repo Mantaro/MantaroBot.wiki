@@ -90,13 +90,13 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
 
-Example 1: `~>gamble all` Gamble all your credits at once.
+*Example 1:* `~>gamble all` Gamble all your credits at once.
 
-Example 2: `~>gamble half` Gamble half of your credits at once.
+*Example 2:* `~>gamble half` Gamble half of your credits at once.
 
-Example 3: `~>gamble quarter` Gamble 1/4 of your credits at once.
+*Example 3:* `~>gamble quarter` Gamble 1/4 of your credits at once.
 
-Example 4: `~>gamble 30` Gamble 30 credits at once.
+*Example 4:* `~>gamble 30` Gamble 30 credits at once.
 
 `~>inventory`: Shows your current inventory and item stats.
 
@@ -104,17 +104,17 @@ Example 4: `~>gamble 30` Gamble 30 credits at once.
 
 `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
 
-Example 1: `~>market` will return with a list of all items and their buy and sell prices.
+*Example 1:* `~>market` will return with a list of all items and their buy and sell prices.
 
-Example 2: `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
+*Example 2:* `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
 
-Example 3: `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
+*Example 3:* `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
 
-Example 4: `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
+*Example 4:* `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
 
-Example 5: `~>market sell all Diamond` will sell all your items.
+*Example 5:* `~>market sell all Diamond` will sell all your items.
 
-Example 6: `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
+*Example 6:* `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
 
 
 `~>profile {@mention}`: Look at your own or the person's mentioned profile. 
