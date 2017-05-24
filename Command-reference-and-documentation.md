@@ -89,9 +89,13 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 `~>daily {@mention}`: Claim your Daily credits. You can only claim them every 24 hours. Mentioning someone will give your daily credits to them instead.
 
 `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
-Exmaple 1: `~>gamble all` Gamble all your credits at once.
-Exmaple 2: `~>gamble half` Gamble half of your credits at once.
-Exmaple 3: `~>gamble quarter` Gamble 1/4 of your credits at once.
+
+Example 1: `~>gamble all` Gamble all your credits at once.
+
+Example 2: `~>gamble half` Gamble half of your credits at once.
+
+Example 3: `~>gamble quarter` Gamble 1/4 of your credits at once.
+
 Example 4: `~>gamble 30` Gamble 30 credits at once.
 
 `~>inventory`: Shows your current inventory and item stats.
@@ -99,16 +103,30 @@ Example 4: `~>gamble 30` Gamble 30 credits at once.
 `~>loot`: Loot the chat for possible credits and items. (Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.)
 
 `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
+
 Example 1: `~>market` will return with a list of all items and their buy and sell prices.
+
 Example 2: `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
+
 Example 3: `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
+
 Example 4: `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
+
 Example 5: `~>market sell all Diamond` will sell all your items.
+
 Example 6: `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
 
-`~>profile {@mention}`: Look at your own or the person's mentioned profile. Example: `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
-`~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.) Example: `~>profile description set Hi` will set your description to "Hi"
+
+`~>profile {@mention}`: Look at your own or the person's mentioned profile. 
+
+Example: `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
+
+`~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
+
+ Example: `~>profile description set Hi` will set your description to "Hi"
+
 `~>profile timezone <location or timezone>`: Set your profiles time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+
 
 `~>rep <@metnion>`: Give someone Reputation. Exmaple `~>rep @Kodehawa#3457`
 
@@ -124,18 +142,29 @@ Example 6: `~>market sell all calculate` will return with the amount of credits 
 **Game Commands**
 
 `~>game <pokemon/character> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
+
 Example 1: `~>game pokemon` will start a guess the pokemon game with only you.
+
 Example 2: `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
+
 Example 3: `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
 
+
 `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
+
 Example 1: `~>osustats user xasuma` will return the player stats of xasuma.
+
 Example 2: `~>osustats recent xasuma` will return the most recent song stats of xasuma.
+
 Example 2: `~>osustats best xasuma` will return the best song stats of xasuma.
 
+
 `~>trivia {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
+
 Example 1: `~>trivia` will start a trivia game with only you.
+
 Example 2: `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
+
 Example 3: `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
 
 
@@ -170,16 +199,24 @@ Example 3: `~>trivia @Members` will start a trivia game with you and everyone in
 
 `~>coinflip <flip ammount>`: Flip the coin once or multiple times.
 
+
 `~>marry <@mention>`: Marry someone also shows on your profile. Example: `~>marry @Kodehawa#3457`
+
 `~>marry divorce`: Attend the single life again.
+
 
 `~>ratewaifu <text>`: Rate your waifu from 0-100. Example: `~>ratewaifu Trump`
 
 `~>roll {-amount <amount>} {-size <dice size}`: Roll the dice. 
+
 Example 1: `~>roll` will roll the dice once with a max value of 6.
+
 Example 2: `~>roll -amount 2` will roll the dice twice with a max value of 6.
+
 Example 3: `~>roll -size 2` will roll the dice once with a max value of 2.
+
 Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value of 2.
+
 
 
 **Moderation Commands** 
@@ -203,8 +240,11 @@ Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value 
 **Info commands**
 
 `~>about`: Get Mantaros information.
+
 `~>about credits`: See who contributed to Mantaro
+
 `~>about patreon`: See who is supporting Manataro via Patreon
+
 
 `~>avatar {@mention}`: Grab your own avatar or the metioned person's avatar.
 
@@ -226,18 +266,27 @@ Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value 
 **Utillity Commands**
 
 `~>birthday <date/remove/month>`: Set/Remove your own birthday or show these months birthdays.
+
 Example 1: `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
+
 Example 2: `~>birthday remove` will remove your current birthday.
+
 Example 3: `~>birthday month` will show all birthdays of the current month of the server you are on.
+
+
 
 `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`: Chooses randomly between multiple options.
 
+
 `~>custom add <name> <response>`: Create a custom command for further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
-`~>custom make <name>`: Easier way of making a custom command you'll be guided.
+
 `~>custom <remove|rm> <name>`: Removes a custom command
+
 `~>custom import <search>`: Imports a custom command by its name from another guild.
+
 `~>custom <list|ls>`: Shows all custom commands for this guild. 
  
+
 `~>dictonary <word>`: Searches for the meaning of the word specified.
 
 `~>google <search term>`: Search google for something. Will return 4 results.
@@ -262,12 +311,18 @@ Example 3: `~>birthday month` will show all birthdays of the current month of th
 `~>iamnot`: Removes a self-asignable role from you.
 
 `~>misc reverse <text>`: Reverses the text you specified.
+
 `~>misc noble`: Response with a random Lost Pause quote.
+
 `~>misc rndcolor`: Prints you a random hex color.
 
+
 `~>quote addfrom <phrase>`: Quote something someone said and save it to the guild. Example: `~>quote addfrom 3` will quote and save the last message containing 3.
+
 `~>quote removefrom <phrase>`: Remove a saved quote from the guild. Example: `~>quote removefrom 3` will remove the closest save quote containing 3.
 `~>quote readfrom <phrase>`: Print a saved quote using search terms.
+
 `~>quote random`: Prints a random saved quote.
+
 
 `~>randomfact`: Send a random fact. Duh.
