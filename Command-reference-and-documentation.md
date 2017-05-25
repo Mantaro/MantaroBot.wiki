@@ -83,9 +83,8 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
     * **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
     * **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
     * **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
-    * **Example 4:** `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
-    * **Example 5:** `~>market sell all Diamond` will sell all your items.
-    * **Example 6:** `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
+    * **Example 4:** `~>market sell all Diamond` will sell all your items.
+    * **Example 5:** `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
 6. `~>profile {@mention}`: Look at your own or the person's mentioned profile. 
     * **Example:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
 7. `~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
