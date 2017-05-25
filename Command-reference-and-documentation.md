@@ -206,7 +206,7 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 7. `~>quote addfrom <phrase>`: Quote something someone said and save it to the guild. 
     * **Example:** `~>quote addfrom 3` will quote and save the last message containing 3.
 8. `~>quote removefrom <phrase>`: Remove a saved quote from the guild. 
-    * **Example:** `~>quote removefrom 3` will remove the closest save quote containing 3.
+    * **Example:** `~>quote removefrom 3` will remove the closest saved quote containing 3.
 9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
 10. `~>quote random`: Prints a random saved quote.
 11. `~>randomfact`: Send a random fact. Duh.
