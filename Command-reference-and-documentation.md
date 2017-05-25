@@ -17,20 +17,20 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 3. `~>np`: Displays the song that is currenly playing with timestamps.
 4. `~>pause`: Pauses the music Player.
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
-  * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-  * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
-  * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically the given soundcloud song.
-  * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+    * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
+    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+    * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically the given soundcloud song.
+    * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
 6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue.
-  * **Example 1:** `~>queue` will return with page 1 of the current song queue.
-  * **Example 2:** `~>queue 2` will return with page 2 of the current queue.
-  * **Example 3:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
+    * **Example 1:** `~>queue` will return with page 1 of the current song queue.
+    * **Example 2:** `~>queue 2` will return with page 2 of the current queue.
+    * **Example 3:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
 7. `~>removetrack <tracknumber/trackrange/first/next/last>`: Removes given track(s) from the queue.
-  * **Example 1:** `~>removetrack first` will remove the first track in the queue.
-  * **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
-  * **Example 3:** `~>removetrack last` will remove the last track from the queue.
-  * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
-  * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
+    * **Example 1:** `~>removetrack first` will remove the first track in the queue.
+    * **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
+    * **Example 3:** `~>removetrack last` will remove the last track from the queue.
+    * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
+    * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
 8. `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
 9. `~>rewind <seconds>`: Will rewind the song back by the time given in seconds.
 10. `~>skipahead <seconds>`: Will skip the song forward by the time given in seconds.
