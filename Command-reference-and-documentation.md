@@ -21,22 +21,22 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 `~>pause`: Pauses the music Player.
 
 `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
-Example 1: `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-Example 2: `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
-Example 3: `~>play https://soundcloud.com/interpret/songname` will automatically the given soundcloud song.
-Example 4: `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+* Example 1: `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
+* Example 2: `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+* Example 3: `~>play https://soundcloud.com/interpret/songname` will automatically the given soundcloud song.
+* Example 4: `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
 
 `~>queue {page number/clear}`: Displays the current queue or clears the full queue.
-Example 1: `~>queue` will return with page 1 of the current song queue.
-Example 2: `~>queue 2` will return with page 2 of the current queue.
-Example 3: `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
+* Example 1: `~>queue` will return with page 1 of the current song queue.
+* Example 2: `~>queue 2` will return with page 2 of the current queue.
+* Example 3: `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
 
 `~>removetrack <tracknumber/trackrange/first/next/last>`: Removes given track(s) from the queue.
-Example 1: `~>removetrack first` will remove the first track in the queue.
-Example 2: `~>removetrack next` will remove the upcoming track from the queue.
-Example 3: `~>removetrack last` will remove the last track from the queue.
-Exmaple 4: `~>removetrack 2` will remove track 2 from the queue.
-Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
+* Example 1: `~>removetrack first` will remove the first track in the queue.
+* Example 2: `~>removetrack next` will remove the upcoming track from the queue.
+* Example 3: `~>removetrack last` will remove the last track from the queue.
+* Example 4: `~>removetrack 2` will remove track 2 from the queue.
+* Example 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
 
@@ -90,13 +90,10 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
 
-*Example 1:* `~>gamble all` Gamble all your credits at once.
-
-*Example 2:* `~>gamble half` Gamble half of your credits at once.
-
-*Example 3:* `~>gamble quarter` Gamble 1/4 of your credits at once.
-
-*Example 4:* `~>gamble 30` Gamble 30 credits at once.
+* *Example 1:* `~>gamble all` Gamble all your credits at once.
+* *Example 2:* `~>gamble half` Gamble half of your credits at once.
+* *Example 3:* `~>gamble quarter` Gamble 1/4 of your credits at once.
+* *Example 4:* `~>gamble 30` Gamble 30 credits at once.
 
 `~>inventory`: Shows your current inventory and item stats.
 
@@ -104,17 +101,12 @@ Exmaple 5: `~>removetack 1-10` will remove track 1-10 from the queue.
 
 `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
 
-*Example 1:* `~>market` will return with a list of all items and their buy and sell prices.
-
-*Example 2:* `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
-
-*Example 3:* `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
-
-*Example 4:* `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
-
-*Example 5:* `~>market sell all Diamond` will sell all your items.
-
-*Example 6:* `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
+* *Example 1:* `~>market` will return with a list of all items and their buy and sell prices.
+* *Example 2:* `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
+* *Example 3:* `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
+* *Example 4:* `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
+* *Example 5:* `~>market sell all Diamond` will sell all your items.
+* *Example 6:* `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
 
 
 `~>profile {@mention}`: Look at your own or the person's mentioned profile. 
@@ -142,31 +134,21 @@ Example: `~>profile` will return your own profile and `~>profile @Kodehawa#3457`
 **Game Commands**
 
 `~>game <pokemon/character> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
-
-Example 1: `~>game pokemon` will start a guess the pokemon game with only you.
-
-Example 2: `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
-
-Example 3: `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
+* Example 1: `~>game pokemon` will start a guess the pokemon game with only you.
+* Example 2: `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
+* Example 3: `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
 
 
 `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
-
-Example 1: `~>osustats user xasuma` will return the player stats of xasuma.
-
-Example 2: `~>osustats recent xasuma` will return the most recent song stats of xasuma.
-
-Example 2: `~>osustats best xasuma` will return the best song stats of xasuma.
+* Example 1: `~>osustats user xasuma` will return the player stats of xasuma.
+* Example 2: `~>osustats recent xasuma` will return the most recent song stats of xasuma.
+* Example 2: `~>osustats best xasuma` will return the best song stats of xasuma.
 
 
 `~>trivia {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
-
-Example 1: `~>trivia` will start a trivia game with only you.
-
-Example 2: `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
-
-Example 3: `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
-
+* Example 1: `~>trivia` will start a trivia game with only you.
+* Example 2: `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
+* Example 3: `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
 
 **Image Commands**
 
@@ -209,13 +191,10 @@ Example 3: `~>trivia @Members` will start a trivia game with you and everyone in
 
 `~>roll {-amount <amount>} {-size <dice size}`: Roll the dice. 
 
-Example 1: `~>roll` will roll the dice once with a max value of 6.
-
-Example 2: `~>roll -amount 2` will roll the dice twice with a max value of 6.
-
-Example 3: `~>roll -size 2` will roll the dice once with a max value of 2.
-
-Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value of 2.
+* Example 1: `~>roll` will roll the dice once with a max value of 6.
+* Example 2: `~>roll -amount 2` will roll the dice twice with a max value of 6.
+* Example 3: `~>roll -size 2` will roll the dice once with a max value of 2.
+* Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value of 2.
 
 
 
@@ -266,12 +245,9 @@ Example 4: `~>roll -amount 2 -size 2` will roll the dice twice with a max value 
 **Utillity Commands**
 
 `~>birthday <date/remove/month>`: Set/Remove your own birthday or show these months birthdays.
-
-Example 1: `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
-
-Example 2: `~>birthday remove` will remove your current birthday.
-
-Example 3: `~>birthday month` will show all birthdays of the current month of the server you are on.
+* Example 1: `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
+* Example 2: `~>birthday remove` will remove your current birthday.
+* Example 3: `~>birthday month` will show all birthdays of the current month of the server you are on.
 
 
 
