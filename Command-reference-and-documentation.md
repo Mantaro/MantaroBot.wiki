@@ -90,10 +90,10 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 
 `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
 
-* *Example 1:* `~>gamble all` Gamble all your credits at once.
-* *Example 2:* `~>gamble half` Gamble half of your credits at once.
-* *Example 3:* `~>gamble quarter` Gamble 1/4 of your credits at once.
-* *Example 4:* `~>gamble 30` Gamble 30 credits at once.
+* **Example 1:** `~>gamble all` Gamble all your credits at once.
+* **Example 2:** `~>gamble half` Gamble half of your credits at once.
+* **Example 3:** `~>gamble quarter` Gamble 1/4 of your credits at once.
+* **Example 4:** `~>gamble 30` Gamble 30 credits at once.
 
 `~>inventory`: Shows your current inventory and item stats.
 
@@ -101,12 +101,12 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 
 `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
 
-* *Example 1:* `~>market` will return with a list of all items and their buy and sell prices.
-* *Example 2:* `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
-* *Example 3:* `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
-* *Example 4:* `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
-* *Example 5:* `~>market sell all Diamond` will sell all your items.
-* *Example 6:* `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
+* **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
+* **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
+* **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
+* **Example 4:** `~>market sell 2 Diamond calculate` will return with the amount of credits you gain for selling 2 Diamonds.
+* **Example 5:** `~>market sell all Diamond` will sell all your items.
+* **Example 6:** `~>market sell all calculate` will return with the amount of credits you gain for selling all your items.
 
 
 `~>profile {@mention}`: Look at your own or the person's mentioned profile. 
@@ -134,21 +134,21 @@ Example: `~>profile` will return your own profile and `~>profile @Kodehawa#3457`
 **Game Commands**
 
 `~>game <pokemon/character> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
-* Example 1: `~>game pokemon` will start a guess the pokemon game with only you.
-* Example 2: `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
-* Example 3: `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
+* **Example 1:** `~>game pokemon` will start a guess the pokemon game with only you.
+* **Example 2:** `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
+* **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
 
 
 `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
-* Example 1: `~>osustats user xasuma` will return the player stats of xasuma.
-* Example 2: `~>osustats recent xasuma` will return the most recent song stats of xasuma.
-* Example 2: `~>osustats best xasuma` will return the best song stats of xasuma.
+* **Example 1:** `~>osustats user xasuma` will return the player stats of xasuma.
+* **Example 2:** `~>osustats recent xasuma` will return the most recent song stats of xasuma.
+* **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
 
 
 `~>trivia {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
-* Example 1: `~>trivia` will start a trivia game with only you.
-* Example 2: `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
-* Example 3: `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
+* **Example 1:** `~>trivia` will start a trivia game with only you.
+* **Example 2:** `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
+* **Example 3:** `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
 
 **Image Commands**
 
