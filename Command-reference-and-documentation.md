@@ -93,7 +93,7 @@ Permissions:
     * **Example:** `~>profile description set Hi` will set your description to "Hi"
 8. `~>profile timezone <location or timezone>`: Set your profiles time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 9. `~>rep <@metnion>`: Give someone Reputation. Exmaple `~>rep @Kodehawa#3457`
-10. `~>richest`: Shows the globably richest people.
+10. `~>richest`: Shows the globally richest people.
 11. `~>transfer <@mention> <amount>`: Transfer someone money. Exmaple: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 12. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of you items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 13. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
