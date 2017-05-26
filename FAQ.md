@@ -1,6 +1,6 @@
 **1- The bot isn't working??? pls fix**
 
-_R: Check channel permissions. If the bot works on the support guild do ~>shardinfo and if any shard shows L: > 00:00 (for example L:02:45) it means it's dead, only in that case ping us. Otherwise check permissions in channel._
+_R: Check channel permissions. If the bot works on the support guild do ~>shardinfo and if any shard shows L: >10000ms it means it's dead, only in that case ping us. Otherwise check permissions in channel._
 
 _Reminder: *Channel permissions > server permissions*_
 
@@ -23,3 +23,7 @@ _R: Ask nicely and we will reply as soon as possible._
 **6.- What do I need to get level x?**
 
 _R: Apply the formula as follows: desiredlevel - 1 * log10(desiredlevel - 1) * 1000_
+
+**7.- Does kicking and readding the bot reset opts setting?**
+
+_R: Opts settings are stored and won't be reset if you happen to kick and readd the bot.
