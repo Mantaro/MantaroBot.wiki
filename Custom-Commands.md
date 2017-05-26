@@ -3,24 +3,24 @@
 **The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
 
 ### Simple command example:
-Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom add <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (Also they support markdown, so you can send bold, cursive and striked messages if you want)
+Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom add <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
 
-To add multiple replies to it just create a command with replies separated with `;`, <a href="http://i.imgur.com/91L8gOm.png">like this</a>.
+To add multiple replies to it just create a command with replies separated by `;`, <a href="http://i.imgur.com/91L8gOm.png">like this</a>.
 
 ### Let's jump a little bit higher.
 Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom add <name> imgembed:<image>` <a href="http://i.imgur.com/QOlznhA.png">like this (easy, huh?)</a>.
 
 **Note:** Also works with `img:`.
 
-To see what are the contents of a command just do `~>custom raw` <a href="http://i.imgur.com/76Ro4Nh.png">like this</a>  and it will show the exact content you put for the ~~magic~~ command to work.
+To see the contents of a command just do `~>custom raw <command>` <a href="http://i.imgur.com/76Ro4Nh.png">like this,</a> and it will show the exact content you put for the ~~magic~~ command to work.
 
 ### Wanna add a playlist to a custom command?
-Yup you can. Just use `~>custom add <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. Actually, it can even be a single song if you want.
+You can! Just use `~>custom add <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. It can even be a single song if you want.
 
-A example can be found <a href="http://i.imgur.com/iHyQ4Ix.png">here</a> and <a href="http://i.imgur.com/Ldli4Ad.png">the command in action.</a>
+An example can be found <a href="http://i.imgur.com/iHyQ4Ix.png">here,</a> and <a href="http://i.imgur.com/Ldli4Ad.png">this is the command in action.</a>
 
 ### Wanna jump even higher?
-Custom commands support what's called *modifiers*, which are a set of predeterminated custom command actions which might make your commands *spicier* and better. 
+Custom commands support what's called *modifiers*, which are a set of predetermined custom command actions which might make your commands *spicier* and better. 
 A list of those can be found in https://hastebin.com/xolijewitu.http, so here we will see examples on how they work.
 The most useful ones are:
 * $(event.author.mention) `Mentions the person who executed the command.`
@@ -38,9 +38,9 @@ To create a command with those modifiers just create a command and use those. (<
 
 ### Automating autorole (aka automating ~>iam and ~>iamnot)
 Yes you can. Though, you'd have to add it to the ~>iam and ~>iamnot list. (With `~>opts autoroles add <name> <role name>`)
-To make this work you need to make a command like `~>custom add iam:<name>`. <a href="http://i.imgur.com/lbfZMzj.png">Just like in this example!</a>. `iamnot:` works in the same way, but removes the role.
+To make this work you need to make a command like `~>custom add iam:<name>`, <a href="http://i.imgur.com/lbfZMzj.png">just like in this example!</a>. `iamnot:` works in the same way, but removes the role.
 
-**The role has to be in the ~>iam list page.**
+**Note:** The role has to be in the ~>iam list page.
 
 ### Let's go to the final level. Embedded commands.
 To be honest, you can make a lot of things with this command, but since this is an tutorial, I'll explain what each variable does before starting. To use this mode, start your command response with `embed:`
@@ -51,10 +51,10 @@ There are a few things to consider, but let's start with the modifiers. You can 
 * description:"description" `The description of the embed.`
 * thumbnail:"image url" `The image that shows on the side.`
 * image:"image url" `A large image which will show at the bottom.`
-* fields:[{name:"name of the first field", value:"value of the first field"}, {name:"name of the second field", value:"value of the second field", inline:false}] `Fields, they're a JSON array ([]) of values ({}) with modifiers in them. name and value speaks by themselves, inline is whether the field will join space with any other neighbor fields. You might wanna fiddle around with this to see what fits you better.`
-* color:"color name" `What color should display on it. You can use hex values on it too. For example color:"red" or color:"0xff69b4"`
+* fields:[{name:"name of the first field", value:"value of the first field"}, {name:"name of the second field", value:"value of the second field", inline:false}] `Fields are JSON arrays ([]) of values ({}) with modifiers in them. Name and value speak by themselves, inline is whether the field will join space with any other neighbouring fields. You might want to fiddle around with this to see what works best.`
+* color:"color name" `What color the embed should display. You can use hex values for this too. For example color:"red" or color:"0xff69b4"`
 * footer:"footer" `The thing it says at the very bottom.`
 
-To use them you need to first separate them with commas, a example being `embed:title:"hello",description:"wew"`
+To use them you need to first separate them with commas, an example being `embed:title:"hello",description:"wew"`
 
-A example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>. Yes, you can also use <a href="http://i.imgur.com/mtJEc7F.png">modifiers</a> in them.
+An example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>. Yes, you can also use <a href="http://i.imgur.com/mtJEc7F.png">modifiers</a> in them.
