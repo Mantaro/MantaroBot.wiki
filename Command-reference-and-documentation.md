@@ -114,7 +114,7 @@ Admin: Anyone with the Role "Bot Commander" or the role Permission "Manage Serve
 **Image Commands**
 
 1. `~>cat`: Returns a cute cat image.
-2. `~>catgirl {nsfw}: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
+2. `~>catgirl {nsfw}`: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
 3. `~>e621 get <page> <imagenumber>` Returns an image from e621. 
     * **Example** `~>e621 get 1 10` will send the 10th image of Page 1 from e621. Not giving any page or image number will give you a random image. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
 4. `~>e621 tags <tag> <imagenumber>` Returns an image from e621 with a specific tag. Example `~>e621 tags Flat 10` will send the 10th image of the tag Flat from e621. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
