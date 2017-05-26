@@ -26,7 +26,7 @@ You can also disable channels from completely listening to command doing `~>opts
 
 _**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log channel name>` <a href="http://i.imgur.com/dF7b0R8.png">like this.</a> You're good to go! To disable them just do `~>opts logs disable`
 
-_**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it will tell you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`)
+_**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it will tell you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`). If you want to make Mantaro able to play on all Voice chats again you can use `~>opts music clear`.
 
 _**Can I exclude a channel from logs?**_ Yup. You just do `~>opts logs exclude <name>` <a href="http://i.imgur.com/bQVmM48.png">like this.</a> Also, you can use `~>opts logs exclude remove <name>`<a href="http://i.imgur.com/1CQqVrU.png">like this.</a> To clear all of them just do `~>opts logs exclude clear`
 
