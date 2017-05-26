@@ -108,7 +108,7 @@ Permissions:
     * **Example 1:** `~>osustats user xasuma` will return the player stats of xasuma.
     * **Example 2:** `~>osustats recent xasuma` will return the most recent song stats of xasuma.
     * **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
-3. `~>trivia {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
+3. `~>trivia {@mention(s)/@role(s)}`: Starts a trivia guessing game.
     * **Example 1:** `~>trivia` will start a trivia game with only you.
     * **Example 2:** `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
     * **Example 3:** `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
