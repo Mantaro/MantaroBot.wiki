@@ -26,4 +26,4 @@ _R: Apply the formula as follows: desiredlevel - 1 * log10(desiredlevel - 1) * 1
 
 **7.- Does kicking and readding the bot reset opts setting?**
 
-_R: Opts settings are stored and won't be reset if you happen to kick and readd the bot.
+_R: Opts settings are stored and won't be reset if you happen to kick and readd the bot._
