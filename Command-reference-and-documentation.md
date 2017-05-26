@@ -9,6 +9,7 @@ Parameters:
 Permissions:
 
 **DJ**: Anyone with the role "DJ" or the one who requested the Song.
+
 **Admin**: Anyone with the Role "Bot Commander" or the role Permission "Manage Server"
 
 **Audio Commands**
