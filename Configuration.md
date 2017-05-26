@@ -46,7 +46,7 @@ _**Double mentions for action commands like ~>hug are annoying please let me tur
 
 _**I would like to change ~>time commands to display in either 12h or 24h mode**_ `~>opts timedisplay set 12h/24h` to set the clock type you would like.
 
-_**Ugh. People are spamming the same song over and over again I want to listen to my song aswell**_ `~>opts fairqueue max <number>` will take care of that. For example ~>opts fairqueue max 5 will allow the same song 5 times and deny the 6th.
+_**Ugh. People are spamming the same song over and over again I want to listen to my song aswell.**_ `~>opts fairqueue max <number>` will take care of that. For example ~>opts fairqueue max 5 will allow the same song 5 times and deny the 6th.
 
 _**Someone is extremely abusing the bot on my server and I dislike it can I exlude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/bO5YzUs.png), typing `~>opts localblacklist remove <mention>` will revert that.
 
