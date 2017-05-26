@@ -54,7 +54,7 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 * `http://i.imgur.com/m8pDgJ4.gif` Inu X Boku SS
 
 
-**Kisses Images and Sources**
+**Kiss Images and Sources**
 
 * `http://i.imgur.com/W6V99sD.gif` Suki-tte Ii na yo
 * `http://i.imgur.com/71lpaeH.gif` Suki-tte Ii na yo
@@ -76,7 +76,7 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 * `http://i.imgur.com/PtoD0Qe.gif` Inu X Boku SS
 
 
-**Pats Images and Sources**
+**Pat Images and Sources**
 
 * `https://i.imgur.com/8dbkJW7.gif` GJ-bu
 * `https://i.imgur.com/ArejGQL.gif` Kotoura-san
