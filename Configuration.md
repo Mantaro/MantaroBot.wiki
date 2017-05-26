@@ -8,7 +8,7 @@ _______How do I set a nsfw channel?_______ Lewdie. You do that with `~>opts nsfw
 
 _______Can I lock custom command creation to only admins/managers?_______ Yup. Just do `~>opts admincustom true`, <a href="http://i.imgur.com/QxQHoKP.png">as follows.</a>
 
-_______How about setting up a message for all the people who joins/leaves my server?_______ You can do that using `~>opts usermessage channel <channel name>` <a href="http://i.imgur.com/eLsc4Zy.png">like this</a> and then you can set the messages using `~>opts usermessage joinmessage <message>` and `~>opts usermessage leavemessage <message>` <a href="http://i.imgur.com/ipFEBzv.png">as follows</a>. Avaliable args are: 
+_______How about setting up a message for all the people who join/leave my server?_______ You can do that using `~>opts usermessage channel <channel name>` <a href="http://i.imgur.com/eLsc4Zy.png">like this</a> and then you can set the messages using `~>opts usermessage joinmessage <message>` and `~>opts usermessage leavemessage <message>` <a href="http://i.imgur.com/ipFEBzv.png">as follows</a>. Avaliable args are: 
 * $(event.user.mention) _Mentions the user who joined_
 * $(event.user.name) _Says the name of the person who joined/left_
 * $(event.guild.name) _Says the name of the server the person joined/left_
@@ -16,31 +16,31 @@ _______How about setting up a message for all the people who joins/leaves my ser
 
 To disable this just do `~>opts usermessage resetdata`.
 
-_**What's all that with the birthday announcer?**_ Well. That works by announcing in the specified channel who is a year older in x day (when that day comes), you can enable it by doing `~>opts birthday enable <channel> <role>`, <a href="http://i.imgur.com/HGQMN9Q.png">like this</a>. It needs a role because in the birthday day the bot will assign the role to the person and then it will need the role to check if the person was already marked as birthday. Remember to follow the example. To disable this just do `~>opts birthday disable`
+_**What's all that with the birthday announcer?**_ Well. That works by announcing in the specified channel who is a year older in x day (when that day comes), you can enable it by doing `~>opts birthday enable <channel> <role>`, <a href="http://i.imgur.com/HGQMN9Q.png">like this</a>. It needs a role because on the day of the birthday the bot will assign the role to the person, and then it will need to check if the person was already marked as birthday. Remember to follow the example. To disable this just do `~>opts birthday disable`
 
-_**Can this bot assign a role automatically when x user joins?**_ Yup she can. Just do `~>opts autorole set <role>`, <a href="http://i.imgur.com/koNFKk5.png">like this</a>. If it gives you a selection box just type the number of the role you want and click enter. To disable this just do `~>opts autorole unbind`.
+_**Can this bot assign a role automatically when x user joins?**_ Yes she can. Just do `~>opts autorole set <role>`, <a href="http://i.imgur.com/koNFKk5.png">like this</a>. If it gives you a selection box just type the number of the role you want and click enter. To disable this just do `~>opts autorole unbind`.
 
-_**Can I disable commands?**_ Yes you can, tho I wouldn't know why you would want to have less features! Nevertheless, just do `~>opts server command disallow <command name>` <a href="http://i.imgur.com/amdL6VW.png">like this</a>. To enable the command, following the example you'd have to do `~>opts server command allow about`. Replace about with the command you want to re-enable. (<a href="http://i.imgur.com/isEvyce.png">Example</a>)
+_**Can I disable commands?**_ Yes you can, though I wouldn't know why you would want to have less features! Nevertheless, just do `~>opts server command disallow <command name>` <a href="http://i.imgur.com/amdL6VW.png">like this</a>. To re-enable the command, following the example you'd have to do `~>opts server command allow about`. Replace about with the command you want to re-enable. (<a href="http://i.imgur.com/isEvyce.png">Example</a>)
 
-You can also disable channels from completely listening to command doing `~>opts server channel disallow <channel name>` <a href="http://i.imgur.com/Rn6sdXQ.png">like this</a>. Doing the same but with `allow` instead of disallow will revert this.
+You can also completely disable channels from listening to commands doing `~>opts server channel disallow <channel name>` <a href="http://i.imgur.com/Rn6sdXQ.png">like this</a>. Doing the same but with `allow` instead of disallow will revert this.
 
 You can also disable certain commands in only one channel by doing `~>opts server command specific disallow <channel name> <command name>` <a href="http://i.imgur.com/bO5YzUs.png">like this</a>.
 
 _**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log channel name>` <a href="http://i.imgur.com/dF7b0R8.png">like this.</a> You're good to go! To disable them just do `~>opts logs disable`
 
-_**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it will tell you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`). If you want to make Mantaro able to play on all Voice chats again you can use `~>opts music clear`.
+_**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it gives you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`). If you want to make Mantaro able to play on all Voice chats again you can use `~>opts music clear`.
 
 _**Can I exclude a channel from logs?**_ Yup. You just do `~>opts logs exclude <name>` <a href="http://i.imgur.com/bQVmM48.png"> like this.</a> Also, you can use `~>opts logs exclude remove <name>`<a href="http://i.imgur.com/1CQqVrU.png"> like this.</a> To clear all of them just do `~>opts logs exclude clear`
 
 _**How do I add autoroles to ~>iam?**_ You do `~>opts autoroles add <name to show> <name of the role>` <a href="http://i.imgur.com/Vr7JsUw.png">like this.</a>. That's it, now it should show in `~>iam list` and be auto-assignable. To remove it just do `~>opts autoroles remove <name>`
 
-_**My game isn't getting timeout'd!**_ Just do `~>opts lobby reset` as described in Issue #19.
+_**My game isn't getting timed out!**_ Just do `~>opts lobby reset` as described in Issue #19.
 
-_**People are typing too fast can I enable slowmode?**_ Yes all you need to do is `~>opts slowmode toggle` to turn it on or off.
+_**People are typing too fast! Can I enable slowmode?**_ Yes, all you need to do is `~>opts slowmode toggle` to turn it on or off.
 
 _**I don't like people advertising their discord on my server, is there some protection for that?**_ Yep, simply type `~>opts linkprotection toggle` to turn it on or off.
 
-_**I dislike that each song that play is being announced can I turn that off?**_ Simply do `~>opts musicannounce toggle` to turn that on or off.
+_**I dislike that each song that plays is being announced, can I turn that off?**_ Simply do `~>opts musicannounce toggle` to turn that on or off.
 
 _**Double mentions for action commands like ~>hug are annoying please let me turn it off.**_ Type `~>opts actionmention toggle` to turn mentions in Mantaro's reply on or off.
 
@@ -48,7 +48,7 @@ _**I would like to change ~>time commands to display in either 12h or 24h mode**
 
 _**Ugh. People are spamming the same song over and over again I want to listen to my song aswell.**_ `~>opts fairqueue max <number>` will take care of that. For example ~>opts fairqueue max 5 will allow the same song 5 times and deny the 6th.
 
-_**Someone is extremely abusing the bot on my server and I dislike it can I exlude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/bO5YzUs.png), typing `~>opts localblacklist remove <mention>` will revert that.
+_**Someone is extremely abusing the bot on my server and I dislike it, can I exlude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/bO5YzUs.png), typing `~>opts localblacklist remove <mention>` will revert that.
 
 _**I forgot all my opts settings and would like to check them what do I do?**_ If you type `~>opts check data` it will list you all your opts settings.
 
