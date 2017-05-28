@@ -30,7 +30,7 @@ _R: Opts settings are stored and won't be reset if you happen to kick and re-add
 
 **8.- What are the premium features? (What do I get for giving you money on patreon?)**
 
-_R: The feeling of helping us towards making a better bot, ability to do volume, ability to play songs longer than 22m and no ratelimits._
+_R: The feeling of helping us towards making a better bot, ability to do volume, ability to play songs longer than 22m and **upto** 2x money from ~>loot._
 
 **9.- My bot is playing music at 2x speed? What to do? Did it convert into an auto NC bot?**
 
