@@ -48,7 +48,7 @@ _**I would like to change ~>time commands to display in either 12h or 24h mode**
 
 _**Ugh. People are spamming the same song over and over again I want to listen to my song aswell.**_ `~>opts fairqueue max <number>` will take care of that. For example ~>opts fairqueue max 5 will allow the same song 5 times and deny the 6th.
 
-_**Someone is extremely abusing the bot on my server and I dislike it, can I exlude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/bO5YzUs.png), typing `~>opts localblacklist remove <mention>` will revert that.
+_**Someone is extremely abusing the bot on my server and I dislike it, can I exclude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/bO5YzUs.png), typing `~>opts localblacklist remove <mention>` will revert that.
 
 _**I forgot all my opts settings and would like to check them what do I do?**_ If you type `~>opts check data` it will list you all your opts settings.
 
