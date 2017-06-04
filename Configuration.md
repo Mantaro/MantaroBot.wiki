@@ -16,6 +16,8 @@ _______How about setting up a message for all the people who join/leave my serve
 
 To disable this just do `~>opts usermessage resetdata`.
 
+Join/leave messages also support embed messages for more info check the [custom command documentation.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+
 _**What's all that with the birthday announcer?**_ Well. That works by announcing in the specified channel who is a year older in x day (when that day comes), you can enable it by doing `~>opts birthday enable <channel> <role>`, <a href="http://i.imgur.com/HGQMN9Q.png">like this</a>. It needs a role because on the day of the birthday the bot will assign the role to the person, and then it will need to check if the person was already marked as birthday. Remember to follow the example. To disable this just do `~>opts birthday disable`
 
 _**Can this bot assign a role automatically when x user joins?**_ Yes she can. Just do `~>opts autorole set <role>`, <a href="http://i.imgur.com/koNFKk5.png">like this</a>. If it gives you a selection box just type the number of the role you want and click enter. To disable this just do `~>opts autorole unbind`.
