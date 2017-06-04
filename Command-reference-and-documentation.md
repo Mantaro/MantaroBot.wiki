@@ -34,8 +34,8 @@ Permissions:
     * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
     * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
 8. `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
-9. `~>rewind <seconds>`: Will rewind the song back by the time given in seconds.
-10. `~>skipahead <seconds>`: Will skip the song forward by the time given in seconds.
+9. `~>rewind <time>`: Will rewind the song back by the time given in seconds (Example `~>rewind 1m20s`).
+10. `~>skipahead <time>`: Will skip the song forward by the time given in seconds. (Example `~>skipahead 1m20s`).
 11. `~>shuffle`: Shuffles the queue. Duh.
 12. `~>skip`: Skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
 13. `~>stop`: Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.
