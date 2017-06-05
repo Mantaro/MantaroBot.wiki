@@ -28,6 +28,8 @@ You can also completely disable channels from listening to commands doing `~>opt
 
 You can also disable certain commands in only one channel by doing `~>opts server command specific disallow <channel name> <command name>` <a href="http://i.imgur.com/bO5YzUs.png">like this</a>.
 
+Ok, next level. You can also disable entire categories `~>opts category enable/disable <category>` [like this.](https://i.gyazo.com/c77ea137f903ef9e1d8cb7cf01715552.png)
+
 _**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log channel name>` <a href="http://i.imgur.com/dF7b0R8.png">like this.</a> You're good to go! To disable them just do `~>opts logs disable`
 
 _**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it gives you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`). If you want to make Mantaro able to play on all Voice chats again you can use `~>opts music clear`.
@@ -53,5 +55,7 @@ _**Ugh. People are spamming the same song over and over again I want to listen t
 _**Someone is extremely abusing the bot on my server and I dislike it, can I exclude them?**_ Yes, you can blacklist them by typing `~>opts localblacklist add <mention>` [like so](http://i.imgur.com/7kbtU0C.png), typing `~>opts localblacklist remove <mention>` will revert that.
 
 _**I forgot all my opts settings and would like to check them what do I do?**_ If you type `~>opts check data` it will list you all your opts settings.
+
+_**I would rather type 1-4 than use the reactions 1-4, kinda like before, when queuing music.**_ Simply type `opts reactionmenus toggle` to turn reactions on or off.
 
 More in the next section, _FAQ_
