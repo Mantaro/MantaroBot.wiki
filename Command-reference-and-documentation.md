@@ -70,6 +70,8 @@ Permissions:
     * **Example:** `~>meow` or `~>meow @Kodehawa#3457`
 13. `~>greet`: Send a greeting in a random langauge.
 14. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
+15. `~>pout`: Pout at someone on the server 
+    * **Example:** `~>pout @Kodehawa#3457`
 
 **Currency Commands**
 
@@ -153,14 +155,15 @@ Permissions:
     * **Example:** `~>ban @Adam#9261`.
 2. `~>kick <@mention> {reason}`: Kicks the mentioned member from the server. 
     * **Example:** `~>kick @Adam#9261`.
-3. `~>mute <@mention> {reason}`: Mutes the mentioned member. 
-    * **Example:** `~>mute @Adam#9261` (Running the same command and arguments again unmutes). The mute role has to be specified via `~>opts`
+3. `~>mute <@mention> {reason} -time <time>`: Mutes the mentioned member. 
+    * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
 4. `~>prune <amount>`: Deletes a given amount of messages.
 5. `~>softban <@mention> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>softban @Adam#9261`.
 6. `~>tempban <@mention> <reason> <time:<amount>>: Temporarily bans the mentioned member from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>tempban @Adam#9261 ata time:1d` would ban Adam#9261 for 1 day.
 7. `~>opts`: More details [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
+8. `~>unmute`: Unmute the mentioned user if muted
 
 
 **Info commands**
@@ -211,3 +214,5 @@ Permissions:
 9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
 10. `~>quote random`: Prints a random saved quote.
 11. `~>randomfact`: Send a random fact. Duh.
+12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options.
+     * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
