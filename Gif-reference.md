@@ -69,6 +69,7 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 * `http://i.imgur.com/nxhdQuJ.gif` Btooom
 * `http://i.imgur.com/Lce2Zw2.gif` Monogatari Series
 * `http://i.imgur.com/dpHduEL.gif` My little Monster
+* `http://i.imgur.com/YfqU78J.gif` My little Monster
 * `http://i.imgur.com/uKxYHBx.gif` Hakuouki Hekketsuroku
 * `http://i.imgur.com/gvn3TYx.gif` Kaichou wa Maid-sama!
 * `http://i.imgur.com/w58KuGF.gif` Yosuga no Sora: In Solitude, Where We Are Least Alone.
