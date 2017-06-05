@@ -187,17 +187,18 @@ Permissions:
     * **Example 2:** `~>birthday remove` will remove your current birthday.
     * **Example 3:** `~>birthday month` will show all birthdays of the current month in the server you are on.
 2. `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`: Chooses randomly between multiple options.
-3. `~>custom add <name> <response>`: Create a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
-4. `~>custom <remove|rm> <name>`: Removes a custom command.
-5. `~>custom import <search>`: Imports a custom command by its name from another guild.
-6. `~>custom <list|ls>`: Shows all custom commands for this guild. 
-7. `~>dictonary <word>`: Searches for the meaning of the word specified.
-8. `~>google <search term>`: Search google for something. Will return 4 results.
-9. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
-10. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
-11. `~>urban <term>`: Search urban dictionary for something.
-12. `~>weather <location>`: Shows the current weather in the region specified.
-13. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
+3. `~>custom create <name> <response>`: Creates a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+4. `~>custom add <name> <response>`: Adds a reponse to an existing custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+5. `~>custom <remove|rm> <name>`: Removes a custom command.
+6. `~>custom import <search>`: Imports a custom command by its name from another guild.
+7. `~>custom <list|ls>`: Shows all custom commands for this guild. 
+8. `~>dictonary <word>`: Searches for the meaning of the word specified.
+9. `~>google <search term>`: Search google for something. Will return 4 results.
+10. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+11. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
+12. `~>urban <term>`: Search urban dictionary for something.
+13. `~>weather <location>`: Shows the current weather in the region specified.
+14. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
 
 **Misc Commands**
 
