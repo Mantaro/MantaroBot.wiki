@@ -135,3 +135,32 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 * `https://i.imgur.com/FZWxPqs.gif` Pokémon
 * `https://i.imgur.com/BoZzsKA.gif` Chuunibyou demo Koi ga Shitai!
 * `https://i.imgur.com/6ppyzik.gif` Kirino Mosaic
+
+**Pout Images and Sources**
+
+* `https://i.imgur.com/QWDhnXO.gif` Go sick
+* `https://i.imgur.com/pZyiYW7.gif` Infinite Stratos
+* `https://i.imgur.com/IRL5gCu.gif` GJ-bu
+* `https://i.imgur.com/mdk9hwj.gif` Ore no Kanojo to Osananajimi ga Shuraba Sugiru
+* `https://i.imgur.com/mvKvrMA.gif` Yuru yuri
+* `https://i.imgur.com/kKqtmVk.gif` Outbreak Company
+* `https://i.imgur.com/sp9apPE.gif` Seitokai Yakuindomo
+* `https://i.imgur.com/QhceuNM.gif` Kill la Kill
+* `https://i.imgur.com/EEtzN8L.gif` Kyoukai no Kanata
+* `https://i.imgur.com/jUcR8BT.gif` Grisaia no kajitsu
+* `https://i.imgur.com/WTUGn8D.gif` Shigatsu wa Kimi no Uso
+* `https://i.imgur.com/VevqcMV.gif` Himouto! Umaru-chan
+* `https://i.imgur.com/FTV3h2x.gif` Sakurasou no Pet na Kanojo
+* `https://i.imgur.com/l5Dtr5S.gif` Barakamon
+* `https://i.imgur.com/azSk5ba.gif` Gatchaman Crowds
+* `https://i.imgur.com/0sEx9Vr.gif` Musaigen no Phantom World
+* `https://i.imgur.com/A3vDoIJ.gif` Kirino Mosaic
+
+
+
+
+
+
+
+
+
