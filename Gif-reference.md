@@ -81,8 +81,6 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 
 * `https://i.imgur.com/8dbkJW7.gif` GJ-bu
 * `https://i.imgur.com/ArejGQL.gif` Kotoura-san
-* `https://i.imgur.com/YoGg71r.gif` Fairy Tail
-* `https://i.imgur.com/hZUuR.gif` Hidamari Sketch
 * `https://i.imgur.com/nnr0Po5.gif` Non Non Biyori
 * `https://i.imgur.com/lS0QIW2.gif` Kyoukai no Kanata
 * `https://i.imgur.com/T9tQc8l.gif` Gochūmon wa Usagi Desu ka??
@@ -98,6 +96,11 @@ Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuP
 * `https://i.imgur.com/sZ65lvE.gif` Inu X Boku SS
 * `https://i.imgur.com/VIxvOjQ.gif` Noragami
 * `https://i.imgur.com/jl0jCev.gif` Urara Meirochou
+* `https://i.imgur.com/EVTCTfd.gif` Himouto! Umaru-chan
+* `https://i.imgur.com/410zYgR.gif` Kobayashi-san Chi no Maid Dragon
+* `https://i.imgur.com/YwwKG3e.gif` Date a Live
+* `https://i.imgur.com/xa50o5J.gif` KanColle: Kantai Collection
+* `https://i.imgur.com/VtK0mBI.gif` KanColle: Kantai Collection
 
 
 **Poke Images and Sources**
