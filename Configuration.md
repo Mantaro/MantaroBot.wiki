@@ -44,6 +44,8 @@ _**People are typing too fast! Can I enable slowmode?**_ Yes, all you need to do
 
 _**I don't like people advertising their discord on my server, is there some protection for that?**_ Yep, simply type `~>opts linkprotection toggle` to turn it on or off.
 
+If you want them to be able to post links in specific channels while keeping protection on for every other channel simply type `~>opts linkprotection channel allow <channel>` [like this.](https://i.gyazo.com/35df730102f6c00694fa25c96e16e557.png)
+
 _**I dislike that each song that plays is being announced, can I turn that off?**_ Simply do `~>opts musicannounce toggle` to turn that on or off.
 
 _**Double mentions for action commands like ~>hug are annoying please let me turn it off.**_ Type `~>opts actionmention toggle` to turn mentions in Mantaro's reply on or off.
@@ -57,5 +59,9 @@ _**Someone is extremely abusing the bot on my server and I dislike it, can I exc
 _**I forgot all my opts settings and would like to check them what do I do?**_ If you type `~>opts check data` it will list you all your opts settings.
 
 _**I would rather type 1-4 than use the reactions 1-4, kinda like before, when queuing music.**_ Simply type `~>opts reactionmenus toggle` to turn reactions on or off.
+
+_**My mute command isn't working what am I doing wrong?**_ Simply set the mute role by typing `~>opts muterole set <role>` [like so.](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
+
+_**Can I exclude people from my modlogs?**_ Yep, you can simply type `~>opts modlog blacklist @mention` [like this](https://i.gyazo.com/8e6c3d8940f48cf30756cbd579cb46cd.png) Using whitelist instead of blacklist will revert this change.
 
 More in the next section, _FAQ_
