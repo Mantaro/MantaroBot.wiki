@@ -85,4 +85,4 @@ Yes, yes it does.
 
 Example: `~>custom new wew2 @if{$(event.message.raw);equals;memes;embed:title:"memes"}@if{$(event.message.raw);equals;wew;embed:title:"wew"}@if{$(event.message.raw);equals;;embed:title:"wew2"}` will look like [this.](https://i.gyazo.com/698c1259eb6e2e756fbdb13f79c0cd53.png)
 
-_**Conditional Custom Commands can do way more than "if and else" and "multiple if's" aswell as there's more than "equals and not-equals" further Documentation to come.**_
+_**There are more options for the conditionals besides "equals"/"not equals" and @if{} (and multiple ifs). Further information to be added in the future.**_
