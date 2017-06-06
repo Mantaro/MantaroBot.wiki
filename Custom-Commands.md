@@ -63,26 +63,26 @@ An example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png
 
 _**"If and else" commands:**_
 
-So you want to make a command that has different responses based on its input? Let's say you have a command called "wew" and you want it to return "wew1" when you do `~>wew wew` but you also want it to return "memes" if you do `~>wew <anything else but wew>` without making a second command. As complicated as this might be, it actually is possible.
+If you want to make a command that has different responses based on input, you can do that too! Let's say you have a command called "wew" and you want it to return "wew1" when you do `~>wew wew`, but you also want it to return "memes" if you do `~>wew <anything else>` without making a second command. As complicated as this might seem, it's actually quite simple.
 
-For the example above you would do the following: `~>custom add wew @if{$(event.message.raw);equals;wew;wew1;memes}` and it will return "wew1" on `~>wew wew` and otherwise memes. [like so.](https://i.gyazo.com/0fb5c1cb759716e3ed0b325afafa8e28.png)
+For the example above you would do the following: `~>custom add wew @if{$(event.message.raw);equals;wew;wew1;memes}`. With that, it will return "wew1" on `~>wew wew`, and "memes" on anything else. [Like this](https://i.gyazo.com/0fb5c1cb759716e3ed0b325afafa8e28.png).
 
-You can do this with any modifier. And any response even embeds just replace the lines accordinly. 
-**Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this.](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png) (Please not that the prefix is always `~>` unless you set it otherwise)
+You can do this with any modifier, and for any response (including embeds) you just replace the lines accordingly. 
+**Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png). Please note that the prefix is always `~>` unless you've set it to something else.
 
-This will also work with not-equals and will basically do the same as equals just when its anything but that. For example, equals;None means it has to be "None" in order to trigger while not-equals;None means it has to be anything but "None" to trigger.
+This also works with inequalities and checks for the message text being anything other than what's specified. For example, equals;None means it has to be "None" in order to trigger while not-equals;None means it has to be anything but "None" to trigger.
 
-To note: equals;; or not-equals;; means empty like if you do ($event.message.raw);equals;; it means if no input is given it triggers.
+To note: equals;; or not-equals;; checks for an empty message, for example if you do `($event.message.raw);equals;;`, it will only trigger if no input is given.
 
 _**"Multiple If's" commands:**_
 
-So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew memes` but you also want it to return "wew" if you do `~>wew wew` BUT you ALSO want it to return "wew2" if you do `~>wew`.
+So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew memes`, but you also want it to return "wew" if you do `~>wew wew`, but you ALSO want it to return "wew2" if you just do `~>wew`.
 
-Oh well this will be complicated but it's possible. For the example above you would do `~>custom new wew2 @if{$(event.message.raw);equals;memes;memes}@if{$(event.message.raw);equals;wew;wew}@if{$(event.message.raw);equals;;wew2}` [like so](https://i.gyazo.com/b85707515bbf1fadb0273d97fa2e1560.png)
+This starts to get complicated but it's still possible! For the example above you would do `~>custom new wew2 @if{$(event.message.raw);equals;memes;memes}@if{$(event.message.raw);equals;wew;wew}@if{$(event.message.raw);equals;;wew2}` [like so](https://i.gyazo.com/b85707515bbf1fadb0273d97fa2e1560.png).
 
 Does this support embeds?
 Yes, yes it does.
 
-Example: `~>custom new wew2 @if{$(event.message.raw);equals;memes;embed:title:"memes"}@if{$(event.message.raw);equals;wew;embed:title:"wew"}@if{$(event.message.raw);equals;;embed:title:"wew2"}` will look like [this.](https://i.gyazo.com/698c1259eb6e2e756fbdb13f79c0cd53.png)
+Example: `~>custom new wew2 @if{$(event.message.raw);equals;memes;embed:title:"memes"}@if{$(event.message.raw);equals;wew;embed:title:"wew"}@if{$(event.message.raw);equals;;embed:title:"wew2"}` will look like [this](https://i.gyazo.com/698c1259eb6e2e756fbdb13f79c0cd53.png).
 
-_**There are more options for the conditionals besides "equals"/"not equals" and @if{} (and multiple ifs). Further information to be added in the future.**_
+_**There are more options for the conditionals besides equals/not-equals and @if{}. Further information to be added in the future.**_
