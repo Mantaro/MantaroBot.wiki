@@ -68,7 +68,7 @@ So you want to make a command that has different responses based on its input? L
 For the example above you would do the following: `~>custom add wew @if{$(event.message.raw);equals;wew;wew1;memes}` and it will return "wew1" on `~>wew wew` and otherwise memes. [like so.](https://i.gyazo.com/0fb5c1cb759716e3ed0b325afafa8e28.png)
 
 You can do this with any modifier. And any response even embeds just replace the lines accordinly. 
-**Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this.](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png)
+**Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this.](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png) (Please not that the prefix is always `~>` unless you set it otherwise)
 
 This will also work with not-equals and will basically do the same as equals just when its anything but that. For example, equals;None means it has to be "None" in order to trigger while not-equals;None means it has to be anything but "None" to trigger.
 
