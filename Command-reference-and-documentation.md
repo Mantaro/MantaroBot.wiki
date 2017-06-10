@@ -20,12 +20,12 @@ Permissions:
 4. `~>pause`: Pauses the music Player.
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
     * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
     * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
-6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue.
+6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.
     * **Example 1:** `~>queue` will return with page 1 of the current song queue.
-    * **Example 2:** `~>queue 2` will return with page 2 of the current queue.
+    * **Example 2:** `~>queue 2` will return with page 2 of the current queue. (If reaction menus are disabled)
     * **Example 3:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
 7. `~>removetrack <tracknumber/trackrange/first/next/last>`: Removes given track(s) from the queue.
     * **Example 1:** `~>removetrack first` will remove the first track in the queue.
@@ -34,8 +34,8 @@ Permissions:
     * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
     * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
 8. `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
-9. `~>rewind <time>`: Will rewind the song back by the time given in seconds (Example `~>rewind 1m20s`).
-10. `~>skipahead <time>`: Will skip the song forward by the time given in seconds. (Example `~>skipahead 1m20s`).
+9. `~>rewind <time>`: Will rewind the song back by the time given. (Example `~>rewind 1m20s`).
+10. `~>skipahead <time>`: Will skip the song forward by the time given. (Example `~>skipahead 1m20s`).
 11. `~>shuffle`: Shuffles the queue. Duh.
 12. `~>skip`: Skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
 13. `~>stop`: Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.
@@ -66,11 +66,11 @@ Permissions:
     * **Example:** `~>highfive @Kodehawa#3457`
 11. `~>lewd {@mention}: Call something or someone lewd.` 
     * **Example:** `~>lewd` or `~>lewd @Kodehawa#3457`
-12. `~>meow {@mention}: Meow at something or someone. 
+12. `~>meow {@mention}`: Meow at something or someone. 
     * **Example:** `~>meow` or `~>meow @Kodehawa#3457`
 13. `~>greet`: Send a greeting in a random langauge.
 14. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
-15. `~>pout`: Pout at someone on the server 
+15. `~>pout <@mention>`: Pout at someone on the server 
     * **Example:** `~>pout @Kodehawa#3457`
 
 **Currency Commands**
@@ -155,7 +155,7 @@ Permissions:
     * **Example:** `~>ban @Adam#9261`.
 2. `~>kick <@mention> {reason}`: Kicks the mentioned member from the server. 
     * **Example:** `~>kick @Adam#9261`.
-3. `~>mute <@mention> {reason} -time <time>`: Mutes the mentioned member. 
+3. `~>mute <@mention> {reason} <-time <time>>`: Mutes the mentioned member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
 4. `~>prune <amount>`: Deletes a given amount of messages.
 5. `~>softban <@mention> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member from the server and deletes all of their messages from the last 7 days. 
@@ -170,7 +170,7 @@ Permissions:
 
 1. `~>about`: Get Mantaro's information.
 2. `~>about credits`: See who contributed to Mantaro.
-3. `~>about patreon`: See who is supporting Manataro via Patreon.
+3. `~>about patreon`: See who is supporting Mantaro via Patreon.
 4. `~>avatar {@mention}`: Grab your own avatar or the mentioned person's avatar.
 5. `~>help {command}`: Get all commands or, if you specify a command, get more information on the command specified.
 6. `~>invite`: Get the invite necessary to add Mantaro to your server, The support server Invite, and the Patreon URL.
@@ -187,7 +187,7 @@ Permissions:
     * **Example 2:** `~>birthday remove` will remove your current birthday.
     * **Example 3:** `~>birthday month` will show all birthdays of the current month in the server you are on.
 2. `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`: Chooses randomly between multiple options.
-3. `~>custom create <name> <response>`: Creates a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+3. `~>custom new <name> <response>`: Creates a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 4. `~>custom add <name> <response>`: Adds a reponse to an existing custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 5. `~>custom <remove|rm> <name>`: Removes a custom command.
 6. `~>custom import <search>`: Imports a custom command by its name from another guild.
@@ -215,5 +215,5 @@ Permissions:
 9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
 10. `~>quote random`: Prints a random saved quote.
 11. `~>randomfact`: Send a random fact. Duh.
-12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options.
+12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
