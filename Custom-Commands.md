@@ -84,9 +84,11 @@ To note: `equals;;` or `not-equals;;` checks for an empty message, for example i
 
 _**"Multiple If's" commands:**_
 
-So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew2 memes`, but you also want it to return "wew" if you do `~>wew2 wew`, but you ALSO want it to return "wew2" if you just do `~>wew2`. (Note: Doing anything but `~>wew2 memes`, `~>wew2 wew` or `~>wew2` will return _nothing_. `~>wew2 Test` will return no message from Mantaro)
+So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew2 memes`, but you also want it to return "wew" if you do `~>wew2 wew`, but you ALSO want it to return "wew2" if you just do `~>wew2`.
 
 This starts to get complicated but it's still possible! For the example above you would do `~>custom new wew2 @if{$(event.message.raw);equals;memes;memes}@if{$(event.message.raw);equals;wew;wew}@if{$(event.message.raw);equals;;wew2}` [like so](https://i.gyazo.com/b85707515bbf1fadb0273d97fa2e1560.png).
+
+Note: Doing anything but `~>wew2 memes`, `~>wew2 wew` or `~>wew2` will return _nothing_. `~>wew2 Test` will return no message from Mantaro
 
 Does this support embeds?
 Yes, yes it does.
