@@ -78,9 +78,9 @@ For the example above you would do the following: `~>custom new wew @if{$(event.
 You can do this with any modifier, and for any response (including embeds) you just replace the lines accordingly. 
 **Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png). Please note that the prefix is always `~>` unless you've set it to something else.
 
-This also works with inequalities and checks for the message text being anything other than what's specified. For example, equals;None means it has to be "None" in order to trigger while not-equals;None means it has to be anything but "None" to trigger.
+This also works with inequalities and checks for the message text being anything other than what's specified. For example, `equals;None` means it has to be "None" in order to trigger while `not-equals;None` means it has to be anything but "None" to trigger.
 
-To note: equals;; or not-equals;; checks for an empty message, for example if you do `($event.message.raw);equals;;`, it will only trigger if no input is given.
+To note: `equals;;` or `not-equals;;` checks for an empty message, for example if you do `($event.message.raw);equals;;`, it will only trigger if no input is given.
 
 _**"Multiple If's" commands:**_
 
