@@ -3,10 +3,10 @@
 **The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
 
 Note:
-As of `4.4.1_23` multiple command responses can no longer be created using `;` as a seperator instead you will have to add a new reponse using `~>custom add <name>`.
+As of `4.4.1_23` multiple command responses can no longer be created using `;` as a seperator instead you will have to add a new reponse using `~>custom add <name> <response>`.
 
-*   `~>custom new <name>` will make a NEW command using the name given, and override any command with the same name.
-*   `~>custom add <name>` will create an additional response if a command with that name already exists, otherwise it will make a new one.
+*   `~>custom new <name> <response>` will make a NEW command using the name given, and override any command with the same name.
+*   `~>custom add <name> <response>` will create an additional response if a command with that name already exists, otherwise it will make a new one.
 
 
 
