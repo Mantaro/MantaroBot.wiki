@@ -2,20 +2,28 @@
 
 **The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
 
+Note:
+As of `4.4.1_23` multiple command responses can no longer be created using `;` as a seperator instead you will have to add a new reponse using `~>custom add <name>`.
+
+*   `~>custom new <name>` will make a NEW command using the name given, and override any command with the same name.
+*   `~>custom add <name>` will create an additional response if a command with that name already exists, otherwise it will make a new one.
+
+
+
 ### Simple command example:
-Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom add <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
+Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom new <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
 
 To add multiple replies to it just create a command with replies separated by `;`, <a href="http://i.imgur.com/91L8gOm.png">like this</a>.
 
 ### Let's jump a little bit higher.
-Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom add <name> imgembed:<image>` <a href="http://i.imgur.com/QOlznhA.png">like this (easy, huh?)</a>.
+Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom new <name> imgembed:<image>` <a href="http://i.imgur.com/QOlznhA.png">like this (easy, huh?)</a>.
 
 **Note:** Also works with `img:`.
 
 To see the contents of a command just do `~>custom raw <command>` <a href="http://i.imgur.com/76Ro4Nh.png">like this,</a> and it will show the exact content you put for the ~~magic~~ command to work.
 
 ### Wanna add a playlist to a custom command?
-You can! Just use `~>custom add <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. It can even be a single song if you want.
+You can! Just use `~>custom new <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. It can even be a single song if you want.
 
 An example can be found <a href="http://i.imgur.com/iHyQ4Ix.png">here,</a> and <a href="http://i.imgur.com/Ldli4Ad.png">this is the command in action.</a>
 
@@ -38,7 +46,7 @@ To create a command with those modifiers just create a command and use those. (<
 
 ### Automating autorole (aka automating ~>iam and ~>iamnot)
 Yes you can. Though, you'd have to add it to the ~>iam and ~>iamnot list. (With `~>opts autoroles add <name> <role name>`)
-To make this work you need to make a command like `~>custom add iam:<name>`, <a href="http://i.imgur.com/lbfZMzj.png">just like in this example!</a>. `iamnot:` works in the same way, but removes the role.
+To make this work you need to make a command like `~>custom new iam:<name>`, <a href="http://i.imgur.com/lbfZMzj.png">just like in this example!</a>. `iamnot:` works in the same way, but removes the role.
 
 **Note:** The role has to be in the ~>iam list page.
 
@@ -65,7 +73,7 @@ _**"If and else" commands:**_
 
 If you want to make a command that has different responses based on input, you can do that too! Let's say you have a command called "wew" and you want it to return "wew1" when you do `~>wew wew`, but you also want it to return "memes" if you do `~>wew <anything else>` without making a second command. As complicated as this might seem, it's actually quite simple.
 
-For the example above you would do the following: `~>custom add wew @if{$(event.message.raw);equals;wew;wew1;memes}`. With that, it will return "wew1" on `~>wew wew`, and "memes" on anything else. [Like this](https://i.gyazo.com/0fb5c1cb759716e3ed0b325afafa8e28.png).
+For the example above you would do the following: `~>custom new wew @if{$(event.message.raw);equals;wew;wew1;memes}`. With that, it will return "wew1" on `~>wew wew`, and "memes" on anything else. [Like this](https://i.gyazo.com/0fb5c1cb759716e3ed0b325afafa8e28.png).
 
 You can do this with any modifier, and for any response (including embeds) you just replace the lines accordingly. 
 **Example:** `~>custom new status @if{$(event.author.game);equals;None;embed:title:"$(event.author.name), you are playing:",description:"Nothing",footer:"Why don't you get out in the world? Make some friends. Could be good for you.",color:"member";embed:title:"$(event.author.name), you are playing:",description:"$(event.author.game)",footer:"Hope it's a fun one!",color:"member"}` will look like [this](https://i.gyazo.com/91e083221426c6b894145cff86ab2a5c.png). Please note that the prefix is always `~>` unless you've set it to something else.
@@ -76,7 +84,7 @@ To note: equals;; or not-equals;; checks for an empty message, for example if yo
 
 _**"Multiple If's" commands:**_
 
-So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew memes`, but you also want it to return "wew" if you do `~>wew wew`, but you ALSO want it to return "wew2" if you just do `~>wew`.
+So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew2 memes`, but you also want it to return "wew" if you do `~>wew2 wew`, but you ALSO want it to return "wew2" if you just do `~>wew2`.
 
 This starts to get complicated but it's still possible! For the example above you would do `~>custom new wew2 @if{$(event.message.raw);equals;memes;memes}@if{$(event.message.raw);equals;wew;wew}@if{$(event.message.raw);equals;;wew2}` [like so](https://i.gyazo.com/b85707515bbf1fadb0273d97fa2e1560.png).
 
