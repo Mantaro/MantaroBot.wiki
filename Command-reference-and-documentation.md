@@ -23,7 +23,7 @@ Permissions:
     * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
     * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
-6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.
+6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
     * **Example 1:** `~>queue` will return with page 1 of the current song queue.
     * **Example 2:** `~>queue 2` will return with page 2 of the current queue. (If reaction menus are disabled)
     * **Example 3:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
