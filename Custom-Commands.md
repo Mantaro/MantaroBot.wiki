@@ -82,6 +82,8 @@ This also works with inequalities and checks for the message text being anything
 
 To note: `equals;;` or `not-equals;;` checks for an empty message, for example if you do `($event.message.raw);equals;;`, it will only trigger if no input is given.
 
+`@if{thing to compare;function;comparator;if;else} `
+
 _**"Multiple If's" commands:**_
 
 So let's say you have a command called "wew2" and you want it to return "memes" if you do `~>wew2 memes`, but you also want it to return "wew" if you do `~>wew2 wew`, but you ALSO want it to return "wew2" if you just do `~>wew2`.
