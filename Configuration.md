@@ -64,4 +64,6 @@ _**My mute command isn't working what am I doing wrong?**_ Simply set the mute r
 
 _**Can I exclude people from my modlogs?**_ Yep, you can simply type `~>opts modlog blacklist @mention` [like this](https://i.gyazo.com/8e6c3d8940f48cf30756cbd579cb46cd.png) Using whitelist instead of blacklist will revert this change.
 
+__**Can I set a default mute timeout for whenever I use `~>mute` without the time argument?**__ Yep, you can. Simply type `~>opts defaultmutetimeout set <time>`. [Like this](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png). `~>opts defaultmutetimeout reset` will reset it back to being permanent.
+
 More in the next section, _FAQ_
