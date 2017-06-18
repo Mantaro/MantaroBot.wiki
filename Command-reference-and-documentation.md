@@ -99,6 +99,8 @@ Permissions:
 11. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 12. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 13. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+14. `~>leaderboard <money/rep/lvl>` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
+    * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
 
 **Game Commands**
 
