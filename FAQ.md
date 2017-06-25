@@ -34,4 +34,4 @@ _R: The feeling of helping us towards making a better bot, ability to do volume,
 
 **9.- My bot is playing music at 2x speed? What to do? Did it convert into an auto NC bot?**
 
-_R: No, it hasn't. Try `~>opts musicspeedup fix` if that doesnt help kick and re-add the bot. The issue is being investigated._
+_R: No, it hasn't. Try `~>opts musicspeedup fix` while the bot is playing music, if that doesnt help kick and re-add the bot. The issue is being investigated._
