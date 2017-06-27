@@ -29,7 +29,7 @@ An example can be found <a href="http://i.imgur.com/iHyQ4Ix.png">here,</a> and <
 
 ### Wanna jump even higher?
 Custom commands support what's called *modifiers*, which are a set of predetermined custom command actions which might make your commands *spicier* and better. 
-A list of those can be found <a href="https://hastebin.com/ipamoyexok.http">here,</a> so here we will see examples on how they work.
+A list of those can be found <a href="https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers">here,</a> so here we will see examples on how they work.
 The most useful ones are:
 * $(event.author.mention) `Mentions the person who executed the command.`
 * $(event.me.mention) `Mentions mantaro.`
