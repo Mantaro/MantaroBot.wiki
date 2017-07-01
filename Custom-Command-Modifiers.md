@@ -53,7 +53,7 @@
 * **$(event.me.game)**:
     * This will return the current playing game of Mantaro. (Note: this will always be "Hold on to your seatbelts") [Like this.](https://image.prntscr.com/image/5q0UeMiTSLSFIkhkx-BjgA.png)
 * **$(event.me.status)**:
-    * This will return the current online status of Mantaro. (Note: this will always be "Online" unless the bot crashed.) [Like this.](https://image.prntscr.com/image/v1TZFFwPSNGrii8dPPEQNg.png)
+    * This will return the current online status of Mantaro. (Note: this will always be "Online".) [Like this.](https://image.prntscr.com/image/v1TZFFwPSNGrii8dPPEQNg.png)
 * **$(event.me.id)**:
     * This will return the id (unique identifier) of Mantaro. [Like this.](https://image.prntscr.com/image/xOe072fmTpSHvmvncF-LQQ.png)
 * **$(event.me.avatar)**:
