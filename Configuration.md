@@ -3,7 +3,7 @@
 ### Options
 _**You can get a list of all options without going to this wiki by doing:**_ `~>opts ls` or `~>opts list`. [Preview.](https://image.prntscr.com/image/u2yB_RKeTwWYx1oLL95Xyg.png)
 
-_**You can get additional help on how properly use an option by running their help:**_ `~>opts help <opts>`. [Like this.](https://image.prntscr.com/image/wJ2-5AYpSROc6SV11bJBNw.png)
+_**You can get additional help on how to properly use an option by running their help:**_ `~>opts help <opts>`. [Like this.](https://image.prntscr.com/image/wJ2-5AYpSROc6SV11bJBNw.png)
 
 _______How do I change the prefix?_______ Well, simple, you do `~>opts prefix set <prefix>` and you'll be set! <a href="http://i.imgur.com/OIzCHnh.png">(Example of a query)</a>
 
