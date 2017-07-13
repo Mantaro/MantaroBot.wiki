@@ -201,7 +201,7 @@ Permissions:
 12. `~>urban <term>`: Search urban dictionary for something.
 13. `~>weather <location>`: Shows the current weather in the region specified.
 14. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
-15. `~>remindme <riminder> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png)
+15. `~>remindme <reminder> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png)
 
 **Misc Commands**
 
