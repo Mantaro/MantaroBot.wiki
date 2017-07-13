@@ -1,5 +1,7 @@
 Want a gif added? Visit the [support guild](https://discordapp.com/invite/cMTmuPa) and suggest it in the gif-suggestion channel.
 
+Yes, this list is extremly outdated. Blame Lars and only him. Go to the Support guild and ping him so he eventually updates it.
+
 **Bite Images and Sources**
 
 * `http://i.imgur.com/QQQITyv.gif` Omamori Himari
