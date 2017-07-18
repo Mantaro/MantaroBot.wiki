@@ -13,8 +13,6 @@ As of `4.4.1_23` multiple command responses can no longer be created using `;` a
 ### Simple command example:
 Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom new <name> <reply>` <a href="http://i.imgur.com/Fs8jbjv.png">like this</a>. Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
 
-To add multiple replies to it just create a command with replies separated by `;`, <a href="http://i.imgur.com/91L8gOm.png">like this</a>.
-
 ### Let's jump a little bit higher.
 Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom new <name> imgembed:<image>` <a href="http://i.imgur.com/QOlznhA.png">like this (easy, huh?)</a>.
 
