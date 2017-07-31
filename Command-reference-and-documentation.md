@@ -20,9 +20,9 @@ Permissions:
 4. `~>pause`: Pauses the music Player.
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
     * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
+    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
-    * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Reacting to the 1, 2, 3 or 4 that appears on the message will then play the selected song.
+    * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
 6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
     * **Example 1:** `~>queue` will return with page 1 of the current song queue.
     * **Example 2:** `~>queue 2` will return with page 2 of the current queue. (If reaction menus are disabled)
