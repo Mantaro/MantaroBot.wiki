@@ -17,7 +17,7 @@ Permissions:
 1. `~>forceskip`: Forces the song to be skipped. *Admin permissions required.*
 2. `~>move {vc}`: Will move Mantaro to the Voice-Chat you specified. For example `~>move Music 1`. If no Voice-Chat was specified it will move Mantaro to the channel you are currently in.
 3. `~>np`: Displays the song that is currently playing with timestamps.
-4. `~>pause`: Pauses the music Player.
+4. `~>pause`: Pauses the music Player or unpause the player if already paused.
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
     * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
     * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
