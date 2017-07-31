@@ -72,6 +72,8 @@ Permissions:
 14. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
 15. `~>pout <@mention>`: Pout at someone on the server 
     * **Example:** `~>pout @Kodehawa#3457`
+15. `~>nuzzle <@mention>`: Nuzzle someone on the server 
+    * **Example:** `~>nuzzle @Kodehawa#3457`
 
 **Currency Commands**
 
@@ -99,8 +101,10 @@ Permissions:
 11. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 12. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 13. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
-14. `~>leaderboard <money/rep/lvl>` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
+14. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
+15. `~>balance {@mention}` Returns your current amount of money or the amount of money of the person that was mentioned.
+16. `~>slots` Uses 50 of your hard earned credits to roll the slot machine. If you win you can gain up to 250 credits and you get your 50 credits back.
 
 **Game Commands**
 
