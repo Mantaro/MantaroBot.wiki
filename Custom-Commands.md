@@ -65,6 +65,10 @@ To use them you need to first separate them with commas, an example being `embed
 
 An example of a finished one can be seen <a href="http://i.imgur.com/lDqIrMI.png">here</a>. Yes, you can also use <a href="http://i.imgur.com/mtJEc7F.png">modifiers</a> in them.
 
+### Custom Eval
+So you want to use custom commands to show something, but you don't actually want to create the command? Sure thing.
+Using `~>custom eval` allows you to evaluate (simulate) a custom command without creating it. It supports everything that you can find in this guide. [Here is an example.](http://i.imgur.com/OgE9aLp.png)
+
 ### Let's go to the actual final level. Conditional Customs.
 
 _**"If and else" commands:**_
