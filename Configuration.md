@@ -33,6 +33,8 @@ You can also disable certain commands in only one channel by doing `~>opts serve
 
 Ok, next level. You can also disable entire categories `~>opts category enable/disable <category>` [like this.](https://i.gyazo.com/c77ea137f903ef9e1d8cb7cf01715552.png)
 
+ok, final level I promise ~~no I don't~~. You can also disable an entire category in only one channel by using `~>opts category specific enable/disable <category> <channel name>` [like this.](http://i.imgur.com/jTMJcDi.png)
+
 _**Can I do modlogs?**_ Of course. You only need to do `~>opts logs enable <log channel name>` <a href="http://i.imgur.com/dF7b0R8.png">like this.</a> You're good to go! To disable them just do `~>opts logs disable`
 
 _**How do I lock the bot in only one music channel?**_ You can do that by doing `~>opts music channel <channel name>` and choosing from the list it gives you (or if it's just one, you're good to go) <a href="http://i.imgur.com/VtGvOZ8.png">like this.</a> (This example was done in the dev instance, be mindful the prefix is always `~>`). If you want to make Mantaro able to play on all Voice chats again you can use `~>opts music clear`.
