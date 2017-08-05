@@ -104,7 +104,7 @@ Permissions:
 14. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
 15. `~>balance {@mention}` Returns your current amount of money or the amount of money of the person that was mentioned.
-16. `~>slots` Uses 50 of your hard earned credits to roll the slot machine. If you win you can gain up to 250 credits and you get your 50 credits back.
+16. `~>slots {amount|-useticket}` Uses the amount of credits of specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slotticket" and use that instead by using `~slots -useticket`.
 
 **Game Commands**
 
@@ -198,14 +198,15 @@ Permissions:
 5. `~>custom <remove|rm> <name>`: Removes a custom command.
 6. `~>custom import <search>`: Imports a custom command by its name from another guild.
 7. `~>custom <list|ls>`: Shows all custom commands for this guild. 
-8. `~>dictonary <word>`: Searches for the meaning of the word specified.
-9. `~>google <search term>`: Search google for something. Will return 4 results.
-10. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
-11. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
-12. `~>urban <term>`: Search urban dictionary for something.
-13. `~>weather <location>`: Shows the current weather in the region specified.
-14. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
-15. `~>remindme <reminder> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png)
+8. `~>custom eval`: Evaluates (Simulates) a custom command without creating it.
+9. `~>dictonary <word>`: Searches for the meaning of the word specified.
+10. `~>google <search term>`: Search google for something. Will return 4 results.
+11. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+12. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
+13. `~>urban <term>`: Search urban dictionary for something.
+14. `~>weather <location>`: Shows the current weather in the region specified.
+15. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
+16. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
 
 **Misc Commands**
 
