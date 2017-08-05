@@ -72,5 +72,3 @@ _**Can I exclude people from my modlogs?**_ Yep, you can simply type `~>opts mod
 _**Can I set a default mute timeout for whenever I use `~>mute` without the time argument?**_ Yep, you can. Simply type `~>opts defaultmutetimeout set <time>` [like this](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png). `~>opts defaultmutetimeout reset` will reset it back to being permanent.
 
 _**The bot is playing music at 2x or more speed?**_ Try using `~>opts musicspeedup fix` while the bot is playing music if that does not help kick and readd the bot.
-
-More in the next section, _FAQ_
