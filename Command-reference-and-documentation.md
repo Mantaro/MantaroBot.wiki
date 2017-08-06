@@ -109,7 +109,7 @@ Permissions:
 
 **Game Commands**
 
-1. `~>game <pokemon/character> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters.
+1. `~>game <pokemon/character/number> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters or guessing the number.
     * **Example 1:** `~>game pokemon` will start a guess the pokemon game with only you.
     * **Example 2:** `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
