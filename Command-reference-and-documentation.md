@@ -44,7 +44,7 @@ Permissions:
 
 **Action Commands**
 
-1. `~>action <bleach/facedesk/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating.
+1. `~>action <bleach/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating.
    * **Example:** `~>action facedesk`
 2. `~>bite <@mention>: Bite someone on the server.` 
    * **Example:** `~>bite @Kodehawa#3457`
@@ -74,6 +74,7 @@ Permissions:
     * **Example:** `~>pout @Kodehawa#3457`
 15. `~>nuzzle <@mention>`: Nuzzle someone on the server 
     * **Example:** `~>nuzzle @Kodehawa#3457`
+16. `~>facedesk`: Smash your head on a desk i guess?
 
 **Currency Commands**
 
