@@ -105,7 +105,7 @@ Permissions:
 14. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
 15. `~>balance {@mention}` Returns your current amount of money or the amount of money of the person that was mentioned.
-16. `~>slots {amount|-useticket}` Uses the amount of credits of specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slotticket" and use that instead by using `~slots -useticket`.
+16. `~>slots {amount|-useticket}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket`.
 
 **Game Commands**
 
