@@ -45,7 +45,7 @@ Permissions:
 **Action Commands**
 
 1. `~>action <bleach/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating.
-   * **Example:** `~>action facedesk`
+   * **Example:** `~>action nom`
 2. `~>bite <@mention>: Bite someone on the server.` 
    * **Example:** `~>bite @Kodehawa#3457`
 3. `~>bloodsuck <@mention>: Suck someone's blood on the server.` 
