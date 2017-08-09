@@ -224,5 +224,5 @@ Permissions:
 9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
 10. `~>quote random`: Prints a random saved quote.
 11. `~>randomfact`: Send a random fact. Duh.
-12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`
+12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
