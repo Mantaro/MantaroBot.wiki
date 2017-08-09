@@ -31,6 +31,8 @@
     * This will return the Voice Region of the guild the command was used in [Like this.](https://image.prntscr.com/image/j5UZhIxxSDmGN14YbiR5mg.png)
 * **$(event.guild.publicChannel)**:
     * This will return the channel mention of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/ErqHjjA7SmaQLilSYteLPQ.png)
+
+  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
 * **$(event.guild.publicChannel.topic)**:
     * This will return the channel topic of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/fhHrqGOFTrysMfEU31dlVw.png)
 * **$(event.guild.publicChannel.name)**:
