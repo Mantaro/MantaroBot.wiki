@@ -23,10 +23,9 @@ Permissions:
     * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
     * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
-6. `~>queue {page number/clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
-    * **Example 1:** `~>queue` will return with page 1 of the current song queue.
-    * **Example 2:** `~>queue 2` will return with page 2 of the current queue. (If reaction menus are disabled)
-    * **Example 3:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
+6. `~>queue {clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
+    * **Example 1:** `~>queue` will return current song queue using the arrow reactions will change pages if multiple.
+    * **Example 2:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
 7. `~>removetrack <tracknumber/trackrange/first/next/last>`: Removes given track(s) from the queue.
     * **Example 1:** `~>removetrack first` will remove the first track in the queue.
     * **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
