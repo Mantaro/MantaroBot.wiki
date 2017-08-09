@@ -38,7 +38,7 @@ Permissions:
 11. `~>shuffle`: Shuffles the queue. Duh.
 12. `~>skip`: Skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
 13. `~>stop`: Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.
-14. `~>volume <percentage>`: **Mantaro premium feature**. Sets the volume to the percentage specified (1-100).
+14. `~>volume <check/percentage>`: **Mantaro premium feature**. Sets the volume to the percentage specified (1-100). Using check instead of a number will show the current volume.
 15. `~>forceplay <search term>` Plays the first song it finds. 
 
 **Action Commands**
