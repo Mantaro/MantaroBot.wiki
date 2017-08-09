@@ -157,16 +157,16 @@ Permissions:
 **Moderation Commands** 
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
 
-1. `~>ban <@mention> {reason}`: Bans the mentioned member from the server and deletes all of their messages from the last 7 days. 
+1. `~>ban <@mention(s)> {reason}`: Bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>ban @Adam#9261`.
-2. `~>kick <@mention> {reason}`: Kicks the mentioned member from the server. 
+2. `~>kick <@mention(s)> {reason}`: Kicks the mentioned member(s) from the server. 
     * **Example:** `~>kick @Adam#9261`.
 3. `~>mute <@mention> {reason} <-time <time>>`: Mutes the mentioned member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
 4. `~>prune <amount>`: Deletes a given amount of messages.
-5. `~>softban <@mention> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member from the server and deletes all of their messages from the last 7 days. 
+5. `~>softban <@mention(s)> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>softban @Adam#9261`.
-6. `~>tempban <@mention> <reason> <time:<amount>>: Temporarily bans the mentioned member from the server and deletes all of their messages from the last 7 days. 
+6. `~>tempban <@mention(s)> <reason> <time:<amount>>: Temporarily bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>tempban @Adam#9261 ata time:1d` would ban Adam#9261 for 1 day.
 7. `~>opts`: More details [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
 8. `~>unmute`: Unmute the mentioned user if muted
