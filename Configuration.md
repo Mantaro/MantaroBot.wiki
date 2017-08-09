@@ -63,8 +63,6 @@ _**Someone is extremely abusing the bot on my server and I dislike it, can I exc
 
 _**I forgot all my opts settings and would like to check them what do I do?**_ If you type `~>opts check data` it will list you all your opts settings.
 
-~~_**I would rather type 1-4 than use the reactions 1-4, kinda like before, when queuing music.**_ Simply type `~>opts reactionmenus toggle` to turn reactions on or off.~~ Reactions have been disabled for now, that means this command won't do anything.
-
 _**My mute command isn't working what am I doing wrong?**_ Simply set the mute role by typing `~>opts muterole set <role>` [like so.](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
 
 _**Can I exclude people from my modlogs?**_ Yep, you can simply type `~>opts modlog blacklist @mention` [like this](https://i.gyazo.com/8e6c3d8940f48cf30756cbd579cb46cd.png) Using whitelist instead of blacklist will revert this change.
