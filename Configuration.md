@@ -15,7 +15,7 @@ _______How about setting up a message for all the people who join/leave my serve
 * $(event.user.mention) _Mentions the user who joined_
 * $(event.user.name) _Says the name of the person who joined/left_
 * $(event.guild.name) _Says the name of the server the person joined/left_
-* $(event.channel.mention) Mentions the channel the bot said that in_
+* $(event.channel.mention) _Mentions the channel the bot said that in_
 
 To disable this just do `~>opts usermessage resetdata`.
 
