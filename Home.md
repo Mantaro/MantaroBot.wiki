@@ -2,6 +2,13 @@
 
 I hope you like your time with it, in this page you'll find quite a lot of information in regards on how to use it.
 
-**To get started, click a category in the "Pages" sidebar.**
+**To get started, click a category in the "Pages" sidebar** or click one of the following:
+   * [Command usage.](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)
+   * [FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)
+   * [Server configuration.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
+   * [Learning and using custom commands.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+   * [Understanding custom command modifiers.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
+   * [Gif reference.](https://github.com/Mantaro/MantaroBot/wiki/Gif-reference)
+
 
 See you!
