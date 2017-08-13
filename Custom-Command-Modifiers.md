@@ -29,26 +29,7 @@
     * This will return the avatar url of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/ZcIXa3tHRkeZLSGRxlmrQQ.png)
 * **$(event.guild.region)**:
     * This will return the Voice Region of the guild the command was used in [Like this.](https://image.prntscr.com/image/j5UZhIxxSDmGN14YbiR5mg.png)
-* **$(event.guild.publicChannel)**:
-    * This will return the channel mention of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/ErqHjjA7SmaQLilSYteLPQ.png)
 
-  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
-* **$(event.guild.publicChannel.topic)**:
-    * This will return the channel topic of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/fhHrqGOFTrysMfEU31dlVw.png)
-
-  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
-* **$(event.guild.publicChannel.name)**:
-    * This will return the channel name of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/vYz0uvm2SCWP0UAu8XPbVg.png)
-
-  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
-* **$(event.guild.publicChannel.id)**:
-    * This will return the channel id (unique identifier) of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/DCiJzvpVQOybb9UoO5Xx0Q.png)
-
-  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
-* **$(event.guild.publicChannel.mention)**:
-    * This will return the channel mention of the default channel of the guild the command was used in [Like this.](https://image.prntscr.com/image/-95vYDe8SpOCYYEBaidUcw.png)
-
-  *Note: This might return an error on newer guilds due to the changes made by Discord in terms of Default Channels.*
 * **$(event.guild.totalusers)**:
     * This will return the ammount of users inside the guild the command was used in [Like this.](https://image.prntscr.com/image/8zIF-uq4QDiQ9mT1tzZCbA.png)
 
