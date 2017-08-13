@@ -182,7 +182,6 @@ Permissions:
 6. `~>invite`: Get the invite necessary to add Mantaro to your server, The support server Invite, and the Patreon URL.
 7. `~>ping`: Check how fast Mantaro is responding.
 8. `~>serverinfo`: Check some server stats.
-    * *Note: This might return an error on newer guilds due to the recent changes made by Discord to Default Channels.*
 9. `~>shardinfo`: Check connectivity of all Mantaro shards (You wont really need this unless you are a Dev or Helper for Mantaro.)
 10. `~>stats {usage/vps/cmds/guilds}`: Get some stats about Mantaros VPS, most used commands, join/leave stats for guilds and usages or just general stats for Manataro.
 11. `~>userinfo {@mention}`: Shows information about your or the mentioned person's roles e.t.c..
