@@ -45,7 +45,7 @@ _**How do I add autoroles to ~>iam?**_ You do `~>opts autoroles add <name to sho
 
 _**My game or Poll isn't getting timed out!**_ Just do `~>opts lobby reset` as described in Issue #19.
 
-_**People are typing too fast! Can I enable slowmode?**_ Yes, all you need to do is `~>opts slowmode toggle` to turn it on or off.
+_**People are typing too fast! Can I enable somekind of slowmode?**_ Yes, all you need to do is `~>opts slowmode toggle` (1 message/3seconds) to turn it on or off. Or you can use `~>opts antispam toggle` (3 message/3seconds).
 
 _**I don't like people advertising their discord on my server, is there some protection for that?**_ Yep, simply type `~>opts linkprotection toggle` to turn it on or off.
 
