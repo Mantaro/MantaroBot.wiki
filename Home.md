@@ -9,6 +9,8 @@ I hope you like your time with it, in this page you'll find quite a lot of infor
    * [Learning and using custom commands.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
    * [Understanding custom command modifiers.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
    * [Gif reference.](https://github.com/Mantaro/MantaroBot/wiki/Gif-reference)
+   * [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
+
 
 
 See you!
