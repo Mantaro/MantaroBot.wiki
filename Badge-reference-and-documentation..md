@@ -1,7 +1,9 @@
-## What are badges?
+**What are badges?**
+
 Badges are basically achievements that will you can gain. Badges will show on your profile in the order shown below. Additionally the Badge icon of your highest badge will be drawn onto you profile picture in the embeds thumbnail. [Here is a preview of how a profile might look.](http://i.imgur.com/0knajGU.png)
 
-## All Badges and how to get them.
+**All Badges and how to get them.**
+
 | Badge Name      | Badge Icon                          | Description                                                                        | How to                                                                                                         | Currently Obtainable? |
 |-----------------|-------------------------------------|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|-----------------------|
 | Developer       | ![](http://i.imgur.com/R5MoVC5.png) | Currently a Mantaro Developer                                                      | Every Mantaro Developer will automatically gain this badge.                                                    | Yes                   |
