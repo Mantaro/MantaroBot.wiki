@@ -41,7 +41,7 @@ _**How do I lock the bot in only one music channel?**_ You can do that by doing 
 
 _**Can I exclude a channel from logs?**_ Yup. You just do `~>opts logs exclude <name>` <a href="http://i.imgur.com/bQVmM48.png"> like this.</a> Also, you can use `~>opts logs exclude remove <name>`<a href="http://i.imgur.com/1CQqVrU.png"> like this.</a> To clear all of them just do `~>opts logs exclude clear`
 
-_**How do I add autoroles to ~>iam?**_ You do `~>opts autoroles add <name to show> <name of the role>` <a href="http://i.imgur.com/Vr7JsUw.png">like this.</a>. That's it, now it should show in `~>iam list` and be auto-assignable. To remove it just do `~>opts autoroles remove <name>`
+_**How do I add autoroles to ~>iam?**_ You do `~>opts autoroles add <name to show> <name of the role>` <a href="http://i.imgur.com/Vr7JsUw.png">like this.</a>. That's it, now it should show in `~>iam list` and be auto-assignable. To remove it just do `~>opts autoroles remove <name>`. You can also use `~>opts autoroles clear` to remove _all_ autoroles.
 
 _**My game or Poll isn't getting timed out!**_ Just do `~>opts lobby reset` as described in Issue #19.
 
