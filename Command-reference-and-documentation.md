@@ -164,10 +164,10 @@ Permissions:
     * **Example:** `~>kick @Adam#9261`.
 3. `~>mute <@mention> {reason} <-time <time>>`: Mutes the mentioned member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
-4. `~>prune <amount/@mention/bot>`: Deletes a messages.
-    * **Example 1:** `~>prune 60` will delete the last 60 message (excluding messages that are older than 14 days). Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
-    * **Example 2:** `~>prune @mention 70` will delete the last 70 message send by the mentioned user (excluding messages that are older than 14 days). Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
-    * **Example 3:** `~>prune bot` will delete the last 100 reponses and command-calls from Mantaro (excluding messages that are older than 14 days).
+4. `~>prune <amount/@mention/bot>`: Deletes messages (excluding messages that are older than 14 days).
+    * **Example 1:** `~>prune 60` will delete the last 60 message. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
+    * **Example 2:** `~>prune @mention 70` will delete the last 70 message send by the mentioned user. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
+    * **Example 3:** `~>prune bot` will delete the last 100 reponses and command-calls from Mantaro
 5. `~>softban <@mention(s)> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>softban @Adam#9261`.
 6. `~>tempban` <@mention(s)> <reason> <time:<amount>>: Temporarily bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
