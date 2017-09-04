@@ -12,7 +12,7 @@ By using the bot in any way or triggering the use of its systems you agree to be
 
 -------------------------------
 
-**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted, and you agree to all of this**
+**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted without warning, and you agree to all of the terms of this agreement**
 
 -------------------------------
 
