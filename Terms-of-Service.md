@@ -45,9 +45,9 @@ By using the bot in any way or triggering the use of its systems you agree to be
 
 The information is highly confidential and won't be sold or used by any other purpose that's not specific to the functionality of the bot.
 
-3.2.- *Usage and cheating/botting*: Cheating is *completely* prohibited, as well as botting. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely.
+3.2.- *Usage and cheating/botting*: Cheating is *completely* prohibited, as well as botting. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
 
-3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated** and the end user will be blocked from using the bot.
+3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated**, its data deleted without prior warning and the end user will be blocked from using the bot.
 
 3.4.- *Appeals*: It's possible to file a full appeal with the reasons on *why* you want to be unblocked from using the bot by sending an apology letter regarding the following points: 
 
