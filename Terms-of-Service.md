@@ -29,7 +29,7 @@ By using the bot in any way or triggering the use of its systems you agree to be
 
 2.- Music and Transmission.
 
-2.1.- *Responsability*: The end user assumes all responsability for the streaming of any copyrighted material.
+2.1.- *Responsibility*: The end user assumes all responsibility for the streaming of any copyrighted material.
 
 2.2.- *Services*: The music streaming services provided by the bot are subject to change, without prior notice and in any case.
 
