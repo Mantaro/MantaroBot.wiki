@@ -45,7 +45,7 @@ This might be change, prior warning, at any time.
 
 **3.- Use of the Mantaro's "currency" and game system**
 
-3.1.- You agree that _all_ data you provide to the bot _through commands_ and _that specifically or implicitly means it will be saved *will* be saved forever, on a database located on a remote location.
+3.1.- You agree that _all_ data you provide to the bot _through commands_ and that specifically or implicitly means it will be saved *will* be saved forever, on a database located on a remote location.
 
 The information is highly confidential and won't be sold or used by any other purpose that's not specific to the functionality of the bot.
 
