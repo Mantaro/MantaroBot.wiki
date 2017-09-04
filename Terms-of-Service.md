@@ -53,7 +53,7 @@ The information is highly confidential and won't be sold or used by any other pu
 
 * The reason of why you cheated
 * Why you won't cheat again
-* Why we should trust you.
+* Why should we trust you.
 
 3.5.- *Account deletion*: We will delete your account and all the data associated with it on request, done through the support guild or by sending a DM to Kodehawa#3457.
 
