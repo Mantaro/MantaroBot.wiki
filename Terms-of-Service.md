@@ -8,6 +8,7 @@ Kodehawa (and the other developers of Mantaro) has developed a Discord(tm) Bot (
 
 By using the bot in any way or triggering the use of its systems you agree to be bound by this Agreement to all of its extent.
 
+**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted, and you agree to all of this**
 
 
 **By using the bot, either by accessing its commands or using any of its features, you affirm that you have read this agreement, understands it and agrees to be bound by it.**
@@ -15,7 +16,7 @@ By using the bot in any way or triggering the use of its systems you agree to be
 -------------------------------
 
 
-1.- The bot and its systems
+**1.- The bot and its systems**
 
 1.1.- *The bot and its systems*: The bot (or if you prefer, Mantaro) consists in a tool, designed to make your experience using Discord(tm) more pleasurable and easier. Mantaro is designed to provide funcionality when, and only when, it's added to a Discord(tm) guild ("server").
 
@@ -27,7 +28,7 @@ By using the bot in any way or triggering the use of its systems you agree to be
 --------------------------------------------------------------
 
 
-2.- Music and Transmission.
+**2.- Music and Transmission.**
 
 2.1.- *Responsibility*: The end user assumes all responsibility for the streaming of any copyrighted material.
 
@@ -39,7 +40,7 @@ By using the bot in any way or triggering the use of its systems you agree to be
 -------------------------------
 
 
-3.- Use of the Mantaro's "currency" and game system
+**3.- Use of the Mantaro's "currency" and game system**
 
 3.1.- You agree that _all_ data you provide to the bot _through commands_ and _that specifically or implicitly means it will be saved *will* be saved forever, on a database located on a remote location.
 
@@ -61,7 +62,7 @@ The information is highly confidential and won't be sold or used by any other pu
 -------------------------------
 
 
-4.- Premium Features
+**4.- Premium Features**
 
 4.1.- All premium features of the bot are active only for the time you, either bought it (by an one-time donation) or **until you stop pledging**
 
@@ -73,20 +74,20 @@ The information is highly confidential and won't be sold or used by any other pu
 -------------------------------
 
 
-5.- Warranty and Liability.
+**5.- Warranty and Liability.**
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 
 -------------------------------
 
 
-6.- Abuse 
+**6.- Abuse**
 
 6.1.- ANY FORM OF ABUSE DONE TO THE BOT WITHOUT PROPER REPORT (ex. abusing bugs without reporting, attempting to make it crash) **WILL RESULT IN THE END USER BEING BLOCKED FROM USING THE BOT COMPLETELY, FOREVER, WITHOUT ANY POSSIBILTY OF APPEALING**
 
 -------------------------------
 
 
-7.- Acknowledge 
+**7.- Acknowledge**
 
 By using the bot, either by accessing its commands or using any of its features, you affirm that you have read this agreement, understands it and agrees to be bound by its contents.
