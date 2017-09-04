@@ -14,7 +14,7 @@ This might be change, prior warning, at any time.
 
 -------------------------------
 
-**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted without warning, and you agree to all of the terms of this agreement**
+**TL;DR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted without warning, and you agree to all of the terms of this agreement**
 
 -------------------------------
 
