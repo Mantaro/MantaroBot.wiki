@@ -8,10 +8,11 @@ Kodehawa (and the other developers of Mantaro) has developed a Discord(tm) Bot (
 
 By using the bot in any way or triggering the use of its systems you agree to be bound by this Agreement to all of its extent.
 
-**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted, and you agree to all of this**
-
-
 **By using the bot, either by accessing its commands or using any of its features, you affirm that you have read this agreement, understands it and agrees to be bound by it.**
+
+-------------------------------
+
+**TD;LR: You assume responsibility for streaming copyrighted material, cheating/botting is absolutely prohibited and might end up in all of your data being deleted, and you agree to all of this**
 
 -------------------------------
 
