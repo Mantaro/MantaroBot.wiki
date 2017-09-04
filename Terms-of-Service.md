@@ -50,9 +50,10 @@ The information is highly confidential and won't be sold or used by any other pu
 3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated** and the end user will be blocked from using the bot.
 
 3.4.- *Appeals*: It's possible to file a full appeal with the reasons on *why* you want to be unblocked from using the bot by sending an apology letter regarding the following points: 
-1.- The reason of why you cheated
-2.- Why you won't cheat again
-3.- Why we should trust you.
+
+* The reason of why you cheated
+* Why you won't cheat again
+* Why we should trust you.
 
 3.5.- *Account deletion*: We will delete your account and all the data associated with it on request, done through the support guild or by sending a DM to Kodehawa#3457.
 
