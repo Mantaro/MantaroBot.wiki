@@ -87,4 +87,5 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 
 7.- Acknowledge 
+
 By using the bot, either by accessing its commands or using any of its features, you affirm that you have read this agreement, understands it and agrees to be bound by its contents.
