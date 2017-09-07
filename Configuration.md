@@ -11,11 +11,11 @@ _______How do I set a nsfw channel?_______ Lewdie. You do that with `~>opts nsfw
 
 _______Can I lock custom command creation to only admins/managers?_______ Yup. Just do `~>opts admincustom true`, <a href="http://i.imgur.com/QxQHoKP.png">as follows.</a>
 
-_______How about setting up a message for all the people who join/leave my server?_______ You can do that using `~>opts usermessage channel <channel name>` <a href="http://i.imgur.com/eLsc4Zy.png">like this</a> and then you can set the messages using `~>opts usermessage joinmessage <message>` and `~>opts usermessage leavemessage <message>` <a href="http://i.imgur.com/ipFEBzv.png">as follows</a>. Avaliable args are: 
-* $(event.user.mention) _Mentions the user who joined_
-* $(event.user.name) _Says the name of the person who joined/left_
-* $(event.guild.name) _Says the name of the server the person joined/left_
-* $(event.channel.mention) _Mentions the channel the bot said that in_
+_______How about setting up a message for all the people who join/leave my server?_______ You can do that using `~>opts usermessage channel <channel name>` <a href="http://i.imgur.com/eLsc4Zy.png">like this</a> and then you can set the messages using `~>opts usermessage joinmessage <message>` and `~>opts usermessage leavemessage <message>` <a href="http://i.imgur.com/ipFEBzv.png">as follows</a>. Avaliable modifiers are: 
+* $(event.user.*) _Any user modifier for the user that joined_
+* $(event.guild.*) _Any modifier for the Guild the user joined/left_
+* $(event.me.*) _Any modifier for mantaro itself_
+* For more information on what sub modifiers `event.user`, `event.guild` and `event.me` have check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages).
 
 To disable this just do `~>opts usermessage resetdata`.
 
