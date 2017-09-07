@@ -1,5 +1,4 @@
-# A list of all Modifiers that can be used in custom commands.
-### Modifiers for welcome/leave messages:
+# Modifiers for welcome/leave messages:
 * **[All of the guild modifiers below](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#guild-modifiers)**
 * **[All of the me (Mantaro modifiers below](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#me-mantaro-modifiers)**
 * **$(event.user)**:
@@ -18,6 +17,8 @@
     * This will return the id (unique identifier) of the user that joined/left.
 * **$(event.user.avatar)**:
     * This will return the avatar URL of the user that joined/left.
+# A list of all Modifiers that can be used in custom commands.
+
 ### Base modifier:
 
 * **$(event)**: 
