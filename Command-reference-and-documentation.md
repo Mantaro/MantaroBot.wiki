@@ -1,153 +1,274 @@
-**Mantaro Command Documentation**
+# Mantaro Command Documentation
 
-**Basic knowledge**
+## Basic knowledge
 
-Parameters:
+**Parameters:**
 
 * <> = Required argument.
 * {} = Optional Argument.
 
-Permissions:
+**Permissions:**
 
 * **DJ**: Anyone with the role "DJ" or the one who requested the Song.
 * **Admin**: Anyone with the Role "Bot Commander" or the role Permission "Manage Server"
-
-**Audio Commands**
+## Audio Commands
 
 1. `~>forceskip`: Forces the song to be skipped. *Admin permissions required.*
+<br></br>
+<br></br>
 2. `~>move {vc}`: Will move Mantaro to the Voice-Chat you specified. For example `~>move Music 1`. If no Voice-Chat was specified it will move Mantaro to the channel you are currently in.
+<br></br>
+<br></br>
 3. `~>np`: Displays the song that is currently playing with timestamps.
+<br></br>
+<br></br>
 4. `~>pause`: Pauses the music Player or unpause the player if already paused.
+<br></br>
+<br></br>
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
     * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
     * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
     * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+<br></br>
+<br></br>
 6. `~>queue {clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
     * **Example 1:** `~>queue` will return current song queue using the arrow reactions will change pages if multiple.
     * **Example 2:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permisions*
+<br></br>
+<br></br>
 7. `~>removetrack <tracknumber/trackrange/first/next/last>`: Removes given track(s) from the queue.
     * **Example 1:** `~>removetrack first` will remove the first track in the queue.
     * **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
     * **Example 3:** `~>removetrack last` will remove the last track from the queue.
     * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
     * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
+<br></br>
+<br></br>
 8. `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
+<br></br>
+<br></br>
 9. `~>rewind <time>`: Will rewind the song back by the time given. (Example `~>rewind 1m20s`).
+<br></br>
+<br></br>
 10. `~>skipahead <time>`: Will skip the song forward by the time given. (Example `~>skipahead 1m20s`).
+<br></br>
+<br></br>
 11. `~>shuffle`: Shuffles the queue. Duh.
+<br></br>
+<br></br>
 12. `~>skip`: Skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
+<br></br>
+<br></br>
 13. `~>stop`: Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.
+<br></br>
+<br></br>
 14. `~>volume <check/percentage>`: **Mantaro premium feature**. Sets the volume to the percentage specified (1-100). Using check instead of a number will show the current volume.
+<br></br>
+<br></br>
 15. `~>forceplay <search term>` Plays the first song it finds. 
 
-**Action Commands**
+## Action Commands
 
 1. `~>action <bleach/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating.
    * **Example:** `~>action nom`
-2. `~>bite <@mention>: Bite someone on the server.` 
+<br></br>
+<br></br>
+2. `~>bite <@mention>`: Bite someone on the server.` 
    * **Example:** `~>bite @Kodehawa#3457`
-3. `~>bloodsuck <@mention>: Suck someone's blood on the server.` 
+<br></br>
+<br></br>
+3. `~>bloodsuck <@mention>`: Suck someone's blood on the server.` 
    * **Example:** `~>bloodsuck @Kodehawa#3457`
-4. `~>kiss <@mention>: Kiss someone on the server.` 
+<br></br>
+<br></br>
+4. `~>kiss <@mention>`: Kiss someone on the server.` 
    * **Example:** `~>kiss @Kodehawa#3457`
-5. `~>hug <@mention>: Hug someone on the server.` 
+<br></br>
+<br></br>
+5. `~>hug <@mention>`: Hug someone on the server.` 
    * **Example:** `~>hug @Kodehawa#3457`
-6. `~>pat <@mention>: Pat someone on the server.` 
+<br></br>
+<br></br>
+6. `~>pat <@mention>`: Pat someone on the server.` 
    * **Example:** `~>pat @Kodehawa#3457`
-7. `~>poke <@mention>: Poke someone on the server.` 
+<br></br>
+<br></br>
+7. `~>poke <@mention>`: Poke someone on the server.` 
    * **Example:** `~>poke @Kodehawa#3457`
-8. `~>slap <@mention>: Slap someone on the server.` 
+<br></br>
+<br></br>
+8. `~>slap <@mention>`: Slap someone on the server.` 
    * **Example:** `~>slap @Kodehawa#3457`
-9. `~>tickle <@mention>: Tickle someone on the server.` 
+<br></br>
+<br></br>
+9. `~>tickle <@mention>`: Tickle someone on the server.` 
    * **Example:** `~>tickle @Kodehawa#3457`
-10. `~>highfive <@mention>: Highfive someone on the server.` 
+<br></br>
+<br></br>
+10. `~>highfive <@mention>`: Highfive someone on the server.` 
     * **Example:** `~>highfive @Kodehawa#3457`
-11. `~>lewd {@mention}: Call something or someone lewd.` 
+<br></br>
+<br></br>
+11. `~>lewd {@mention}`: Call something or someone lewd.` 
     * **Example:** `~>lewd` or `~>lewd @Kodehawa#3457`
+<br></br>
+<br></br>
 12. `~>meow {@mention}`: Meow at something or someone. 
     * **Example:** `~>meow` or `~>meow @Kodehawa#3457`
+<br></br>
+<br></br>
 13. `~>greet`: Send a greeting in a random langauge.
+<br></br>
+<br></br>
 14. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
+<br></br>
+<br></br>
 15. `~>pout <@mention>`: Pout at someone on the server 
     * **Example:** `~>pout @Kodehawa#3457`
+<br></br>
+<br></br>
 15. `~>nuzzle <@mention>`: Nuzzle someone on the server 
     * **Example:** `~>nuzzle @Kodehawa#3457`
+<br></br>
+<br></br>
 16. `~>facedesk`: Smash your head on a desk i guess?
 
-**Currency Commands**
+## Currency Commands
 
 1. `~>daily {@mention}`: Claim your Daily credits. You can only claim them once every 24 hours. Mentioning someone will give your daily credits to them instead.
+<br></br>
+<br></br>
 2. `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
     * **Example 1:** `~>gamble all` Gamble all your credits at once.
     * **Example 2:** `~>gamble half` Gamble half of your credits at once.
     * **Example 3:** `~>gamble quarter` Gamble 1/4 of your credits at once.
     * **Example 4:** `~>gamble 30` Gamble 30 credits at once.
+<br></br>
+<br></br>
 3. `~>inventory`: Shows your current inventory and item stats.
+<br></br>
+<br></br>
 4. `~>loot`: Loot the chat for possible credits and items. (Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.)
+<br></br>
+<br></br>
 5. `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
     * **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
     * **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
     * **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
     * **Example 4:** `~>market sell all` will sell all your items.
     * **Example 5:** `~>market sell all calculate` will return the amount of credits you would gain for selling all your items.
+<br></br>
+<br></br>
 6. `~>profile {@mention}`: Look at your own or the mentioned person's profile. 
     * **Example:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
+<br></br>
+<br></br>
 7. `~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
     * **Example:** `~>profile description set Hi` will set your description to "Hi"
+<br></br>
+<br></br>
 8. `~>profile timezone <location or timezone>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+<br></br>
+<br></br>
 9. `~>rep <@mention>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+<br></br>
+<br></br>
 10. `~>richest`: Shows the globally richest people.
+<br></br>
+<br></br>
 11. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+<br></br>
+<br></br>
 12. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+<br></br>
+<br></br>
 13. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+<br></br>
+<br></br>
 14. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
+<br></br>
+<br></br>
 15. `~>balance {@mention}` Returns your current amount of money or the amount of money of the person that was mentioned.
+<br></br>
+<br></br>
 16. `~>slots {amount|-useticket}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket`.
+<br></br>
+<br></br>
 17. `~>badges {@mention}` Show a list of your own badges or a list of the badges from the mentioned user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 
-**Game Commands**
+## Game Commands
 
 1. `~>game <pokemon/character/number> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters or guessing the number.
     * **Example 1:** `~>game pokemon` will start a guess the pokemon game with only you.
     * **Example 2:** `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
+<br></br>
+<br></br>
 2. `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
     * **Example 1:** `~>osustats user xasuma` will return the player stats of xasuma.
     * **Example 2:** `~>osustats recent xasuma` will return the most recent song stats of xasuma.
     * **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
+<br></br>
+<br></br>
 3. `~>trivia {@mention(s)/@role(s)}`: Asks for the answer to a random trivia question
     * **Example 1:** `~>trivia` will start a trivia game with only you.
     * **Example 2:** `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
     * **Example 3:** `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
 
-**Image Commands**
+## Image Commands
 
 1. `~>cat`: Returns a cute cat image.
+<br></br>
+<br></br>
 2. `~>catgirl {nsfw}`: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
+<br></br>
+<br></br>
 3. `~>e621 get <page> <imagenumber>` Returns an image from e621. 
     * **Example** `~>e621 get 1 10` will send the 10th image of Page 1 from e621. Not giving any page or image number will give you a random image. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+<br></br>
+<br></br>
 4. `~>e621 tags <tag> <imagenumber>` Returns an image from e621 with a specific tag. Example `~>e621 tags Flat 10` will send the 10th image of the tag Flat from e621. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+<br></br>
+<br></br>
 5. `~>konachan get <page> <imagenumber>` Returns an image from konachan.
     * **Example** `~>konachan get 1 10` will send the 10th image of Page 1 from konachan. Not giving any page or image number will give you a random image.
+<br></br>
+<br></br>
 6. `~>konachan tags <tag> <imagenumber>` Returns an image from konachan with a specific tag. 
     * **Example** `~>konachan tags Flat 10` will send the 10th image of the tag Flat from konachan.
+<br></br>
+<br></br>
 7. `~>rule34 get <page> <imagenumber>` Returns an image from rule34. 
     * **Example** `~>rule34 get 1 10` will send the 10th image of Page 1 from rule34. Not giving any page or image number will give you a random image. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
 8. `~>rule34 tags <tag> <imagenumber>` Returns an image from rule34 with a specific tag. Example `~>rule34 tags Flat 10` will send the 10th image of the tag Flat from rule34. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+<br></br>
+<br></br>
 9. `~>yandere get <page> <safe/explicit> <imagenumber>` Returns an image from yandere with a specific rating. 
     * **Example** `~>yandere get 1 safe 10` will send the 10th image of Page 1 from yandere with a safe rating. Not giving any page or image number will give you a random image. (Explicit can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+<br></br>
+<br></br>
 10. `~>yandere tags <tag> <safe/explicit> <imagenumber>` Returns an image from yandere with a specific tag and rating. 
     * **Example** `~>yandere tags Flat safe 10` will send the 10th image of the tag Flat from yandere with a safe rating. (Explicit can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
 
-**Fun Commands**
+## Fun Commands
 
 1. `~>anime <anime name>`: Searches for the anime specified.
+<br></br>
+<br></br>
 2. `~>character <name>`: Searches for the anime character specified.
+<br></br>
+<br></br>
 3. `~>coinflip <flip ammount>`: Flip the coin once or multiple times.
+<br></br>
+<br></br>
 4. `~>marry <@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`
+<br></br>
+<br></br>
 5. `~>marry divorce`: Attend the single life again.
+<br></br>
+<br></br>
 6. `~>ratewaifu <text>`: Rate your waifu from 0-100. Example: `~>ratewaifu Trump`
 7. `~>roll {-amount <amount>} {-size <dice size>}`: Roll the dice. 
     * **Example 1:** `~>roll` will roll the dice once with a max value of 6.
@@ -155,80 +276,172 @@ Permissions:
     * **Example 3:** `~>roll -size 2` will roll the dice once with a max value of 2.
     * **Example 4:** `~>roll -amount 2 -size 2` will roll the dice twice with a max value of 2.
 
-**Moderation Commands** 
+## Moderation Commands
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
 
 1. `~>ban <@mention(s)> {reason}`: Bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>ban @Adam#9261`.
+<br></br>
+<br></br>
 2. `~>kick <@mention(s)> {reason}`: Kicks the mentioned member(s) from the server. 
     * **Example:** `~>kick @Adam#9261`.
+<br></br>
+<br></br>
 3. `~>mute <@mention> {reason} <-time <time>>`: Mutes the mentioned member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
+<br></br>
+<br></br>
 4. `~>prune <amount/@mention/bot>`: Deletes messages (excluding messages that are older than 14 days).
     * **Example 1:** `~>prune 60` will delete the last 60 message. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
     * **Example 2:** `~>prune @mention 70` will delete the last 70 message send by the mentioned user. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
     * **Example 3:** `~>prune bot` will delete the last 100 reponses and command-calls from Mantaro
+<br></br>
+<br></br>
 5. `~>softban <@mention(s)> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>softban @Adam#9261`.
+<br></br>
+<br></br>
 6. `~>tempban` <@mention(s)> <reason> <time:<amount>>: Temporarily bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>tempban @Adam#9261 ata time:1d` would ban Adam#9261 for 1 day.
+<br></br>
+<br></br>
 7. `~>opts`: More details [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
+<br></br>
+<br></br>
 8. `~>unmute`: Unmute the mentioned user if muted
 
 
-**Info commands**
+## Info commands
 
 1. `~>about`: Get Mantaro's information.
+<br></br>
+<br></br>
 2. `~>about credits`: See who contributed to Mantaro.
+<br></br>
+<br></br>
 3. `~>about patreon`: See who is supporting Mantaro via Patreon.
+<br></br>
+<br></br>
 4. `~>avatar {@mention}`: Grab your own avatar or the mentioned person's avatar.
+<br></br>
+<br></br>
 5. `~>help {command}`: Get all commands or, if you specify a command, get more information on the command specified.
+<br></br>
+<br></br>
 6. `~>invite`: Get the invite necessary to add Mantaro to your server, The support server Invite, and the Patreon URL.
+<br></br>
+<br></br>
 7. `~>ping`: Check how fast Mantaro is responding.
+<br></br>
+<br></br>
 8. `~>serverinfo`: Check some server stats.
+<br></br>
+<br></br>
 9. `~>shardinfo`: Check connectivity of all Mantaro shards (You wont really need this unless you are a Dev or Helper for Mantaro.)
+<br></br>
+<br></br>
 10. `~>stats {usage/vps/cmds/guilds}`: Get some stats about Mantaros VPS, most used commands, join/leave stats for guilds and usages or just general stats for Manataro.
+<br></br>
+<br></br>
 11. `~>userinfo {@mention}`: Shows information about your or the mentioned person's roles e.t.c..
 
-**Utillity Commands**
+## Utillity Commands
 
 1. `~>birthday <date/remove/month>`: Set/Remove your own birthday or show everyone with a birthday this month.
     * **Example 1:** `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
     * **Example 2:** `~>birthday remove` will remove your current birthday.
     * **Example 3:** `~>birthday month` will show all birthdays of the current month in the server you are on.
+<br></br>
+<br></br>
 2. `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`: Chooses randomly between multiple options.
+<br></br>
+<br></br>
 3. `~>custom new <name> <response>`: Creates a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+<br></br>
+<br></br>
 4. `~>custom add <name> <response>`: Adds a reponse to an existing custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+<br></br>
+<br></br>
 5. `~>custom <remove|rm> <name>`: Removes a custom command.
+<br></br>
+<br></br>
 6. `~>custom import <search>`: Imports a custom command by its name from another guild.
+<br></br>
+<br></br>
 7. `~>custom <list|ls>`: Shows all custom commands for this guild. 
+<br></br>
+<br></br>
 8. `~>custom eval`: Evaluates (Simulates) a custom command without creating it.
+<br></br>
+<br></br>
 9. `~>custom edit <command> <response number> <new content>`: Edit a response of an existing custom command.
+<br></br>
+<br></br>
 10. `~>custom rename <old command name> <new command name>`: Rename an existing custom command.
+<br></br>
+<br></br>
 11. `~>dictonary <word>`: Searches for the meaning of the word specified.
+<br></br>
+<br></br>
 12. `~>google <search term>`: Search google for something. Will return 4 results.
+<br></br>
+<br></br>
 13. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+<br></br>
+<br></br>
 14. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
+<br></br>
+<br></br>
 15. `~>urban <term>`: Search urban dictionary for something.
+<br></br>
+<br></br>
 16. `~>weather <location>`: Shows the current weather in the region specified.
+<br></br>
+<br></br>
 17. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
+<br></br>
+<br></br>
 18. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
-19.  `~>wiki {oprs/custom/gifs/faq/commands/modifiers}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+<br></br>
+<br></br>
+19.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
 
-**Misc Commands**
+## Misc Commands
 
 1. `~>8ball <question>`: Ask the magic 8ball a question.
+<br></br>
+<br></br>
 2. `~>iam <autorolename/list)`: Applies a self-assignable role to you or lists all self-assignable roles. (Roles have to be added by an Admin using `~opts`)
+<br></br>
+<br></br>
 3. `~>iamnot`: Removes a self-assignable role from you.
+<br></br>
+<br></br>
 4. `~>misc reverse <text>`: Reverses the text you specified.
+<br></br>
+<br></br>
 5. `~>misc noble`: Responds with a random Lost Pause quote.
+<br></br>
+<br></br>
 6. `~>misc rndcolor`: Prints you a random hex color.
+<br></br>
+<br></br>
 7. `~>quote addfrom <phrase>`: Quote something someone said and save it to the guild. 
     * **Example:** `~>quote addfrom 3` will quote and save the last message containing 3.
+<br></br>
+<br></br>
 8. `~>quote removefrom <phrase>`: Remove a saved quote from the guild. 
     * **Example:** `~>quote removefrom 3` will remove the closest saved quote containing 3.
+<br></br>
+<br></br>
 9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
+<br></br>
+<br></br>
 10. `~>quote random`: Prints a random saved quote.
+<br></br>
+<br></br>
 11. `~>randomfact`: Send a random fact. Duh.
+<br></br>
+<br></br>
 12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
