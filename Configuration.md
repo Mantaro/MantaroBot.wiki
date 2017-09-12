@@ -21,6 +21,9 @@ These inlcude all the things you need for Welcome and Leave messages you can als
 To get started you will have to run the commands in the order they are in this table :>. They also support embeded messages
 check the [custom command documentation.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands) for that.
 
+For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
+
+
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Channel            | `~>opts usermessage channel `           | [Like This](http://i.imgur.com/eLsc4Zy.png) |
