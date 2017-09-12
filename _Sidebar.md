@@ -14,4 +14,4 @@ Click in "Pages" to get started or click one of these:
    * [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
    * [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
    * [Welcome/Leave Message Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
-   * [Premium Parks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
+   * [Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
