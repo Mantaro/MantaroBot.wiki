@@ -34,7 +34,8 @@ _R: Opts settings are stored and won't be reset if you happen to kick and re-add
 **8.- What do I get for donating? What is premium? how do I donate?**
 
 _R: For donating you receive Premium "keys" (not actual keys) that give you Premium. Premium includes but is not limited to: ability to do volume, ability to play songs longer than 22m and **upto** 2x money from ~>loot. In addition if you donate 4$/month via Patreon you get access to our Patreon bot which runs on a better server for lag free music. To claim your rewards please join [Mantaro Hub](https://discord.gg/uMYAyES) and tell us you donated and how much. We appreciate every dollar <3.
-Donation Methods: [PayPal](http://paypal.me/mantarobot) & [Patreon](http://patreon.com/mantaro)._
+Donation Methods: [PayPal](http://paypal.me/mantarobot) & [Patreon](http://patreon.com/mantaro).
+Check [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks) for more information._
 
 **9.- Mantaro is not properly responding to commands and/or replies with some error message containing somthing about embed links what do I do?**
 
