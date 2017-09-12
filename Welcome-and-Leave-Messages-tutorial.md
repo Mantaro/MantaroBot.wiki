@@ -42,7 +42,7 @@ Now that you understand modifiers let's move to the final level.
 
 You can also use embeds in Welcome and leave messages. To use an embed you will need to know how to work with them.
 To start you will need to start off you message with `embed:`
-followed by these one or more of these:
+followed by one or more of these:
 * title:"text"
 * description"text"
 * thumbnail:"image url"
