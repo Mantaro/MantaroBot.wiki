@@ -11,6 +11,7 @@ I hope you like your time with it, in this page you'll find quite a lot of infor
    * [Gif reference.](https://github.com/Mantaro/MantaroBot/wiki/Gif-reference)
    * [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
    * [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
+   * [Welcome/Leave Message Tutorial(https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
 
 
 
