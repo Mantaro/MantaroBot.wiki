@@ -12,6 +12,7 @@ I hope you like your time with it, in this page you'll find quite a lot of infor
    * [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
    * [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
    * [Welcome/Leave Message Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
+   * [Premium Parks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
 
 
 
