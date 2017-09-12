@@ -52,7 +52,7 @@ followed by one or more of these:
 * footer:"text"
 * footerImg:"image url"
 * author:"text"
-* authorImg:"text"
+* authorImg:"image url"
 
 Ok, yes this is complicated so let's make an example: `~>opts usermessage joinmessage embed:author:"Welcome to our server", authorImg:"https://i.imgur.com/VoVaJ0K.png", title:"Please enjoy your stay :>", description:"Please be sure to read our rules carefully thanks~", image:"https://i.imgur.com/74a2QEG.png", thumbnail:"https://i.imgur.com/bosnZ8A.jpg", color:"c91191",footer:"Server owned by MrLar", footerImg:"https://i.imgur.com/R5MoVC5.png"`
 
