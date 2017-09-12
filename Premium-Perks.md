@@ -43,7 +43,7 @@ We do not really have a set of perks for PayPal donators you will usualy get a P
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
-### >14$. - Awooosome
+### 14$ or more. - Awooosome
 - 8 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - An extra premium key for every 2 dollars more.
 - Access to the Patreon Bot which has lag free music and beta features.
