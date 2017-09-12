@@ -4,7 +4,7 @@ To get started you will first have to set your Usermessage channel. You can do t
 
 ![](https://i.imgur.com/7sWn95n.png)
 
-After you have done that you can set your very fisrt and basic welcome and leave message.
+After you have done that you can set your very first and basic welcome and leave message.
 To set your join message you will have use `~>opts usermessage joinmessage <your text here>`:
 
 ![](https://i.imgur.com/7ysBMyh.png)
