@@ -54,7 +54,7 @@ We do not really have a set of perks for PayPal donators you will usualy get a P
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 - We will add any feature you request as long as its possible and not unethical.
-- (Note this perk is highly to change as we dont expect anything to actually do this much. If you do thank you very very much.)
+- (Note this perk is highly to change as we dont expect anyone to actually do this much. If you do thank you very very much.)
 
 # Claiming and Using your Perks
 
