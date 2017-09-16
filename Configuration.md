@@ -86,7 +86,7 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Link Protection Whitelist | `~>opts linkprotection channel allow <channel>` | [Like This](https://i.gyazo.com/35df730102f6c00694fa25c96e16e557.png)
 | Slowmode (1 msg/sec) | `~>opts slowmode toggle` | N/A |
 | Antispam (3 msg/sec) | `~>opts antispam toggle` | N/A |
-| Mutrole | `~>opts muterole set <role name>` | [Like This](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
+| Mute role | `~>opts muterole set <role name>` | [Like This](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
 | Set Default Mute Timeout | `~>opts defaultmutetimeout set <time>` | [Like This](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png) |
 | Reset Default Mute Timeout | `~>opts defaultmutetimeout reset` | N/A |
 | Forgot your current settings? | `~>opts check data` | N/A |
