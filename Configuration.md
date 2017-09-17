@@ -67,7 +67,7 @@ You can enable server logs to see deleted and edited messages aswell as Moderati
 | Disable a category in a channel | `~>opts category specific disable <category> <channel name>` | [Like This](http://i.imgur.com/jTMJcDi.png) |
 | Enable a category in a channel | `~>opts category specific enable <category> <channel name>` | N/A |
 
-## Music Configguration
+## Music Configuration
 Some small configuration options for the Music feature. 
 
 | Type               | Command                                 | Preview                                     |
