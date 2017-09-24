@@ -146,8 +146,12 @@
     * **Example:** `~>smile @Kodehawa#3457`
 <br></br>
 <br></br>
-19. `~>stare <@mention>`: Stare someone on the server 
+19. `~>stare <@mention>`: Stare at someone on the server 
     * **Example:** `~>stare @Kodehawa#3457`
+<br></br>
+<br></br>
+20. `~>teehee <@mention>`: Tease someone on the server 
+    * **Example:** `~>teehee @Kodehawa#3457`
 
 ## Currency Commands
 
