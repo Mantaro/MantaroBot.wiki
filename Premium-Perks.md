@@ -60,10 +60,10 @@ We do not really have a set of perks for PayPal donators you will usualy get a P
 
 ­
 ­
-### How do I claim my rewards, they didnt automatically come :<
+### How do I claim my rewards.
 
-- We will have to manually add they key to either you yourself, a guild that you want to be premium or another user you want to be premium.
-If you pledged its the best to let the devs/admin know that you pledged and how much you pledged.  **Also please note that you get one premium key every 2 Dollars which means even tho 6$ isn't listed here you still get 4 keys. Additionally Note that you can add the Patreon bot to one guild for every 4 Dollars**
+- Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server. To get additional keys (if you pledged more than 1$) just poke us and we will create them for you. To use a key on yourself simpyly do `~>activatekey <key> user`´(you can give the key to someone else and they can use that command aswell), to make a guild premium just do `~>activatekey <key> guild`. 
+If you donated via paypal simply poke us and we will create the proper amount of keys for you.
 
 ### Donation methods
 
