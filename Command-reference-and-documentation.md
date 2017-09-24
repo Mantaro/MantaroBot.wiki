@@ -279,11 +279,11 @@
     * **Example** `~>danbooru get 1 10` will send the 10th image of Page 1 from danbooru. Not giving any page or image number will give you a random image.
 <br></br>
 <br></br>
-11. `~>safebooru tags <tag> <imagenumber>` Returns an image from safebooru. 
+13. `~>safebooru tags <tag> <imagenumber>` Returns an image from safebooru. 
     * **Example** `~>safebooru tags Flat 10` will send the 10th image of the tag Flat from safebooru.
 <br></br>
 <br></br>
-12. `~>safebooru get <page> <imagenumber>` Returns an image from safebooru.
+14. `~>safebooru get <page> <imagenumber>` Returns an image from safebooru.
     * **Example** `~>safebooru get 1 10` will send the 10th image of Page 1 from safebooru. Not giving any page or image number will give you a random image.
 
 
