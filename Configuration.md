@@ -90,6 +90,7 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Set Default Mute Timeout | `~>opts defaultmutetimeout set <time>` | [Like This](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png) |
 | Reset Default Mute Timeout | `~>opts defaultmutetimeout reset` | N/A |
 | Forgot your current settings? | `~>opts check data` | N/A |
+| Want to reset everything? | `~>opts reset all` | N/A |
 | Add someone to the LocalBlacklist | `~>opts localblacklist add @mention` | [Like This](http://i.imgur.com/7kbtU0C.png) |
 | Remove someone from the LocalBlacklist | `~>opts localblacklist remove @mention` | N/A |
 | Stuck poll or game? | `~>opts lobby reset` | N/A |
