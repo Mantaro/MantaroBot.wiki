@@ -105,3 +105,7 @@ So you made a mistake while making a custom command? No worries. You can edit an
 
 ### Custom Rename
 You want to change the name of an existing custom command? I gotchu. You can use `~>custom rename <old name> <new name>` to edit the name of any custom command. [Like this.](http://i.imgur.com/LcXIZjS.png)
+
+### Custom View
+
+You can view a single response of a custom command by using `~>custom view <command name> <response number>
