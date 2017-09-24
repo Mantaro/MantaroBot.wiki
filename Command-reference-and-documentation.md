@@ -67,6 +67,9 @@
 <br></br>
 <br></br>
 15. `~>forceplay <search term>` Plays the first song it finds. 
+<br></br>
+<br></br>
+16. `~>restartsong` Will rewind the current song back to the start.
 
 ## Action Commands
 
@@ -133,6 +136,18 @@
 <br></br>
 <br></br>
 16. `~>facedesk`: Smash your head on a desk i guess?
+<br></br>
+<br></br>
+17. `~>cuddle <@mention>`: Cuddle someone on the server 
+    * **Example:** `~>cuddle @Kodehawa#3457`
+<br></br>
+<br></br>
+18. `~>smile <@mention>`: Smile at someone on the server 
+    * **Example:** `~>smile @Kodehawa#3457`
+<br></br>
+<br></br>
+19. `~>stare <@mention>`: Stare someone on the server 
+    * **Example:** `~>stare @Kodehawa#3457`
 
 ## Currency Commands
 
@@ -160,7 +175,7 @@
     * **Example 5:** `~>market sell all calculate` will return the amount of credits you would gain for selling all your items.
 <br></br>
 <br></br>
-6. `~>profile {@mention}`: Look at your own or the mentioned person's profile. 
+6. `~>profile {@mention/username/user tag}`: Look at your own or the given person's profile. 
     * **Example:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
 <br></br>
 <br></br>
@@ -171,7 +186,7 @@
 8. `~>profile timezone <location or timezone>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
-9. `~>rep <@mention>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+9. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
 10. `~>richest`: Shows the globally richest people.
@@ -190,13 +205,16 @@
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
 <br></br>
 <br></br>
-15. `~>balance {@mention}` Returns your current amount of money or the amount of money of the person that was mentioned.
+15. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
 16. `~>slots {amount|-useticket}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket`.
 <br></br>
 <br></br>
-17. `~>badges {@mention}` Show a list of your own badges or a list of the badges from the mentioned user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+17. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+<br></br>
+<br></br>
+18. `~>mine` Use one of your pickaxes to mine minerals.
 
 ## Game Commands
 
@@ -212,7 +230,7 @@
     * **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
 <br></br>
 <br></br>
-3. `~>trivia {@mention(s)/@role(s)}`: Asks for the answer to a random trivia question
+3. `~>trivia {easy/medium/hard} {@mention(s)/@role(s)}`: Asks for the answer to a random trivia question
     * **Example 1:** `~>trivia` will start a trivia game with only you.
     * **Example 2:** `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
     * **Example 3:** `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
@@ -251,6 +269,23 @@
 <br></br>
 10. `~>yandere tags <tag> <safe/explicit> <imagenumber>` Returns an image from yandere with a specific tag and rating. 
     * **Example** `~>yandere tags Flat safe 10` will send the 10th image of the tag Flat from yandere with a safe rating. (Explicit can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+<br></br>
+<br></br>
+11. `~>danbooru tags <tag> <imagenumber>` Returns an image from danbooru. 
+    * **Example** `~>danbooru tags Flat 10` will send the 10th image of the tag Flat from danbooru.
+<br></br>
+<br></br>
+12. `~>danbooru get <page> <imagenumber>` Returns an image from danbooru.
+    * **Example** `~>danbooru get 1 10` will send the 10th image of Page 1 from danbooru. Not giving any page or image number will give you a random image.
+<br></br>
+<br></br>
+11. `~>safebooru tags <tag> <imagenumber>` Returns an image from safebooru. 
+    * **Example** `~>safebooru tags Flat 10` will send the 10th image of the tag Flat from safebooru.
+<br></br>
+<br></br>
+12. `~>safebooru get <page> <imagenumber>` Returns an image from safebooru.
+    * **Example** `~>safebooru get 1 10` will send the 10th image of Page 1 from safebooru. Not giving any page or image number will give you a random image.
+
 
 ## Fun Commands
 
@@ -266,7 +301,7 @@
 4. `~>marry <@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`
 <br></br>
 <br></br>
-5. `~>marry divorce`: Attend the single life again.
+5. `~>divorce`: Attend the single life again.
 <br></br>
 <br></br>
 6. `~>ratewaifu <text>`: Rate your waifu from 0-100. Example: `~>ratewaifu Trump`
@@ -322,7 +357,7 @@
 3. `~>about patreon`: See who is supporting Mantaro via Patreon.
 <br></br>
 <br></br>
-4. `~>avatar {@mention}`: Grab your own avatar or the mentioned person's avatar.
+4. `~>avatar {@mention/username/user tag}`: Grab your own avatar or the given person's avatar.
 <br></br>
 <br></br>
 5. `~>help {command}`: Get all commands or, if you specify a command, get more information on the command specified.
@@ -343,7 +378,13 @@
 10. `~>stats {usage/vps/cmds/guilds}`: Get some stats about Mantaros VPS, most used commands, join/leave stats for guilds and usages or just general stats for Manataro.
 <br></br>
 <br></br>
-11. `~>userinfo {@mention}`: Shows information about your or the mentioned person's roles e.t.c..
+11. `~>userinfo {@mention/username/user tag}`: Shows information about your or the given person's roles e.t.c.
+<br></br>
+<br></br>
+12.  `~>vipstatus {guild}`: Will show you the remaining time in days of your or the guilds premium perks.
+<br></br>
+<br></br>
+13.  `~>shard`: Will tell you the current shard instance your guild is on (used for debugging).
 
 ## Utillity Commands
 
@@ -380,31 +421,38 @@
 10. `~>custom rename <old command name> <new command name>`: Rename an existing custom command.
 <br></br>
 <br></br>
-11. `~>dictonary <word>`: Searches for the meaning of the word specified.
+11. `~>custom view <command> <response>`: View a specific response of a custom command
 <br></br>
 <br></br>
-12. `~>google <search term>`: Search google for something. Will return 4 results.
+12. `~>dictonary <word>`: Searches for the meaning of the word specified.
 <br></br>
 <br></br>
-13. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+13. `~>google <search term>`: Search google for something. Will return 4 results.
 <br></br>
 <br></br>
-14. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
+14. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
 <br></br>
 <br></br>
-15. `~>urban <term>`: Search urban dictionary for something.
+15. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
 <br></br>
 <br></br>
-16. `~>weather <location>`: Shows the current weather in the region specified.
+16. `~>urban <term>`: Search urban dictionary for something.
 <br></br>
 <br></br>
-17. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
+17. `~>weather <location>`: Shows the current weather in the region specified.
 <br></br>
 <br></br>
-18. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+18. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
 <br></br>
 <br></br>
-19.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+19. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+<br></br>
+<br></br>
+20.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+<br></br>
+<br></br>
+21.  `~>activatekey <key> <guild/user>`: Will activate a premium key for the guild the comamnd weas used in or for the user that user that used the command.
+
 
 ## Misc Commands
 
@@ -426,22 +474,8 @@
 6. `~>misc rndcolor`: Prints you a random hex color.
 <br></br>
 <br></br>
-7. `~>quote addfrom <phrase>`: Quote something someone said and save it to the guild. 
-    * **Example:** `~>quote addfrom 3` will quote and save the last message containing 3.
+7. `~>randomfact`: Send a random fact. Duh.
 <br></br>
 <br></br>
-8. `~>quote removefrom <phrase>`: Remove a saved quote from the guild. 
-    * **Example:** `~>quote removefrom 3` will remove the closest saved quote containing 3.
-<br></br>
-<br></br>
-9. `~>quote readfrom <phrase>`: Print a saved quote using search terms.
-<br></br>
-<br></br>
-10. `~>quote random`: Prints a random saved quote.
-<br></br>
-<br></br>
-11. `~>randomfact`: Send a random fact. Duh.
-<br></br>
-<br></br>
-12. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
+8. `~>createpoll (-options <options1>,<option2>,<option3>,....) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
