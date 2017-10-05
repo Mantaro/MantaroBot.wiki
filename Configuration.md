@@ -15,6 +15,8 @@ These include some basic configuration you can do like setting a custom Prefix
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](http://i.imgur.com/HGQMN9Q.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | N/A |
 
+Please note that the role you provide in the birthday announcer commands is **not** a determinator for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their bithday and remove it the next day.
+
 
 ## Welcome and Leave messages
 These inlcude all the things you need for Welcome and Leave messages you can also use one of [these](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages) in them
