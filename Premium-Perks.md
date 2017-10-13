@@ -72,6 +72,5 @@ If you donated via paypal simply poke us and we will create the proper amount of
 
 
 ### Note:
-- To apply premium to guilds or other users we will need their ID (unique idetifier). You don't know how to get those?
-Easy. For servers go to the server settings. Browse widget and copy the server ID.
-For users simply @mention them but add a \\ infront like "\\@mention" (It will show <@ID>, we only need the numbers)
+- To allow the patreon bot to join a guild we will need that guilds ID (unique idetifier). You don't know how to get those?
+Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
