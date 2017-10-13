@@ -58,7 +58,7 @@ You can enable server logs to see deleted and edited messages aswell as Moderati
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Disable a Command fully | `~>opts server command disallow <command name>` | [Like This](http://i.imgur.com/amdL6VW.png) |
-| Allow a command again | `~>opts server command allow about` | [Like This](http://i.imgur.com/isEvyce.png) |
+| Allow a command again | `~>opts server command allow <command name>` | [Like This](http://i.imgur.com/isEvyce.png) |
 | Disable a channel fully | `~>opts server channel disallow <channel name>` | [Like This](http://i.imgur.com/Rn6sdXQ.png) |
 | Enable a channel again | `~>opts server channel allow <channel name>` | N/A |
 | Disable a command in a channel | `~>opts server command specific disallow <channel name> <command name>` | [Like This](http://i.imgur.com/bO5YzUs.png) |
