@@ -8,7 +8,6 @@ These include some basic configuration you can do like setting a custom Prefix
 | Type          | Command             | Preview                                     |
 |:---------------:|:---------------------:|:---------------------------------------------:|
 | Custom Prefix | `~>opts prefix set` | [Like This](http://i.imgur.com/OIzCHnh.png) |
-| Setting NSFW  | `~>opts nsfw toggle`| [Like This](http://i.imgur.com/d8bLVzm.png) |
 | Restricting Custom<br>Command Creation| `~>opts admincustom true/false`| [Like This](http://i.imgur.com/QxQHoKP.png)|
 | Time Setting for Currency commands | `~>opts timedisplay set 12h/24h` | N/A |
 | Action Commands mentions | `~>opts actionmention toggle` | N/A |
