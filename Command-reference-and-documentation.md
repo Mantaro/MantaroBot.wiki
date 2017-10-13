@@ -391,10 +391,10 @@
 13.  `~>shard`: Will tell you the current shard instance your guild is on (used for debugging).
 <br></br>
 <br></br>
-13.  `~>status`: Check Mantaros currentl "health" status.
+14.  `~>status`: Check Mantaros currentl "health" status.
 <br></br>
 <br></br>
-13.  `~>music`: This will tell you how to properly use Mantaros music feature.
+15.  `~>music`: This will tell you how to properly use Mantaros music feature.
 
 ## Utillity Commands
 
