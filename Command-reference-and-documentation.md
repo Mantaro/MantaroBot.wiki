@@ -449,7 +449,7 @@
 16. `~>weather <location>`: Shows the current weather in the region specified.
 <br></br>
 <br></br>
-17. `~>ytm3 <youtube link>`: Download a youtube video as MP3.
+17. `~>ytmp3 <youtube link>`: Download a youtube video as MP3.
 <br></br>
 <br></br>
 18. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
