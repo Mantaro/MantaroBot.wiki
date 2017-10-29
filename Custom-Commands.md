@@ -108,4 +108,4 @@ You want to change the name of an existing custom command? I gotchu. You can use
 
 ### Custom View
 
-You can view a single response of a custom command by using `~>custom view <command name> <response number>
+You can view a single response of a custom command by using `~>custom view <command name> <response number>`
