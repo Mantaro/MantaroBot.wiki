@@ -158,11 +158,12 @@
 1. `~>daily {@mention}`: Claim your Daily credits. You can only claim them once every 24 hours. Mentioning someone will give your daily credits to them instead.
 <br></br>
 <br></br>
-2. `~>gamble <all/half/quarter/value>`: Gamble your credits for possible profit.
+2. `~>gamble <all/half/quarter/value/percentage>`: Gamble your credits for possible profit.
     * **Example 1:** `~>gamble all` Gamble all your credits at once.
     * **Example 2:** `~>gamble half` Gamble half of your credits at once.
     * **Example 3:** `~>gamble quarter` Gamble 1/4 of your credits at once.
     * **Example 4:** `~>gamble 30` Gamble 30 credits at once.
+    * **Example 4:** `~>gamble 30%` Gamble 30% of your credits at once.
 <br></br>
 <br></br>
 3. `~>inventory`: Shows your current inventory and item stats.
@@ -222,10 +223,13 @@
 
 ## Game Commands
 
-1. `~>game <pokemon/character/number> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters or guessing the number.
+1. `~>game <pokemon/character/number/multiple/lobby> {@mention(s)/@role(s)}`: Starts a guessing game of either Pokemon or anime characters or guessing the number.
     * **Example 1:** `~>game pokemon` will start a guess the pokemon game with only you.
     * **Example 2:** `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
+    * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
+    * **Example 4:** `~>game lobby pokemon, trivia` will start a guess the pokemon game and then a trivia guessing game.
+    * **Example 5:** `~>game lobby multiple pokemon 10` will start 10 instances of guess the pokemon game.
 <br></br>
 <br></br>
 2. `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
