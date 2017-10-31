@@ -229,7 +229,7 @@
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
     * **Example 4:** `~>game lobby pokemon, trivia` will start a guess the pokemon game and then a trivia guessing game.
-    * **Example 5:** `~>game lobby multiple pokemon 10` will start 10 instances of guess the pokemon game.
+    * **Example 5:** `~>game multiple pokemon 10` will start 10 instances of guess the pokemon game.
 <br></br>
 <br></br>
 2. `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
