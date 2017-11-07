@@ -444,25 +444,22 @@
 13. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
 <br></br>
 <br></br>
-14. `~>translate <source language> <output language> <text>`: Translate given text from Language A to Language B.
+14. `~>urban <term>`: Search urban dictionary for something.
 <br></br>
 <br></br>
-15. `~>urban <term>`: Search urban dictionary for something.
+15. `~>weather <location>`: Shows the current weather in the region specified.
 <br></br>
 <br></br>
-16. `~>weather <location>`: Shows the current weather in the region specified.
+16. `~>ytmp3 <youtube link>`: Download a youtube video as MP3.
 <br></br>
 <br></br>
-17. `~>ytmp3 <youtube link>`: Download a youtube video as MP3.
+19. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
 <br></br>
 <br></br>
-18. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+20.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
 <br></br>
 <br></br>
-19.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
-<br></br>
-<br></br>
-20.  `~>activatekey <key> <guild/user>`: Will activate a premium key for the guild the comamnd weas used in or for the user that user that used the command.
+21.  `~>activatekey <key> <guild/user>`: Will activate a premium key for the guild the comamnd weas used in or for the user that user that used the command.
 
 
 ## Misc Commands
