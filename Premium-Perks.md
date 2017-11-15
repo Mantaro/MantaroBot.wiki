@@ -21,6 +21,8 @@
 
 We do not really have a set of perks for PayPal donators you will usualy get a Premium key with a length fitting to your donation.
 
+Note: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key!
+
 # What you get for Donating via Patreon
 
 ### 1$. - Supporter
@@ -69,7 +71,6 @@ If you donated via paypal simply poke us and we will create the proper amount of
 
 - Patreon: <http://patreon.com/mantaro>
 - Paypal: <http://paypal.me/mantarobot>
-
 
 ### Note:
 - To allow the patreon bot to join a guild we will need that guilds ID (unique idetifier). You don't know how to get those?
