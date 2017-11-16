@@ -73,8 +73,7 @@
 
 ## Action Commands
 
-1. `~>action <bleach/nom>`: Returns with an image of someone drinking bleach, a face desk or someone eating.
-   * **Example:** `~>action nom`
+1. `~>nom {@mention}`: Nom someone or something.
 <br></br>
 <br></br>
 2. `~>bite <@mention>`: Bite someone on the server.` 
