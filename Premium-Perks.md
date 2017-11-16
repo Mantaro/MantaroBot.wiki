@@ -21,7 +21,9 @@
 
 We do not really have a set of perks for PayPal donators you will usualy get a Premium key with a length fitting to your donation.
 
-Note: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key!
+Note: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key! 
+
+Please contact Kodehawa#3457 if you send a donation using this way, so I can deliver your key <3
 
 # What you get for Donating via Patreon
 
