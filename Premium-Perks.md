@@ -19,9 +19,13 @@
 
 # What you get for Donating via PayPal
 
-We do not really have a set of perks for PayPal donators you will usualy get a Premium key with a length fitting to your donation.
+* 12 USD: 1-year key. 
+* 6 USD: 6-months key.
+* 50 USD: Patreon bot for one server.
 
-Note: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key! 
+Note: If you donate, let's say, $24USD, you can get either 2 1-year keys, or one 1-year key and 2 6-month keys, etc. Your choice!
+
+Note 2: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key! 
 
 Please contact Kodehawa#3457 if you send a donation using this way, so I can deliver your key <3
 
