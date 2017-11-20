@@ -458,7 +458,7 @@
 20.  `~>wiki {opts/custom/gifs/faq/commands/modifiers/badges}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
 <br></br>
 <br></br>
-21.  `~>activatekey <key> <guild/user>`: Will activate a premium key for the guild the comamnd weas used in or for the user that user that used the command.
+21.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
 
 
 ## Misc Commands
