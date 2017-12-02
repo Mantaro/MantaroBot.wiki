@@ -36,7 +36,8 @@ You can assign newly joined members to a specific role aswell as you can setup r
 
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
-| Autorole           | `~>opts autorole set <role name>`          | [Like This](http://i.imgur.com/koNFKk5.png) |
+| Set Autorole           | `~>opts autorole set <role name>`          | [Like This](http://i.imgur.com/koNFKk5.png) |
+| Remove Autorole           | `~>opts autorole unbind`          | N/A |
 | Add a Self-Assignable | `~>opts autoroles add <iam name> <name of the role>` | [Like This](http://i.imgur.com/Vr7JsUw.png) |
 | Remove a Self-Assignable | `~>opts autoroles remove <iam name>` | N/A |
 | Clear all Self-Assignables | `~>opts autoroles clear` | N/A |
