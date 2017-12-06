@@ -105,3 +105,5 @@ By using the bot, either by accessing its commands or using any of its features,
 7.2.- You take full responsibility for the money pledged or transferred to us.
 
 7.3.- You agree that the money you sent is yours to send, and that you have full rights over it.
+
+7.4.- You agree that you have the legal age to donate on your country and/or the permission to legally dispose of the funds.
