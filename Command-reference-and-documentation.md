@@ -70,6 +70,8 @@
 <br></br>
 <br></br>
 16. `~>restartsong` Will rewind the current song back to the start.
+17. `~>playnow <song url/query>` Will but the requested song to the top of the queue and play it.
+18. `~>nextsong` Will show you the song that will play next.
 
 ## Action Commands
 
@@ -165,18 +167,17 @@
     * **Example 4:** `~>gamble 30%` Gamble 30% of your credits at once.
 <br></br>
 <br></br>
-3. `~>inventory`: Shows your current inventory and item stats.
+3. `~>inventory {@mention/username/tag/nickname} {-brief/-calculate} `: Shows your current inventory and item stats. Using -brief will give you a shorter response and using -calculate will show your your items worth.
 <br></br>
 <br></br>
 4. `~>loot`: Loot the chat for possible credits and items. (Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.)
 <br></br>
 <br></br>
-5. `~>market {sell/buy} {amount/all} {item name/emoji} {calculate}`: Browse the Market.
+5. `~>market {sell/buy} {amount/all} {item name/emoji}`: Browse the Market.
     * **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
     * **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
     * **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
-    * **Example 4:** `~>market sell all` will sell all your items.
-    * **Example 5:** `~>market sell all calculate` will return the amount of credits you would gain for selling all your items.
+    * **Example 4:** `~>market sell all` will sell all your items.items.
 <br></br>
 <br></br>
 6. `~>profile {@mention/username/user tag}`: Look at your own or the given person's profile. 
@@ -398,6 +399,8 @@
 <br></br>
 <br></br>
 15.  `~>music`: This will tell you how to properly use Mantaros music feature.
+16.  `~>donate`: Shows all of Mantaro's donation methods.
+17.  `~social`: Shhows Mantaro's various social media accounts.
 
 ## Utillity Commands
 
