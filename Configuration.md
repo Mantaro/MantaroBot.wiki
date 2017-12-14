@@ -14,7 +14,7 @@ These include some basic configuration you can do like setting a custom Prefix
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](http://i.imgur.com/HGQMN9Q.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | N/A |
 
-Please note that the role you provide in the birthday announcer commands is **not** a determinator for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their bithday and remove it the next day.
+Please note that the role you provide in the birthday announcer commands is **not** a determination for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their birthday and remove it the next day.
 
 
 ## Welcome and Leave messages
@@ -29,6 +29,7 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Channel            | `~>opts usermessage channel `           | [Like This](http://i.imgur.com/eLsc4Zy.png) |
 | Join/Leave Message | `~>opts usermessage leave/joinmessage ` | [Like This](http://i.imgur.com/ipFEBzv.png) |
+| Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | N/A |
 | Disabling | `~>opts usermessage resetdata` | N/A |
 
 ## Autorole on join & Self-assignable roles
@@ -38,9 +39,11 @@ You can assign newly joined members to a specific role aswell as you can setup r
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Set Autorole           | `~>opts autorole set <role name>`          | [Like This](http://i.imgur.com/koNFKk5.png) |
 | Remove Autorole           | `~>opts autorole unbind`          | N/A |
+| Enable/Disable ignoring bots for the autorole | `~>opts server ignorebots autorole toggle` | N/A |
 | Add a Self-Assignable | `~>opts autoroles add <iam name> <name of the role>` | [Like This](http://i.imgur.com/Vr7JsUw.png) |
 | Remove a Self-Assignable | `~>opts autoroles remove <iam name>` | N/A |
 | Clear all Self-Assignables | `~>opts autoroles clear` | N/A |
+
 
 ## Server Logs
 You can enable server logs to see deleted and edited messages aswell as Moderation actions etc.
@@ -88,8 +91,6 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Link Protection | `~>opts linkprotection toggle` | N/A |
 | Link Protection Whitelist | `~>opts linkprotection channel allow <channel>` | [Like This](https://i.gyazo.com/35df730102f6c00694fa25c96e16e557.png)
-| Slowmode (1 msg/sec) | `~>opts slowmode toggle` | N/A |
-| Antispam (3 msg/sec) | `~>opts antispam toggle` | N/A |
 | Mute role | `~>opts muterole set <role name>` | [Like This](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
 | Set Default Mute Timeout | `~>opts defaultmutetimeout set <time>` | [Like This](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png) |
 | Reset Default Mute Timeout | `~>opts defaultmutetimeout reset` | N/A |
@@ -99,4 +100,11 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Remove someone from the LocalBlacklist | `~>opts localblacklist remove @mention` | N/A |
 | Stuck poll or game? | `~>opts lobby reset` | N/A |
 
+## Levelup Messages
 
+| Type               | Command                                 | Preview                                     |
+|:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
+| Enable/Disable | `~>opts levelupmessages toggle` | [Like this](https://i.imgur.com/xmruKh0.jpg) |
+| Set a message | `~>opts levelupmessages message set <text>` | [Like this](https://i.imgur.com/uyTrlhf.jpg) |
+| Reset the message | `~>opts levelupmessages message clear` | [Like this](https://i.imgur.com/0iWn07k.jpg) |
+| Set the channel lvl up messages are send to | `~>opts levelupmessages channel set <channel>` | [Like this](https://i.imgur.com/2t5oTaV.jpg) |
