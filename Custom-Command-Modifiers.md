@@ -106,3 +106,24 @@
     * This will return the name of the channel the command was used in. [Like this.](https://image.prntscr.com/image/grrqvseAQcaIhGoZbq5gVA.png)
 * **$(event.channel.id)**:
     * This will return the id (unique identifier) of the channel the command was used in. [Like this.](https://image.prntscr.com/image/8MmFYXm1QUyEwt9uAH3zsw.png)
+
+# Levelup Message Exlcusive Modifier
+
+* **$(event.user)**:
+    * This will return a mention of the command user that leveled up.
+* **$(event.user.username)**:
+    * This will return the username of the user that leveled up.
+* **$(event.user.name)**:
+    * This will return the nickname of the user that leveled up.
+* **$(event.user.discriminator)**:
+    * This will return the discriminator (#XXXX) of the user that leveled up.
+* **$(event.user.game)**:
+    * This will return the current playing game of the user that leveled up. (None if no game).
+* **$(event.user.status)**:
+    * This will return the current status of the user that leveled up.
+* **$(event.user.id)**:
+    * This will return the id (unique identifier) of the user that leveled up.
+* **$(event.user.avatar)**:
+    * This will return the avatar URL of the user that leveled up..
+* **$(level)**:
+    * This will return the current level of that user.
