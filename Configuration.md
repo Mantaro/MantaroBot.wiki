@@ -1,6 +1,8 @@
 # Server Options
 _**You can get a list of all options without going to this wiki by doing:**_ `~>opts ls` or `~>opts list`. [Preview.](https://image.prntscr.com/image/ejN0ANeuRsG4b8yoIH43UA.png)
 
+Just as a general statement, don't include the `<>` from the examples on the actual command, they mean that it's an argument you have to fill.
+
 
 ## Basic Server Configuration
 These include some basic configuration you can do like setting a custom Prefix
