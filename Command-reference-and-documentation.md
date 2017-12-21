@@ -227,7 +227,6 @@
     * **Example 1:** `~>game pokemon` will start a guess the pokemon game with only you.
     * **Example 2:** `~>game pokemon @Kodehawa#3457` will start a guess the pokemon game with you and Kodehawa.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
-    * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
     * **Example 4:** `~>game lobby pokemon, trivia` will start a guess the pokemon game and then a trivia guessing game.
     * **Example 5:** `~>game multiple pokemon 10` will start 10 instances of guess the pokemon game.
 <br></br>
