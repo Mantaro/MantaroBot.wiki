@@ -14,3 +14,4 @@ Click in "Pages" to get started or click one of these:
    * [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
    * [Welcome/Leave Message Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
    * [Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
+   * [Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
