@@ -12,7 +12,7 @@ I hope you like your time with it, in this page you'll find quite a lot of infor
    * [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
    * [Welcome/Leave Message Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
    * [Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
-
+   * [Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
 
 
 See you!
