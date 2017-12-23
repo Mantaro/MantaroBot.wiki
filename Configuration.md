@@ -33,6 +33,10 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Join/Leave Message | `~>opts usermessage leave/joinmessage ` | [Like This](http://i.imgur.com/ipFEBzv.png) |
 | Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | N/A |
 | Disabling | `~>opts usermessage resetdata` | N/A |
+| Set a separate channel for join | `~>opts usermessage join channel <channel>` | N/A |
+| Set a separate channel for leave | `~>opts usermessage leave channel <channel>` | N/A |
+| Reset the separate channel for join | `~>opts usermessage leave resetchannel` | N/A |
+| Reset the separate channel for leave | `~>opts usermessage join resetchannel` | N/A |
 
 ## Autorole on join & Self-assignable roles
 You can assign newly joined members to a specific role aswell as you can setup roles that people can claim themself using the `~>iam` command
