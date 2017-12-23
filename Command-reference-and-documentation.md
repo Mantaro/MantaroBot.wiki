@@ -188,7 +188,7 @@
     * **Example:** `~>profile description set Hi` will set your description to "Hi"
 <br></br>
 <br></br>
-8. `~>profile timezone <location or timezone>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+8. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
 9. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
@@ -213,7 +213,7 @@
 15. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-16. `~>slots {amount|-useticket}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket`.
+16. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
 17. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
