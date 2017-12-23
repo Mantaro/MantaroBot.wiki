@@ -454,7 +454,7 @@
 16. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://image.prntscr.com/image/bRbTfDCdQreYDfZlBsnldw.png), [Reminder](https://image.prntscr.com/image/gXrI4PHLTOK1QYWAhi0VBQ.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
 <br></br>
 <br></br>
-17.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+17.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage/items}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
 <br></br>
 <br></br>
 18.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
