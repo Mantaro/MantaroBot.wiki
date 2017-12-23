@@ -2,6 +2,8 @@
 
 To get started you will first have to set your Usermessage channel. You can do that by doing `~>opts usermessage channel <channel name>`. For example: 
 
+* Note: You can now set a separate channel for join (`~>opts usermessage join channel`) and leave (`~>opts usermessage leave channel`) messages.
+
 ![](https://i.imgur.com/7sWn95n.png)
 
 After you have done that you can set your very first and basic welcome and leave message.
