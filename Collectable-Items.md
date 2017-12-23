@@ -1,5 +1,7 @@
 All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot` if the conditions are met.
 
+* Note: Any items that are not listed here and cannot be bought, are currently unobtainable or part of a Mantaro Event.
+
 <br>
 
 | Item Name | Item Icon | Condition |
