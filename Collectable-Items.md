@@ -16,4 +16,4 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 | Love Letter | ![](https://imgur.com/lhXqkux.png) | Drops randomly after proposal using `~>marry @mention` |
 | Loaded Die | ![](https://imgur.com/UuowrMB.png) | Drops randomly after using `~>roll`
 | Floppy Disk | ![](https://imgur.com/rskQZHG.png) | Drops randomly after winning a game (prokemon, number, trivia etc. |
-| Loot Crate | ![](https://imgur.com/7YXDkcp.png) | Dropped with a 1/125 chance anytime you loot |
+| Loot Crate | ![](https://imgur.com/7YXDkcp.png) | Dropped with a 1/100 chance anytime you loot |
