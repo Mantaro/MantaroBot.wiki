@@ -109,21 +109,21 @@
 
 # Levelup Message Exlcusive Modifier
 
-* **$(event.user)**:
+* **$(event.author)**:
     * This will return a mention of the user that leveled up.
-* **$(event.user.username)**:
+* **$(event.author.username)**:
     * This will return the username of the user that leveled up.
-* **$(event.user.name)**:
+* **$(event.author.name)**:
     * This will return the nickname of the user that leveled up.
-* **$(event.user.discriminator)**:
+* **$(event.author.discriminator)**:
     * This will return the discriminator (#XXXX) of the user that leveled up.
-* **$(event.user.game)**:
+* **$(event.author.game)**:
     * This will return the current playing game of the user that leveled up. (None if no game).
-* **$(event.user.status)**:
+* **$(event.author.status)**:
     * This will return the current status of the user that leveled up.
-* **$(event.user.id)**:
+* **$(event.author.id)**:
     * This will return the id (unique identifier) of the user that leveled up.
-* **$(event.user.avatar)**:
+* **$(event.author.avatar)**:
     * This will return the avatar URL of the user that leveled up..
 * **$(level)**:
     * This will return the current level of that user.
