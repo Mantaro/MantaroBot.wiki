@@ -15,6 +15,9 @@ These include some basic configuration you can do like setting a custom Prefix
 | Action Commands mentions | `~>opts actionmention toggle` | N/A |
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](http://i.imgur.com/HGQMN9Q.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | N/A |
+| Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | N/A |
+| Unblacklist a tag from imageboard commands | `~>opts imageboard tags blacklist remove <tag>` | N/A |
+
 
 Please note that the role you provide in the birthday announcer commands is **not** a determination for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their birthday and remove it the next day.
 
