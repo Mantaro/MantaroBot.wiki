@@ -114,6 +114,6 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Enable/Disable | `~>opts levelupmessages toggle` | [Like this](https://i.imgur.com/xmruKh0.jpg) |
-| Set a message | `~>opts levelupmessages message set <text>` | [Like this](https://i.imgur.com/uyTrlhf.jpg) |
+| Set a message | `~>opts levelupmessages message set <text>` | N/A |
 | Reset the message | `~>opts levelupmessages message clear` | [Like this](https://i.imgur.com/0iWn07k.jpg) |
 | Set the channel lvl up messages are send to | `~>opts levelupmessages channel set <channel>` | [Like this](https://i.imgur.com/2t5oTaV.jpg) |
