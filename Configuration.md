@@ -33,7 +33,7 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Channel            | `~>opts usermessage channel `           | [Like This](http://i.imgur.com/eLsc4Zy.png) |
-| Join/Leave Message | `~>opts usermessage leave/joinmessage ` | [Like This](http://i.imgur.com/ipFEBzv.png) |
+| Join/Leave Message | `~>opts usermessage leavemessage/joinmessage ` | [Like This](http://i.imgur.com/ipFEBzv.png) |
 | Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | N/A |
 | Disabling | `~>opts usermessage resetdata` | N/A |
 | Set a separate channel for join | `~>opts usermessage join channel <channel>` | N/A |
