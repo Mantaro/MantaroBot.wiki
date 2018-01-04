@@ -153,6 +153,10 @@
 <br></br>
 20. `~>teehee <@mention>`: Tease someone on the server 
     * **Example:** `~>teehee @Kodehawa#3457`
+<br></br>
+<br></br>
+20. `~>holdhands <@mention>`: Hold someones hand.
+    * **Example:** `~>holdhands @Kodehawa#3457`
 
 ## Currency Commands
 
@@ -394,12 +398,19 @@
 13.  `~>shard`: Will tell you the current shard instance your guild is on (used for debugging).
 <br></br>
 <br></br>
-14.  `~>status`: Check Mantaros currentl "health" status.
+14.  `~>status`: Check Mantaros current "health" status.
 <br></br>
 <br></br>
 15.  `~>music`: This will tell you how to properly use Mantaros music feature.
+<br></br>
+<br></br>
 16.  `~>donate`: Shows all of Mantaro's donation methods.
-17.  `~social`: Shhows Mantaro's various social media accounts.
+<br></br>
+<br></br>
+17.  `~social`: Shows Mantaro's various social media accounts.
+<br></br>
+<br></br>
+18.  `~>roleinfo {role name}`: Shows info about a given role or your highest role.
 
 ## Utillity Commands
 
