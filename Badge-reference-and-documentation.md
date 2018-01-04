@@ -1,6 +1,7 @@
 **What are badges?**
 
-Badges are basically achievements that you can gain. Badges will show on your profile in the order shown below. Additionally the Badge icon of your highest badge will be drawn onto you profile picture in the embeds thumbnail.
+Badges are basically achievements that you can gain. Badges will show on your profile in the order shown below. Additionally the Badge icon of your highest badge will be drawn onto you profile picture in the embeds thumbnail.<br><br>
+*Almost all to all badges are applied to you after doing `~>profile` so use that first and then the `~>badges` command.*<br><br><br>
 **All Badges and how to get them.**
 
 | Badge Name      | Badge Icon                          | Description                                                                        | How to                                                                                                         | Currently Obtainable? |
