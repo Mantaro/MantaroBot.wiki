@@ -99,7 +99,10 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Link Protection | `~>opts linkprotection toggle` | N/A |
-| Link Protection Whitelist | `~>opts linkprotection channel allow <channel>` | [Like This](https://i.gyazo.com/35df730102f6c00694fa25c96e16e557.png)
+| Link Protection Channel Whitelist | `~>opts linkprotection channel allow <channel>` | [Like This](https://i.gyazo.com/35df730102f6c00694fa25c96e16e557.png)
+| Link Protection Channel Blacklist | `~>opts linkprotection channel disallow <channel>` | N/A |
+| Link Protection User Whitelist | `~>opts linkprotection user allow @mention` | N/A |
+| Link Protection User Blacklist | `~>opts linkprotection user disallow @mention` | N/A |
 | Mute role | `~>opts muterole set <role name>` | [Like This](https://i.gyazo.com/f05a2e70f06c0c09a3fcdae00e38e79b.png)
 | Set Default Mute Timeout | `~>opts defaultmutetimeout set <time>` | [Like This](https://i.gyazo.com/1e9ffaaaea73e9dbfb0e95d206260d1d.png) |
 | Reset Default Mute Timeout | `~>opts defaultmutetimeout reset` | N/A |
