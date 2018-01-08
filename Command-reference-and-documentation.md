@@ -195,35 +195,38 @@
 8. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
-9. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+8. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
 <br></br>
 <br></br>
-10. `~>richest`: Shows the globally richest people.
+10. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
-11. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+11. `~>richest`: Shows the globally richest people.
 <br></br>
 <br></br>
-12. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+12. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 <br></br>
 <br></br>
-13. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+13. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 <br></br>
 <br></br>
-14. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
+14. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+<br></br>
+<br></br>
+15. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
     * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
 <br></br>
 <br></br>
-15. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
+16. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-16. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket -amount <amount of tickets to use>`.
+17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
-17. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+18. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-18. `~>mine` Use one of your pickaxes to mine minerals.
+19. `~>mine` Use one of your pickaxes to mine minerals.
 
 ## Game Commands
 
@@ -337,10 +340,11 @@
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
 <br></br>
 <br></br>
-4. `~>prune <amount/@mention/bot>`: Deletes messages (excluding messages that are older than 14 days).
+4. `~>prune <amount/@mention/bot/nopins>`: Deletes messages (excluding messages that are older than 14 days).
     * **Example 1:** `~>prune 60` will delete the last 60 message. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
     * **Example 2:** `~>prune @mention 70` will delete the last 70 message send by the mentioned user. Minimum is 5 and maximum is 100. Not giving any number will delete the last 5.
     * **Example 3:** `~>prune bot` will delete the last 100 reponses and command-calls from Mantaro
+    * **Example 4:** `~>prune nopins 60` will delete the last 60 messages that are not pinned.
 <br></br>
 <br></br>
 5. `~>softban <@mention(s)> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
