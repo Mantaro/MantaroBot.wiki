@@ -48,7 +48,7 @@ You can assign newly joined members to a specific role aswell as you can setup r
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Set Autorole           | `~>opts autorole set <role name>`          | [Like This](http://i.imgur.com/koNFKk5.png) |
 | Remove Autorole           | `~>opts autorole unbind`          | N/A |
-| Enable/Disable ignoring bots for the autorole | `~>opts server ignorebots autorole toggle` | N/A |
+| Enable/Disable ignoring bots for the autorole | `~>opts server ignorebots autoroles toggle` | N/A |
 | Add a Self-Assignable | `~>opts autoroles add <iam name> <name of the role>` | [Like This](http://i.imgur.com/Vr7JsUw.png) |
 | Remove a Self-Assignable | `~>opts autoroles remove <iam name>` | N/A |
 | Clear all Self-Assignables | `~>opts autoroles clear` | N/A |
