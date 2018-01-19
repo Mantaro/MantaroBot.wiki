@@ -12,7 +12,6 @@ These include some basic configuration you can do like setting a custom Prefix
 | Custom Prefix | `~>opts prefix set <prefix>` | [Like This](http://i.imgur.com/OIzCHnh.png) |
 | Restricting Custom<br>Command Creation| `~>opts admincustom true/false`| [Like This](http://i.imgur.com/QxQHoKP.png)|
 | Time Setting for time based commands | `~>opts timedisplay set 12h/24h` | N/A |
-| Action Commands mentions | `~>opts actionmention toggle` | N/A |
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](http://i.imgur.com/HGQMN9Q.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | N/A |
 | Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | N/A |
