@@ -324,6 +324,9 @@
     * **Example 2:** `~>roll -amount 2` will roll the dice twice with a max value of 6.
     * **Example 3:** `~>roll -size 2` will roll the dice once with a max value of 2.
     * **Example 4:** `~>roll -amount 2 -size 2` will roll the dice twice with a max value of 2.
+<br></br>
+<br></br>
+8. `~>love <@mention> {@mention]`: Calculate the love between two people.
 
 ## Moderation Commands
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
