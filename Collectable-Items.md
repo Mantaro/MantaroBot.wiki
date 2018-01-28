@@ -6,7 +6,6 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 
 | Item Name | Item Icon | Condition |
 |:---------:|:---------:|:-------:|
-| Lewd Magazine | ![](https://imgur.com/XLpiUPI.png) | Drops randomly after using any image command (rule34, danbooru etc.) with an explicit rating |
 | My Maths | ![](https://imgur.com/uIX27Ig.png) | Drops randomly after using `~>stats` |
 | Pencil | ![](https://imgur.com/oK5Zfum.png) | Drops randomly after creating or editing custom commands |
 | Ping Racket | ![](https://imgur.com/0R2n4GY.png) | Drops randomly after using `~>ping` |
