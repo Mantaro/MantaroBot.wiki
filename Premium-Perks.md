@@ -32,7 +32,7 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 # What you get for Donating via Patreon
 
 ### 1$. - Supporter
-- 1 premium key that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
 
 ### 2$. - Friend!
 - 2 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
