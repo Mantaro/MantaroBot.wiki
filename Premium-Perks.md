@@ -35,30 +35,36 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 - 1 premium key that you apply to yourself (365 days).
 
 ### 2$. - Friend!
-- 2 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 1 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 
 ### 4$. - Patreon Bot
-- 3 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 2 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 
 ### 8$ - Milestoner
-- 5 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 4 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 14$. - Server Supporter
-- 8 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 7 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 15$ or more. - Awooosome
-- 8 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 7 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - An extra premium key for every 2 dollars more.
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 100$. - B-But why?! 
-- 51 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself (365 days).
+- 50 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 - We will add any feature you request as long as its possible and not unethical.
