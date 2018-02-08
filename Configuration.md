@@ -88,7 +88,7 @@ Some small configuration options for the Music feature.
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Lock Mantaro to a Voice Channel | `~>opts music channel <channel name>` | [Like This](http://i.imgur.com/VtGvOZ8.png)
-| Clear the Music Channel | `~>opts music channel clear` | N/A |
+| Clear the Music Channel | `~>opts music clearchannel` | N/A |
 | Disable/Enable the Music announcer | `~>opts musicannounce toggle` | N/A |
 | Fairqueue (Duplicate Song limit) | `~>opts fairqueue max <number>` | N/A |
 
