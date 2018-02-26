@@ -77,7 +77,7 @@ You can do this with any modifier, and for any response (including embeds) you j
 
 This also works with inequalities and checks for the message text being anything other than what's specified. For example, `equals;None` means it has to be "None" in order to trigger while `not-equals;None` means it has to be anything but "None" to trigger.
 
-To note: `equals;;` or `not-equals;;` checks for an empty message, for example if you do `($event.message.raw);equals;;`, it will only trigger if no input is given.
+To note: `equals;;` or `not-equals;;` checks for an empty message, for example if you do `$(event.message.raw);equals;;`, it will only trigger if no input is given.
 
 `@if{thing to compare;function;comparator;if;else} `
 
