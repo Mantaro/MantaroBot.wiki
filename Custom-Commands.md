@@ -79,7 +79,7 @@ This also works with inequalities and checks for the message text being anything
 
 To note: `equals;;` or `not-equals;;` checks for an empty message, for example if you do `$(event.message.raw);equals;;`, it will only trigger if no input is given.
 
-`@if{thing to compare;function;comparator;if;else} `
+Reference: `@if{thing to compare;function;comparator;if;else} `
 
 _**"Multiple If's" commands:**_
 
