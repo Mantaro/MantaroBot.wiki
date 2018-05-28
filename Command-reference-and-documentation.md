@@ -257,50 +257,36 @@
 2. `~>catgirl {nsfw}`: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
 <br></br>
 <br></br>
-3. `~>e621 get <page> <imagenumber>` Returns an image from e621. 
-    * **Example** `~>e621 get 1 10` will send the 10th image of Page 1 from e621. Not giving any page or image number will give you a random image. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+3. `~>e621 get <tags/get> <tag/imagenumber>` Returns an image from e621 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example 1** `~>e621 tags Flat` Will send a random image with the Flat tags. 
+    * **Example 2** `~>e621 get 1` Will send the first image on the fist page of the website. 
 <br></br>
 <br></br>
-4. `~>e621 tags <tag> <imagenumber>` Returns an image from e621 with a specific tag. Example `~>e621 tags Flat 10` will send the 10th image of the tag Flat from e621. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+4. `~>rule34 <tags/get> <tag/imagenumber>` Returns an image from rule34 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example 1** `~>rule34 tags Flat` Will send a random image with the Flat tags. 
+    * **Example 2** `~>rule34 get 1` Will send the first image on the fist page of the website. 
 <br></br>
 <br></br>
-5. `~>konachan get <page> <imagenumber>` Returns an image from konachan.
-    * **Example** `~>konachan get 1 10` will send the 10th image of Page 1 from konachan. Not giving any page or image number will give you a random image.
+5. `~>yandere <tags/get> <tag/image number> <rating*>` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
+    * **Example 1** `~>yandere tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
+    * **Example 2** `~>yandere get 1 safe` Will send the first image on the fist page of the website with a safe rating. 
 <br></br>
 <br></br>
-6. `~>konachan tags <tag> <imagenumber>` Returns an image from konachan with a specific tag. 
-    * **Example** `~>konachan tags Flat 10` will send the 10th image of the tag Flat from konachan.
+6. `~>danbooru <tags/get> <tag/image number> <rating*>` Returns an image from danbooru. 
+    * **Example 1** `~>danbooru tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
+    * **Example 2** `~>danbooru get 1 safe` Will send the first image on the fist page of the website with a safe rating.  
 <br></br>
 <br></br>
-7. `~>rule34 get <page> <imagenumber>` Returns an image from rule34. 
-    * **Example** `~>rule34 get 1 10` will send the 10th image of Page 1 from rule34. Not giving any page or image number will give you a random image. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
-8. `~>rule34 tags <tag> <imagenumber>` Returns an image from rule34 with a specific tag. Example `~>rule34 tags Flat 10` will send the 10th image of the tag Flat from rule34. (Can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
+7. `~>safebooru <tags/get> <tag/image number>` Returns an image from safebooru.
+    * **Example 1** `~>safebooru tags Flat` Will send a random image with the Flat tag. 
+    * **Example 2** `~>safebooru get 1` Will send the first image on the fist page of the website. 
 <br></br>
 <br></br>
-9. `~>yandere get <page> <safe/explicit> <imagenumber>` Returns an image from yandere with a specific rating. 
-    * **Example** `~>yandere get 1 safe 10` will send the 10th image of Page 1 from yandere with a safe rating. Not giving any page or image number will give you a random image. (Explicit can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
-<br></br>
-<br></br>
-10. `~>yandere tags <tag> <safe/explicit> <imagenumber>` Returns an image from yandere with a specific tag and rating. 
-    * **Example** `~>yandere tags Flat safe 10` will send the 10th image of the tag Flat from yandere with a safe rating. (Explicit can only be used if the channel it's used in is marked as NSFW. Check `~>opts`)
-<br></br>
-<br></br>
-11. `~>danbooru tags <tag> <imagenumber>` Returns an image from danbooru. 
-    * **Example** `~>danbooru tags Flat 10` will send the 10th image of the tag Flat from danbooru.
-<br></br>
-<br></br>
-12. `~>danbooru get <page> <imagenumber>` Returns an image from danbooru.
-    * **Example** `~>danbooru get 1 10` will send the 10th image of Page 1 from danbooru. Not giving any page or image number will give you a random image.
-<br></br>
-<br></br>
-13. `~>safebooru tags <tag> <imagenumber>` Returns an image from safebooru. 
-    * **Example** `~>safebooru tags Flat 10` will send the 10th image of the tag Flat from safebooru.
-<br></br>
-<br></br>
-14. `~>safebooru get <page> <imagenumber>` Returns an image from safebooru.
-    * **Example** `~>safebooru get 1 10` will send the 10th image of Page 1 from safebooru. Not giving any page or image number will give you a random image.
+8. `~>konachan <tags/get> <tag/image number> <rating*>` Returns an image from safebooru.
+    * **Example 1** `~>konachan tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
+    * **Example 2** `~>konachan get 1 safe` Will send the first image on the fist page of the website with a safe rating.  
 
-
+\* Valid ratings are explicit, questionable and safe. Explicit/Questionable can only be used if the channel it's used in is marked as NSFW
 ## Fun Commands
 
 1. `~>anime <anime name>`: Searches for the anime specified.
