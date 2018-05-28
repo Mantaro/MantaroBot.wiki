@@ -492,14 +492,11 @@
 4. `~>misc reverse <text>`: Reverses the text you specified.
 <br></br>
 <br></br>
-5. `~>misc noble`: Responds with a random Lost Pause quote.
+5. `~>misc rndcolor`: Prints you a random hex color.
 <br></br>
 <br></br>
-6. `~>misc rndcolor`: Prints you a random hex color.
+6. `~>randomfact`: Send a random fact. Duh.
 <br></br>
 <br></br>
-7. `~>randomfact`: Send a random fact. Duh.
-<br></br>
-<br></br>
-8. `~>createpoll (-options <options1>,<option2>,<option3>,..) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
+7. `~>createpoll (-options <options1>,<option2>,<option3>,..) (-time <time>) (-name <name>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
