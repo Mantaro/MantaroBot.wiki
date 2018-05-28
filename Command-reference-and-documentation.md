@@ -405,7 +405,7 @@
 <br></br>
 18.  `~>roleinfo {role name}`: Shows info about a given role or your highest role.
 
-## Utillity Commands
+## Utility Commands
 
 1. `~>birthday <date/remove/month>`: Set/Remove your own birthday or show everyone with a birthday this month.
     * **Example 1:** `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
@@ -443,7 +443,7 @@
 11. `~>custom view <command> <response>`: View a specific response of a custom command
 <br></br>
 <br></br>
-12. `~>dictonary <word>`: Searches for the meaning of the word specified.
+12. `~>dictionary <word>`: Searches for the meaning of the word specified.
 <br></br>
 <br></br>
 13. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
