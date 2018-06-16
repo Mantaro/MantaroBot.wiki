@@ -107,7 +107,7 @@
 * **$(event.channel.id)**:
     * This will return the id (unique identifier) of the channel the command was used in. [Like this.](https://image.prntscr.com/image/8MmFYXm1QUyEwt9uAH3zsw.png)
 
-# Levelup Message Exlcusive Modifier
+# Levelup Message Exclusive Modifier
 
 * **$(event.author)**:
     * This will return a mention of the user that leveled up.
