@@ -83,8 +83,8 @@ You can enable server logs to see deleted and edited messages aswell as Moderati
 | Disable a role from using commands | `~>opts server role disallow <role name>` | N/A |
 | Allow a role to use commands |  `~>opts server role allow <role name>` | N/A |
 | Disallow a role to use a specific command | `~>opts server role specific disallow <command> <role name>` | N/A |
-| Disallow a role to use a whole category | `~>category role specific disable <category> <role name>` | N/A |
-| Allow a role to use a whole category | `~>category role specific enable <category> <role name>` | N/A |
+| Disallow a role to use a whole category | `~>opts category role specific disable <category> <role name>` | N/A |
+| Allow a role to use a whole category | `~>opts category role specific enable <category> <role name>` | N/A |
 
 ## Music Configuration
 Some small configuration options for the Music feature. 
