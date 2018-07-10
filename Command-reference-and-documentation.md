@@ -42,7 +42,7 @@
     * **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
     * **Example 3:** `~>removetrack last` will remove the last track from the queue.
     * **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
-    * **Example 5:** `~>removetack 1-10` will remove track 1-10 from the queue.
+    * **Example 5:** `~>removetrack 1-10` will remove track 1-10 from the queue.
 <br></br>
 <br></br>
 8. `~>repeat {queue}`: Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.
@@ -220,7 +220,7 @@
 16. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~slots -useticket -amount <amount of tickets to use>`.
+17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
 18. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
