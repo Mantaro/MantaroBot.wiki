@@ -1,6 +1,8 @@
 All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot` if the conditions are met.
 
-* Note: Any items that are not listed here and cannot be bought, are currently unobtainable or part of a Mantaro Event.
+~~* Note: Any items that are not listed here and cannot be bought, are currently unobtainable or part of a Mantaro Event.~~
+* Note: Due to recent abuse and command spamming by a few users we have temporary made it so that *all* collectible items cannot be bought, sold or transferred. This is **temporary** but necessary for now until better prevention is in place.
+Some of these items may also not drop during the duration of this temporary change.
 
 <br>
 
