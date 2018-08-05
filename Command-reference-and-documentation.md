@@ -27,9 +27,9 @@
 <br></br>
 5. `~>play {soundcloud} <url/search term>`: Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.
     * **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+    * **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3, 4 or 5 will then play the selected song.
     * **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
-    * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3 or 4 will then play the selected song.
+    * **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3,4 or 5 will then play the selected song.
 <br></br>
 <br></br>
 6. `~>queue {clear}`: Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)
@@ -78,43 +78,43 @@
 1. `~>nom {@mention}`: Nom someone or something.
 <br></br>
 <br></br>
-2. `~>bite <@mention>`: Bite someone on the server.` 
+2. `~>bite <@mention>`: Bite someone on the server.
    * **Example:** `~>bite @Kodehawa#3457`
 <br></br>
 <br></br>
-3. `~>bloodsuck <@mention>`: Suck someone's blood on the server.` 
+3. `~>bloodsuck <@mention>`: Suck someone's blood on the server.
    * **Example:** `~>bloodsuck @Kodehawa#3457`
 <br></br>
 <br></br>
-4. `~>kiss <@mention>`: Kiss someone on the server.` 
+4. `~>kiss <@mention>`: Kiss someone on the server.
    * **Example:** `~>kiss @Kodehawa#3457`
 <br></br>
 <br></br>
-5. `~>hug <@mention>`: Hug someone on the server.` 
+5. `~>hug <@mention>`: Hug someone on the server.
    * **Example:** `~>hug @Kodehawa#3457`
 <br></br>
 <br></br>
-6. `~>pat <@mention>`: Pat someone on the server.` 
+6. `~>pat <@mention>`: Pat someone on the server.
    * **Example:** `~>pat @Kodehawa#3457`
 <br></br>
 <br></br>
-7. `~>poke <@mention>`: Poke someone on the server.` 
+7. `~>poke <@mention>`: Poke someone on the server.
    * **Example:** `~>poke @Kodehawa#3457`
 <br></br>
 <br></br>
-8. `~>slap <@mention>`: Slap someone on the server.` 
+8. `~>slap <@mention>`: Slap someone on the server.
    * **Example:** `~>slap @Kodehawa#3457`
 <br></br>
 <br></br>
-9. `~>tickle <@mention>`: Tickle someone on the server.` 
+9. `~>tickle <@mention>`: Tickle someone on the server.
    * **Example:** `~>tickle @Kodehawa#3457`
 <br></br>
 <br></br>
-10. `~>highfive <@mention>`: Highfive someone on the server.` 
+10. `~>highfive <@mention>`: Highfive someone on the server.
     * **Example:** `~>highfive @Kodehawa#3457`
 <br></br>
 <br></br>
-11. `~>lewd {@mention}`: Call something or someone lewd.` 
+11. `~>lewd {@mention}`: Call something or someone lewd.
     * **Example:** `~>lewd` or `~>lewd @Kodehawa#3457`
 <br></br>
 <br></br>
@@ -213,14 +213,14 @@
 14. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
-15. `~>leaderboard {money/rep/lvl}` Returns the Top 15 for either Most Money, Highest Reputation or Highest level.
-    * **Example:** `~>leaderboard rep` will return the Top 15 for Reputation
+15. `~>leaderboard {money/rep/lvl/streak}` Returns the Top 10 for either Most Money, Highest Reputation, Highest level or Highest daily streak.
+    * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
 16. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 10000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
+17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
 18. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
