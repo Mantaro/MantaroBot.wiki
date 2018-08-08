@@ -21,7 +21,7 @@ This might be change, prior warning, at any time.
 
 **1.- The bot and its systems**
 
-1.1.- *The bot and its systems*: The bot (or if you prefer, Mantaro) consists in a tool, designed to make your experience using Discord(tm) more pleasurable and easier. Mantaro is designed to provide funcionality when, and only when, it's added to a Discord(tm) guild ("server").
+1.1.- *The bot and its systems*: The bot (or if you prefer, Mantaro) consists in a tool, designed to make your experience using Discord(tm) more pleasurable and easier. Mantaro is designed to provide functionality when, and only when, it's added to a Discord(tm) guild ("server").
 
 1.2.- *Support*: Support is provided *only* on the support server, in a 'first-come-first-serve' basis. Support via any other means is NOT in any way official.
 
@@ -45,7 +45,7 @@ This might be change, prior warning, at any time.
 
 **3.- Use of the Mantaro's "currency" and game system**
 
-3.1.- You agree that _all_ data you provide to the bot _through commands_ and that specifically or implicitly means it will be saved *will* be saved forever, on a database located on a remote location.
+3.1.- You agree that _all_ data you provide to the bot _through commands_ and that specifically or implicitly means it *will* be saved forever, on a database located on a remote location.
 
 The information is highly confidential and won't be sold or used by any other purpose that's not specific to the functionality of the bot.
 
@@ -100,10 +100,10 @@ By using the bot, either by accessing its commands or using any of its features,
 
 **8.- Donations**
 
-7.1.- Donation is the act by which the owner of a thing voluntarily transfers the title and possession of the same from himself to another person, without any consideration; a gift. A donation is never perfected until it is has been accepted, for the acceptance is requisite to make the donation complete. The person making the gift is called the donor and the person receiving the gift is called the donee. If made to a qualified non-profit charitable, religious, educational or public service organization, it may be deductible as a contribution in calculating income tax.
+8.1.- Donation is the act by which the owner of a thing voluntarily transfers the title and possession of the same from himself to another person, without any consideration; a gift. A donation is never perfected until it is has been accepted, for the acceptance is requisite to make the donation complete. The person making the gift is called the donor and the person receiving the gift is called the donee. If made to a qualified non-profit charitable, religious, educational or public service organization, it may be deductible as a contribution in calculating income tax.
 
-7.2.- You take full responsibility for the money pledged or transferred to us.
+8.2.- You take full responsibility for the money pledged or transferred to us.
 
-7.3.- You agree that the money you sent is yours to send, and that you have full rights over it.
+8.3.- You agree that the money you sent is yours to send, and that you have full rights over it.
 
-7.4.- You agree that you have the legal age to donate on your country and/or the permission to legally dispose of the funds.
+8.4.- You agree that you have the legal age to donate on your country and/or the permission to legally dispose of the funds.
