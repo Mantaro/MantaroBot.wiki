@@ -49,7 +49,7 @@ This might be change, prior warning, at any time.
 
 The information is highly confidential and won't be sold or used by any other purpose that's not specific to the functionality of the bot.
 
-3.2.- *Usage and cheating/botting*: Cheating and botting (using selfbots/userbots on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
+3.2.- *Usage and cheating/botting*: Cheating and/or botting (using selfbots/userbots/macros on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
 
 3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated**, its data deleted without prior warning and the end user will be blocked from using the bot.
 
