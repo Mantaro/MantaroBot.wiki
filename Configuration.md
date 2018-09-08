@@ -15,9 +15,11 @@ These include some basic configuration you can do like setting a custom Prefix
 | Time Setting for time based commands | `~>opts timedisplay set 12h/24h` | [Like This](https://i.imgur.com/ea8AUeZ.png) |
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](https://i.imgur.com/yvrQQCV.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | [Like This](https://i.imgur.com/ryKLTsM.png) |
+| Test the Birthday announcer | `~>opts birthday test @mention`| [Like This](https://i.imgur.com/eqbw6On.png) |
+| Set a custom Birthday announcer message<br>($(user) is the user that has their bday) | `~>opts birthday message set <message>` | [Like This](https://i.imgur.com/M6EqdAB.png)
 | Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | [Like This](https://i.imgur.com/7lhsI2B.png) |
 | Unblacklist a tag from imageboard commands | `~>opts imageboard tags blacklist remove <tag>` | [Like This](https://i.imgur.com/lttgtkY.png) |
-
+| Set the guild language | `~>opts language set <lang>` | [Like This](https://i.imgur.com/45NZOr7.png) |
 
 Please note that the role you provide in the birthday announcer commands is **not** a determination for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their birthday and remove it the next day.
 
@@ -40,6 +42,12 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Set a separate channel for leave | `~>opts usermessage leave channel <channel>` | [Like This](https://i.imgur.com/6Su2Kf5.png) |
 | Reset the separate channel for join | `~>opts usermessage leave resetchannel` | [Like This](https://i.imgur.com/GnkPkAq.png) |
 | Reset the separate channel for leave | `~>opts usermessage join resetchannel` | [Like This](https://i.imgur.com/zUKIzeb.png) |
+| Add additional welcome messages | `~>opts usermessage joinmessages add <message>` | [Like This](https://i.imgur.com/SZxr2lz.png) |
+| Remove additional welcome messages | `~>opts usermessage joinmessages add <message>` | [Like This](https://i.imgur.com/3OfTnnR.png) |
+| List Additional welcome messages | `~>opts usermessage joinmessages list` | [Like This](https://i.imgur.com/sV1BAZl.png) |
+| Add additional leave messages | `~>opts usermessage leavemessages add <message>` | [Like This](https://i.imgur.com/YDzSTQ8.png) |
+| Remove additional leave messages | `~>opts usermessage leavemessages add <message>` | [Like This](https://i.imgur.com/bWusCmT.png) |
+| List Additional leave messages | `~>opts usermessage leavemessages list` | [Like This](https://i.imgur.com/TxawELm.png) |
 
 ## Autorole on join & Self-assignable roles
 You can assign newly joined members to a specific role as well as you can setup roles that people can claim themselves using the `~>iam` command
@@ -95,6 +103,7 @@ Some small configuration options for the Music feature.
 | Clear the Music Channel | `~>opts music clearchannel` | [Like This](https://i.imgur.com/YOEen6a.png) |
 | Disable/Enable the Music announcer | `~>opts musicannounce toggle` | [Like This](https://i.imgur.com/oomQoxO.png) |
 | Fairqueue (Duplicate Song limit) | `~>opts fairqueue max <number>` | [Like This](https://i.imgur.com/iXIyOvX.png) |
+| Toggle vote skipping/stopping | `~>opts music vote toggle` | [Like This](https://i.imgur.com/rtSZAIK.png)
 
 ## Auto-Mod & Moderation Options
 Configure the basic moderation and setup an auto-mod for discord invites and spam.
