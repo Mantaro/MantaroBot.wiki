@@ -43,10 +43,10 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Reset the separate channel for join | `~>opts usermessage leave resetchannel` | [Like This](https://i.imgur.com/GnkPkAq.png) |
 | Reset the separate channel for leave | `~>opts usermessage join resetchannel` | [Like This](https://i.imgur.com/zUKIzeb.png) |
 | Add additional welcome messages | `~>opts usermessage joinmessages add <message>` | [Like This](https://i.imgur.com/SZxr2lz.png) |
-| Remove additional welcome messages | `~>opts usermessage joinmessages remove <message>` | [Like This](https://i.imgur.com/3OfTnnR.png) |
+| Remove additional welcome messages | `~>opts usermessage joinmessages remove <index>` | [Like This](https://i.imgur.com/3OfTnnR.png) |
 | List Additional welcome messages | `~>opts usermessage joinmessages list` | [Like This](https://i.imgur.com/sV1BAZl.png) |
 | Add additional leave messages | `~>opts usermessage leavemessages add <message>` | [Like This](https://i.imgur.com/YDzSTQ8.png) |
-| Remove additional leave messages | `~>opts usermessage leavemessages remove <message>` | [Like This](https://i.imgur.com/bWusCmT.png) |
+| Remove additional leave messages | `~>opts usermessage leavemessages remove <index>` | [Like This](https://i.imgur.com/bWusCmT.png) |
 | List Additional leave messages | `~>opts usermessage leavemessages list` | [Like This](https://i.imgur.com/TxawELm.png) |
 
 ## Autorole on join & Self-assignable roles
