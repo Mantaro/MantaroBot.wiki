@@ -184,9 +184,11 @@
     * **Example 4:** `~>market sell all` will sell all your items.
 <br></br>
 <br></br>
-6. `~>profile {@mention/username/user tag/lang}`: Look at your own or the given person's profile. 
+6. `~>profile {User/lang/description/timezone/displaybadge}`: Look at your own or the given person's profile. 
     * **Example 1:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
     * **Example 2:** `~>profile lang en_US` Will set your user language to English.
+    * **Example 3:** `~>profile displaybadge Miner` Will set your displaying Badge to Miner (given that you own that badge).
+    * **Example 4:** `~>profile timezone GMT-3` Will set your default timezone to GMT-3.
 <br></br>
 <br></br>
 7. `~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
