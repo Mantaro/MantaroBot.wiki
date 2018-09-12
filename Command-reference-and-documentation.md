@@ -160,7 +160,7 @@
 
 ## Currency Commands
 
-1. `~>daily {@mention}`: Claim your Daily credits. You can only claim them once every 24 hours. Mentioning someone will give your daily credits to them instead.
+1. `~>daily {@mention/-check}`: Claim your Daily credits. You can only claim them once every 24 hours. Mentioning someone will give your daily credits to them instead. The -check flag allows you to check if you daily is ready without claiming it.
 <br></br>
 <br></br>
 2. `~>gamble <all/half/quarter/value/percentage>`: Gamble your credits for possible profit.
@@ -181,11 +181,12 @@
     * **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
     * **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
     * **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
-    * **Example 4:** `~>market sell all` will sell all your items.items.
+    * **Example 4:** `~>market sell all` will sell all your items.
 <br></br>
 <br></br>
-6. `~>profile {@mention/username/user tag}`: Look at your own or the given person's profile. 
-    * **Example:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
+6. `~>profile {@mention/username/user tag/lang}`: Look at your own or the given person's profile. 
+    * **Example 1:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
+    * **Example 2:** `~>profile lang en_US` Will set your user language to English.
 <br></br>
 <br></br>
 7. `~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
@@ -213,7 +214,7 @@
 14. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
-15. `~>leaderboard {money/rep/lvl/streak}` Returns the Top 10 for either Most Money, Highest Reputation, Highest level or Highest daily streak.
+15. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for either Most Money, Highest Reputation, Highest level or Highest daily streak.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
@@ -226,7 +227,10 @@
 18. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-19. `~>mine` Use one of your pickaxes to mine minerals.
+19. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
+<br></br>
+<br></br>
+20. `~>useitem <ls/item>`: Allows you to use items more info [here] <- link TBD.
 
 ## Game Commands
 
@@ -236,9 +240,10 @@
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
     * **Example 4:** `~>game lobby pokemon, trivia` will start a guess the pokemon game and then a trivia guessing game.
     * **Example 5:** `~>game multiple pokemon 10` will start 10 instances of guess the pokemon game.
+    * **Example 6:** `~>game multiple trivia 10 -dif hard` will start 10 instances of the trivia game all with a hard difficulty.
 <br></br>
 <br></br>
-2. `~>osustats <recent/best/user> <player>`: Returns some Osu Stats.
+2. `~>osustats <recent/best/user> <player> {-mode <number>}`: Returns some Osu Stats.
     * **Example 1:** `~>osustats user xasuma` will return the player stats of xasuma.
     * **Example 2:** `~>osustats recent xasuma` will return the most recent song stats of xasuma.
     * **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
@@ -257,34 +262,28 @@
 2. `~>catgirl {nsfw}`: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
 <br></br>
 <br></br>
-3. `~>e621 get <tags/get> <tag/imagenumber>` Returns an image from e621 (Can only be used if the channel it's used in is marked as NSFW). 
-    * **Example 1** `~>e621 tags Flat` Will send a random image with the Flat tags. 
-    * **Example 2** `~>e621 get 1` Will send the first image on the fist page of the website. 
+3. `~>e621 <tag>` Returns an image from e621 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example:** `~>e621 Flat` Will send a random image with the Flat tags. 
 <br></br>
 <br></br>
-4. `~>rule34 <tags/get> <tag/imagenumber>` Returns an image from rule34 (Can only be used if the channel it's used in is marked as NSFW). 
-    * **Example 1** `~>rule34 tags Flat` Will send a random image with the Flat tags. 
-    * **Example 2** `~>rule34 get 1` Will send the first image on the fist page of the website. 
+4. `~>rule34 <tag>` Returns an image from rule34 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example:** `~>rule34 Flat` Will send a random image with the Flat tags. 
 <br></br>
 <br></br>
-5. `~>yandere <tags/get> <tag/image number> <rating*>` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
-    * **Example 1** `~>yandere tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
-    * **Example 2** `~>yandere get 1 safe` Will send the first image on the fist page of the website with a safe rating. 
+5. `~>yandere <tag> <rating*>` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
+    * **Example:** `~>yandere Flat safe` Will send a random image with the Flat tag with a safe rating. 
 <br></br>
 <br></br>
-6. `~>danbooru <tags/get> <tag/image number> <rating*>` Returns an image from danbooru. 
-    * **Example 1** `~>danbooru tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
-    * **Example 2** `~>danbooru get 1 safe` Will send the first image on the fist page of the website with a safe rating.  
+6. `~>danbooru <tag> <rating*>` Returns an image from danbooru. 
+    * **Example:** `~>danbooru Flat safe` Will send a random image with the Flat tag with a safe rating.  
 <br></br>
 <br></br>
-7. `~>safebooru <tags/get> <tag/image number>` Returns an image from safebooru.
-    * **Example 1** `~>safebooru tags Flat` Will send a random image with the Flat tag. 
-    * **Example 2** `~>safebooru get 1` Will send the first image on the fist page of the website. 
+7. `~>safebooru <tag>` Returns an image from safebooru.
+    * **Example:** `~>safebooru Flat` Will send a random image with the Flat tag. 
 <br></br>
 <br></br>
-8. `~>konachan <tags/get> <tag/image number> <rating*>` Returns an image from safebooru.
-    * **Example 1** `~>konachan tags Flat safe` Will send a random image with the Flat tag with a safe rating. 
-    * **Example 2** `~>konachan get 1 safe` Will send the first image on the fist page of the website with a safe rating.  
+8. `~>konachan <tag> <rating*>` Returns an image from safebooru.
+    * **Example:** `~>konachan Flat safe` Will send a random image with the Flat tag with a safe rating.   
 
 \* Valid ratings are explicit, questionable and safe. Explicit/Questionable can only be used if the channel it's used in is marked as NSFW
 ## Fun Commands
@@ -298,7 +297,8 @@
 3. `~>coinflip <flip ammount>`: Flip the coin once or multiple times.
 <br></br>
 <br></br>
-4. `~>marry <@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`
+4. `~>marry <status/loveletter/@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`<br>
+`~>marry status` allows you to view your marriage status while `~>marry loveletter {text}` allows you to write a love letter.
 <br></br>
 <br></br>
 5. `~>divorce`: Attend the single life again.
@@ -313,6 +313,13 @@
 <br></br>
 <br></br>
 8. `~>love <@mention> {@mention]`: Calculate the love between two people.
+<br></br>
+<br></br>
+9. `~>waifu {stats/claim @mention/unclaim @mention/buyslot}`: Manage your waifus.
+    * **Example 1:** `~>waifu` Will show all waifus you have claimed.
+    * **Example 2:** `~>waifu claim @mention` Will claim the person you mentioned if not already claimed.
+    * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed.
+    * **Example 4:** `~>waifu buyslot` Allows you to expand your waifu slots up to 20.
 
 ## Moderation Commands
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
@@ -385,7 +392,7 @@
 11. `~>userinfo {@mention/username/user tag}`: Shows information about your or the given person's roles e.t.c.
 <br></br>
 <br></br>
-12.  `~>vipstatus {guild}`: Will show you the remaining time in days of your or the guilds premium perks.
+12.  `~>vipstatus {guild/@mention}`: Will show you the remaining time in days of your (or someone else) or the guilds premium perks.
 <br></br>
 <br></br>
 13.  `~>shard`: Will tell you the current shard instance your guild is on (used for debugging).
@@ -404,13 +411,16 @@
 <br></br>
 <br></br>
 18.  `~>roleinfo {role name}`: Shows info about a given role or your highest role.
+<br></br>
+<br></br>
+19. `~>lang`: Show info on how to change your language and what languages are available.
 
 ## Utility Commands
 
-1. `~>birthday <date/remove/month>`: Set/Remove your own birthday or show everyone with a birthday this month.
+1. `~>birthday <date/remove/month {number}>`: Set/Remove your own birthday or show everyone with a birthday this month.
     * **Example 1:** `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
     * **Example 2:** `~>birthday remove` will remove your current birthday.
-    * **Example 3:** `~>birthday month` will show all birthdays of the current month in the server you are on.
+    * **Example 3:** `~>birthday month 10` will show all birthdays of the 10th month in the server you are on.
 <br></br>
 <br></br>
 2. `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`: Chooses randomly between multiple options.
