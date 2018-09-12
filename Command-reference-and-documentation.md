@@ -216,7 +216,7 @@
 14. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
-15. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for either Most Money, Highest Reputation, Highest level or Highest daily streak.
+15. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
