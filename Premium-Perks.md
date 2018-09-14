@@ -31,6 +31,8 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 
 # What you get for Donating via Patreon
 
+#### To claim these you will have to have your Discord linked to patreon. Unsure how to do this? View [this](https://patreon.zendesk.com/hc/en-us/articles/212052266-How-do-I-receive-my-Discord-role) Wiki article.
+
 ### 1$. - Supporter
 - 1 premium key that you apply to yourself (365 days).
 
