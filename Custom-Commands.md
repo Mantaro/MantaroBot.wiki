@@ -13,7 +13,7 @@ Note:
 Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom new <name> <reply>` [like this](https://i.imgur.com/AEdRgZT.png). Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
 
 ### Let's jump a little bit higher.
-Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom new <name> embed:image:<image>` [like this](https://i.imgur.com/dqUYmTT.png) (easy, huh?).
+Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom new <name> embed:image:"<image>"` [like this](https://i.imgur.com/dqUYmTT.png) (easy, huh?).
 
 Additionally you can mark a custom command as Not-Safe-For-Work (nsfw) and it cannot used outside of channels marked as NSFW. This is achieved by appending -nsfw to your command creation. [Example](https://i.imgur.com/FU8JSuJ.png)
 
