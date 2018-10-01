@@ -326,15 +326,15 @@
 ## Moderation Commands
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
 
-1. `~>ban <@mention(s)> {reason}`: Bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
+1. `~>ban <Member> {reason}`: Bans the given member from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>ban @Adam#9261`.
 <br></br>
 <br></br>
-2. `~>kick <@mention(s)> {reason}`: Kicks the mentioned member(s) from the server. 
+2. `~>kick <Member> {reason}`: Kicks the given Member from the server. 
     * **Example:** `~>kick @Adam#9261`.
 <br></br>
 <br></br>
-3. `~>mute <@mention> {reason} <-time <time>>`: Mutes the mentioned member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
+3. `~>mute <Member> {reason} <-time <time>>`: Mutes the given Member. You can also specify a time, after that time the mentioned user will be automatically unmuted.
     * **Example:** `~>mute @Adam#9261 -time 30s` (The mute role has to be specified via `~>opts`)
 <br></br>
 <br></br>
@@ -345,11 +345,11 @@
     * **Example 4:** `~>prune nopins 60` will delete the last 60 messages that are not pinned.
 <br></br>
 <br></br>
-5. `~>softban <@mention(s)> {reason}`: Soft-Bans (Bans and immediately unbans) the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
+5. `~>softban <Member> {reason}`: Soft-Bans (Bans and immediately unbans) the given Member from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>softban @Adam#9261`.
 <br></br>
 <br></br>
-6. `~>tempban` <@mention(s)> <reason> <time:<amount>>: Temporarily bans the mentioned member(s) from the server and deletes all of their messages from the last 7 days. 
+6. `~>tempban` <Member> <reason> <time:<amount>>: Temporarily bans the given Member from the server and deletes all of their messages from the last 7 days. 
     * **Example:** `~>tempban @Adam#9261 ata time:1d` would ban Adam#9261 for 1 day.
 <br></br>
 <br></br>
