@@ -299,7 +299,7 @@
 3. `~>coinflip <flip ammount>`: Flip the coin once or multiple times.
 <br></br>
 <br></br>
-4. `~>marry <status/loveletter/@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`<br>
+4. `~>marry <status/createletter/@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`<br>
 `~>marry status` allows you to view your marriage status while `~>marry loveletter {text}` allows you to write a love letter.
 <br></br>
 <br></br>
