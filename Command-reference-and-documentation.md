@@ -300,7 +300,7 @@
 <br></br>
 <br></br>
 4. `~>marry <status/createletter/@mention>`: Marry someone. The person you marry also appears on your profile. Example: `~>marry @Kodehawa#3457`<br>
-`~>marry status` allows you to view your marriage status while `~>marry loveletter {text}` allows you to write a love letter.
+`~>marry status` allows you to view your marriage status while `~>marry createletter {text}` allows you to write a love letter.
 <br></br>
 <br></br>
 5. `~>divorce`: Attend the single life again.
