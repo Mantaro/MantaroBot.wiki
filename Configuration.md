@@ -75,7 +75,6 @@ You can enable server logs to see deleted and edited messages as well as Moderat
 | Include an excluded User | `~>opts modlog whitelist @mention` | [Like This](https://i.imgur.com/9DPRABC.png) |
 
 ## Disabling Commands & Channels & Categories
-# There is currently a bug that allows you to disable the Moderation category, doing so will make the entire opts command unavailable causing you to be unable to correct this mistake and manage any other setting
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Disable a Command fully | `~>opts server command disallow <command name>` | [Like This](https://i.imgur.com/tHnMpDL.png) |
