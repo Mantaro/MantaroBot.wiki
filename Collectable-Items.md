@@ -4,7 +4,7 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 
 <br>
 
-| Item Name | Item Icon | Condition | Still stoppable? |
+| Item Name | Item Icon | Condition | Still droppable? |
 |:---------:|:---------:|:-------:|:-------:|
 | Christmas Bell | ![](https://i.imgur.com/QmfCAP1.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
 | Christmas Tree | ![](https://i.imgur.com/08NeTlb.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
