@@ -1,6 +1,6 @@
 All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot` if the conditions are met.
 
-* Note: Any items that are not listed here and cannot be bought, are part of a Mantaro Event or are meant to be hidden.
+* Note: Any items that are not listed here and cannot be bought, are part of a Mantaro Event, are meant to be hidden, or are contents of crates.
 
 <br>
 
