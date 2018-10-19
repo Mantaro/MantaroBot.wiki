@@ -213,7 +213,7 @@
 13. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 <br></br>
 <br></br>
-14. `~>opencrate`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+14. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
 15. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
@@ -232,7 +232,13 @@
 19. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-20. `~>useitem <ls/item>`: Allows you to use items more info [here] <- link TBD.
+20. `~>useitem <ls/item>`: Allows you to use items.
+<br></br>
+<br></br>
+21. `~>iteminfo <item>`: Provides you with information about an item.
+<br></br>
+<br></br>
+22. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 
 ## Game Commands
 
