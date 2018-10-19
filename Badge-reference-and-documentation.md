@@ -49,6 +49,7 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 | Claimed       | ![](https://i.imgur.com/xKwOlQX.png) |      Got claimed as waifu.        | Self explanatory                                                                                                | Yes                   |
 | Walker       | ![](https://imgur.com/RGG93Q6.png) |      Reach level 10+.        | Self explanatory                                                                                                | Yes                   |
 | Heart Broken      | ![](https://imgur.com/y7CIq7z.png) |      Ouch, was good while it lasted.        | Divorce or have your marriage divorced .                                                                                               | Yes                   |
+| Writer     | ![](https://i.imgur.com/XLpiUPI.png) |      Set a profile description.        | Self explanatory                                                                                               | Yes                   |
 | Denied      | ![](https://imgur.com/nhjqc6O.png) |      Have your marriage proposal turned down.         | Self explanatory                                                                                                | Yes                   |
 | Buyer     | ![](https://imgur.com/M8TbXVD.png) |      Buy something from the Market.         | Self explanatory                                                                                                | Yes                   |
 
