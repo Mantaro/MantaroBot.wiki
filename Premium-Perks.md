@@ -9,6 +9,7 @@
 - The abillity to queue Youtube & Twitch streams
 - 25% less ratelimits for selected currency commands
 - No queue limit, queue as much songs as you may like
+- Access to premium crate drops from mine and fish
 
 ### Guild Perks:
 
