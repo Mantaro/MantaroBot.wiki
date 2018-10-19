@@ -56,6 +56,6 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 
 | Badge Name      | Badge Icon                          | Description                                                                       
 |-----------------|-------------------------------------|------------------------------------------------------------------------------------|
-| DJ     | ![](https://imgur.com/M8TbXVD.png) |      Legacy Badge (Unused and unobtainable). |
+| DJ     | ![](https://i.imgur.com/x99OhpN.png) |      Legacy Badge (Unused and unobtainable). |
 | Bugged     | ![](http://i.imgur.com/FlaResW.png) |      Bugged Helper. (Old Broken Helper Badge).         | 
 | Bugged 2     | ![](http://i.imgur.com/FlaResW.png) |      Bugged Donor. (Old Broken Donator Badge).         | 
