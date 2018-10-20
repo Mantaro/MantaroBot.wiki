@@ -1,4 +1,4 @@
-All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot` if the conditions are met.
+All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot`, `~>mine` or `~>fish` if the conditions are met.
 
 * Note: Any items that are not listed here and cannot be bought, are part of a Mantaro Event, are meant to be hidden, or are contents of crates.
 
@@ -8,15 +8,15 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 |:---------:|:---------:|:-------:|:-------:|
 | Christmas Bell | ![](https://i.imgur.com/QmfCAP1.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
 | Christmas Tree | ![](https://i.imgur.com/08NeTlb.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
-| My Maths | ![](https://imgur.com/uIX27Ig.png) | Drops randomly after using `~>stats usage` | Yes |
-| Pencil | ![](https://imgur.com/oK5Zfum.png) | Drops randomly after creating or editing custom commands | Yes |
-| Ping Racket | ![](https://imgur.com/0R2n4GY.png) | Drops randomly after using `~>ping` | No, now unobtainable |
-| Kick Boot | ![](https://imgur.com/yG1hErl.png) | Drops randomly after someone was kicked using `~>kick` or `~>softban` | Yes |
-| Ban Hammer | ![](https://imgur.com/1MtWpVL.png) | Drops randomly after someone was banned using `~>ban` or `~>tempban`  | Yes |
-| Headphones | ![](https://imgur.com/lRNQuWx.png) | Drops randomly after using any music command | Yes |
-| Love Letter | ![](https://imgur.com/lhXqkux.png) | Drops randomly after proposal using `~>marry @mention` | No, now automatically given to you after marrying |
-| Loaded Die | ![](https://imgur.com/UuowrMB.png) | Drops randomly after using `~>roll` | Yes |
-| Floppy Disk | ![](https://imgur.com/rskQZHG.png) | Drops randomly after winning a game (pokemon, number, trivia etc.) |  Yes |
+| My Maths | ![](https://imgur.com/uIX27Ig.png) | Random drop from loot after using `~>stats usage` | Yes |
+| Pencil | ![](https://imgur.com/oK5Zfum.png) | Random drop from loot after creating or editing custom commands | Yes |
+| Ping Racket | ![](https://imgur.com/0R2n4GY.png) |Random drop from loot after using `~>ping` | No, now unobtainable |
+| Kick Boot | ![](https://imgur.com/yG1hErl.png) | Random drop from loot after someone was kicked using `~>kick` or `~>softban` | Yes |
+| Ban Hammer | ![](https://imgur.com/1MtWpVL.png) | Random drop from loot after someone was banned using `~>ban` or `~>tempban`  | Yes |
+| Headphones | ![](https://imgur.com/lRNQuWx.png) | Random drop from loot after using any music command | Yes |
+| Love Letter | ![](https://imgur.com/lhXqkux.png) | Random drop from loot after proposal using `~>marry @mention` | No, now automatically given to you after marrying |
+| Loaded Die | ![](https://imgur.com/UuowrMB.png) | Random drop from loot after using `~>roll` | Yes |
+| Floppy Disk | ![](https://imgur.com/rskQZHG.png) | Random drop from loot after winning a game (pokemon, number, trivia etc.) |  Yes |
 | Loot Crate | ![](https://imgur.com/7YXDkcp.png) | Dropped with a 1% chance anytime you loot |  Yes |
 | Fish Treasure | ![](https://i.imgur.com/BH0inb1.png) | Dropped with a 5% chance anytime you fish and you are not a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
 | Premium Fish Treasure | ![](https://i.imgur.com/ZVNzAVP.png) | Dropped with a 5% chance anytime you fish and you are a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
