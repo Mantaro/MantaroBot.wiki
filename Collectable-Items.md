@@ -1,11 +1,11 @@
-All of the items below cannot be bought from the market *some* cannot be sold either and they all *randomly* drop from `~>loot`, `~>mine` or `~>fish` if the conditions are met.
+All of the items below cannot be bought from the market *some* cannot be sold either and they all drop from `~>loot`, `~>mine` or `~>fish`.
 
 * Note: Any items that are not listed here and cannot be bought, are part of a Mantaro Event, are meant to be hidden, or are contents of crates.
 
 <br>
 
 # Looting
-| Item Name | Item Icon | Condition | Still droppable? |
+| Item Name | Item Icon | How to/Condition/Description | Still droppable? |
 |:---------:|:---------:|:-------:|:-------:|
 | Christmas Bell | ![](https://i.imgur.com/QmfCAP1.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
 | Christmas Tree | ![](https://i.imgur.com/08NeTlb.png) | Random drop from loot during the 2017/2018 Christmas season | No, event ended |
@@ -21,7 +21,7 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 | Loot Crate | ![](https://imgur.com/7YXDkcp.png) | Dropped with a 1% chance anytime you loot |  Yes |
 
 # Mining
-| Item Name | Item Icon | Condition | Still droppable? |
+| Item Name | Item Icon | How to/Condition/Description | Still droppable? |
 |:---------:|:---------:|:-------:|:-------:|
 | Gem Crate| ![](https://i.imgur.com/VW67ecv.png) | Dropped with a 2% chance anytime you mine and you are not a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
 | Premium Gem Crate | ![](https://i.imgur.com/Sj3ini0.png) | Dropped with a 2% chance anytime you mine and you are a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
@@ -32,7 +32,7 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 | Cobweb | ![](https://i.imgur.com/iGJBrfI.png) | Randomly dropped from mining. | Yes |
 
 # Fishing
-| Item Name | Item Icon | Condition | Still droppable? |
+| Item Name | Item Icon | How to/Condition/Description | Still droppable? |
 |:---------:|:---------:|:-------:|:-------:|
 | Fish Treasure | ![](https://i.imgur.com/BH0inb1.png) | Dropped with a 5% chance anytime you fish and you are not a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
 | Premium Fish Treasure | ![](https://i.imgur.com/ZVNzAVP.png) | Dropped with a 5% chance anytime you fish and you are a [premium user](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks/) | Yes |
