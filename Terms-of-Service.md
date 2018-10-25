@@ -53,7 +53,9 @@ The information is highly confidential and won't be sold or used by any other pu
 
 3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated**, its data deleted without prior warning and the end user will be blocked from using the bot.
 
-3.4.- *Appeals*: It's possible to file a full appeal with the reasons on *why* you want to be unblocked from using the bot by sending an apology letter regarding the following points: 
+3.4.- *Appeals*: It's possible to file a full appeal with the reasons on *why* you want to be unblocked from using the bot by sending an apology letter regarding the following points:
+
+3.5.- **Money transfers**: It's NOT allowed to exchange credits for real money. If you're caught doing this your profile is on a high risk of being deleted from the database completely without warning.
 
 * The reason of why you cheated
 * Why you won't cheat again
