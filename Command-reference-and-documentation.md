@@ -1,5 +1,7 @@
 # Mantaro Command Documentation
 
+Since this is the first page that appears when you look up Mantaro, here it's the invite link: https://add.mantaro.site/
+
 ## Basic knowledge
 
 **Parameters:**
