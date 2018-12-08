@@ -357,14 +357,10 @@ Since this is the first page that appears when you look up Mantaro, here it's th
     * **Example:** `~>softban @Adam#9261`.
 <br></br>
 <br></br>
-6. `~>tempban` <Member> <reason> <time:<amount>>: Temporarily bans the given Member from the server and deletes all of their messages from the last 7 days. 
-    * **Example:** `~>tempban @Adam#9261 ata time:1d` would ban Adam#9261 for 1 day.
+6. `~>opts`: More details [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
 <br></br>
 <br></br>
-7. `~>opts`: More details [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
-<br></br>
-<br></br>
-8. `~>unmute`: Unmute the mentioned user if muted
+7. `~>unmute`: Unmute the mentioned user if muted
 
 
 ## Info commands
