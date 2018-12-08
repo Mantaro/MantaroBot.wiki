@@ -7,7 +7,7 @@ Since this is the first page that appears when you look up Mantaro, here it's th
 **Parameters:**
 
 * <> = Required argument.
-* {} = Optional Argument.
+* {} = Optional Argument.\
 Do not include either of them when executing the command.
 
 **Permissions:**
