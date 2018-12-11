@@ -238,13 +238,16 @@ Do *not* include either of them when executing the command.
 19. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-20. `~>useitem <ls/item>`: Allows you to use items.
+20. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
 <br></br>
 <br></br>
 21. `~>iteminfo <item>`: Provides you with information about an item.
 <br></br>
 <br></br>
 22. `~>fish {rod name}`: Catch fish using one of your fishing rods.
+<br></br>
+<br></br>
+23. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
 
 ## Game Commands
 
