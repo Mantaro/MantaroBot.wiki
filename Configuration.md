@@ -99,6 +99,8 @@ Please keep in mind that if you disable a category on a specific channel (\~>opt
 
 Disabled Channel -> Disabled Category (Server wide) -> Disabled Category (Channel wide) -> Disabled Command (Server wide) -> Disabled Command (Channel wide)
 
+I.e. A Disabled channel is the strongest form of disabling and will ignore all other settings made to enabled/disabled commands
+
 ## Music Configuration
 Some small configuration options for the Music feature. 
 
