@@ -54,6 +54,33 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 | Denied      | ![](https://imgur.com/nhjqc6O.png) |      Have your marriage proposal turned down.         | Self explanatory                                                                                                | Yes                   |
 | Buyer     | ![](https://imgur.com/M8TbXVD.png) |      Buy something from the Market.         | Self explanatory                                                                                                | Yes                   |
 
+# Riddle Badges
+These badges are meant to be harder to obtain. In order to find out how to get them you will have to solve the riddles next to their name (Sometimes the name also helps to solve it). All of these badges share the same image: 
+<br></br>![](https://i.imgur.com/Znu0pEG.png)
+
+| Badge Name      | Riddle                                                                     
+|-----------------|------------------------------------------------------------------------------------|
+| Numeric Luck     | All the numbers had a party, somehow they all ended up with the same dress. |
+| Numeric Pathway     | A lucky and sad destiny with six equal people meeting, who slowly fade away as you spend. |
+| Destiny Reaches    | Good and bad luck meeting together, with a little gem as a mediator. |
+| Hacking Addiction    | Playing and slashing away your time, with a thousand addictions and thirty-something deeds, meeting together. |
+| Pathway to Sky    | With a heavenly beat we shall approach destiny, drums slowly fading between a piano melody, peaceful and chaotic in nature. |
+| Happiness Found Between    | The sour line between happiness and sadness approaches between beats, with a single one we shall decide which prevails. |
+| A Cold Summer    | With a drum beat we approach a cold summertime, a place where nobody can catch you, feeling a bit safer with you. |
+| Slow   | Alexa, how did we get here again? |
+| Small Scientist  |  A child scientist, a robot and a cat, what could go wrong? |
+| Slowly Approaching Destiny | One in 90, or more. Luck shall decide, you have no choice but go with it |
+| Revelation | A gun as a weapon, a chessboard as a world, passing through universes and flying through emotions. |
+| Finding a Waifu | Two Xs and some horns, what a deal. |
+| Flying Maleware | Finding a piece of flying malware on your e-mail it's quite the deal, isn't it? And it talks! |
+| God Value | Nine gold tails and a person. Finding it might not be an ordeal, but the deal is not favorable. |
+| Luck Behind | A one-in-six chance of counting the tale, maybe slightly too much, maybe slightly too little. |
+| Too Big To Fit | The small magical box contained between dimensions, soon forever gone. |
+| Risky Ordeal | It isn't about how fast you climb, it's about the steps it takes. |
+| Senseless Hoarding | With the hoarding comes a line, overflowing in mindless casino paper, fading away in a heartbeat. |
+| The CPU Inside | I'm also a CPU. No, really! |
+
+
 # Removed/Legacy Badges
 
 | Badge Name      | Badge Icon                          | Description                                                                       
