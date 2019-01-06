@@ -183,71 +183,80 @@ Do *not* include either of them when executing the command.
 4. `~>loot`: Loot the chat for possible credits and items. (Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.)
 <br></br>
 <br></br>
-5. `~>market {sell/buy} {amount/all} {item name/emoji}`: Browse the Market.
+5. `~>market {sell/buy} {amount/all/quarter/half} {item name/emoji}`: Browse the Market.
     * **Example 1:** `~>market` will return with a list of all items and their buy and sell prices.
     * **Example 2:** `~>market sell 2 Diamond` will sell 2 Diamonds if you own them.
     * **Example 3:** `~>market buy 2 Diamond` will buy 2 Diamonds if you can afford it.
     * **Example 4:** `~>market sell all` will sell all your items.
+    * **Example 5:** `~>market buy all Diamond` will attempt to buy 5000 Diamonds.
 <br></br>
 <br></br>
-6. `~>profile {User/lang/description/timezone/displaybadge}`: Look at your own or the given person's profile. 
+6. `~>profile {User}`: Look at your own or the given person's profile. 
     * **Example 1:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
-    * **Example 2:** `~>profile lang en_US` Will set your user language to English.
-    * **Example 3:** `~>profile displaybadge Miner` Will set your displaying Badge to Miner (given that you own that badge).
-    * **Example 4:** `~>profile timezone GMT-3` Will set your default timezone to GMT-3.
 <br></br>
 <br></br>
-7. `~>profile description set <text>`: Set your profile description (300 Characters max for non-premiums. 500 for premiums.)
-    * **Example:** `~>profile description set Hi` will set your description to "Hi"
+7. `~>profile widgets <ls/Widgets>`: Allows you to customize the look of your Profile (Premium Only)
 <br></br>
 <br></br>
-8. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+8. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` Will set your user language to English.
 <br></br>
 <br></br>
-8. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
+9. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` will set your user language to English.
 <br></br>
 <br></br>
-10. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+10. `~>profile stats`: Will show all sorts of statistics about your usage of Mantaro's currency.
 <br></br>
 <br></br>
-11. `~>richest`: Shows the globally richest people.
+11. `~>profile equip <item>`: Will equip the given Pickaxe or Fishing Rod for automated usage on their respective commands.
 <br></br>
 <br></br>
-12. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+12. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
-13. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+13. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
 <br></br>
 <br></br>
-14. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+14. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
-15. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
+15. `~>richest`: Shows the globally richest people.
+<br></br>
+<br></br>
+16. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+<br></br>
+<br></br>
+17. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+<br></br>
+<br></br>
+18. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+<br></br>
+<br></br>
+19. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
-16. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
+20. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-17. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
+21. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
-18. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+22. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-19. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
+23. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-20. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
+24. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
 <br></br>
 <br></br>
-21. `~>iteminfo <item>`: Provides you with information about an item.
+25. `~>iteminfo <item>`: Provides you with information about an item.
 <br></br>
 <br></br>
-22. `~>fish {rod name}`: Catch fish using one of your fishing rods.
+26. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 <br></br>
 <br></br>
-23. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
+27. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
 
 ## Game Commands
 
@@ -279,28 +288,34 @@ Do *not* include either of them when executing the command.
 2. `~>catgirl {nsfw}`: Returns a cute or naughty anime catgirl image. (NSFW has to be enabled for the channel it's used in to grab NSFW images. Check `~>opts`)
 <br></br>
 <br></br>
-3. `~>e621 <tag>` Returns an image from e621 (Can only be used if the channel it's used in is marked as NSFW). 
-    * **Example:** `~>e621 Flat` Will send a random image with the Flat tags. 
+3. `~>e621 <tag> {additional Tags}` Returns an image from e621 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example:** `~>e621 Flat` Will send a random image with the Flat tags.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag).
 <br></br>
 <br></br>
-4. `~>rule34 <tag>` Returns an image from rule34 (Can only be used if the channel it's used in is marked as NSFW). 
-    * **Example:** `~>rule34 Flat` Will send a random image with the Flat tags. 
+4. `~>rule34 <tag> {additional Tags}` Returns an image from rule34 (Can only be used if the channel it's used in is marked as NSFW). 
+    * **Example:** `~>rule34 Flat` Will send a random image with the Flat tags.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag). 
 <br></br>
 <br></br>
-5. `~>yandere <tag> <rating*>` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
-    * **Example:** `~>yandere Flat safe` Will send a random image with the Flat tag with a safe rating. 
+5. `~>yandere <tag> <rating*> {additional Tags}` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
+    * **Example:** `~>yandere Flat safe` Will send a random image with the Flat tag with a safe rating.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).  
 <br></br>
 <br></br>
-6. `~>danbooru <tag> <rating*>` Returns an image from danbooru. 
-    * **Example:** `~>danbooru Flat safe` Will send a random image with the Flat tag with a safe rating.  
+6. `~>danbooru <tag> <rating*> {additional Tags}` Returns an image from danbooru. 
+    * **Example:** `~>danbooru Flat safe` Will send a random image with the Flat tag with a safe rating.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).  
 <br></br>
 <br></br>
-7. `~>safebooru <tag>` Returns an image from safebooru.
-    * **Example:** `~>safebooru Flat` Will send a random image with the Flat tag. 
+7. `~>safebooru <tag> {additional Tags}` Returns an image from safebooru.
+    * **Example:** `~>safebooru Flat` Will send a random image with the Flat tag.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag).
 <br></br>
 <br></br>
-8. `~>konachan <tag> <rating*>` Returns an image from safebooru.
-    * **Example:** `~>konachan Flat safe` Will send a random image with the Flat tag with a safe rating.   
+8. `~>konachan <tag> <rating*> {additional Tags}` Returns an image from safebooru.
+    * **Example:** `~>konachan Flat safe` Will send a random image with the Flat tag with a safe rating.
+<br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).   
 
 \* Valid ratings are explicit, questionable and safe. Explicit/Questionable can only be used if the channel it's used in is marked as NSFW
 ## Fun Commands
@@ -335,7 +350,7 @@ Do *not* include either of them when executing the command.
 9. `~>waifu {stats/claim @mention/unclaim @mention/buyslot}`: Manage your waifus.
     * **Example 1:** `~>waifu` Will show all waifus you have claimed.
     * **Example 2:** `~>waifu claim @mention` Will claim the person you mentioned if not already claimed.
-    * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed.
+    * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed. You can also use User ID's to unclaim people you do not share servers with.
     * **Example 4:** `~>waifu buyslot` Allows you to expand your waifu slots up to 20.
 
 ## Moderation Commands
