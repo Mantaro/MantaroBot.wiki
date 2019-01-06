@@ -201,62 +201,59 @@ Do *not* include either of them when executing the command.
 8. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` Will set your user language to English.
 <br></br>
 <br></br>
-9. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` will set your user language to English.
+9. `~>profile stats`: Will show all sorts of statistics about your usage of Mantaro's currency.
 <br></br>
 <br></br>
-10. `~>profile stats`: Will show all sorts of statistics about your usage of Mantaro's currency.
+19. `~>profile equip <item>`: Will equip the given Pickaxe or Fishing Rod for automated usage on their respective commands.
 <br></br>
 <br></br>
-11. `~>profile equip <item>`: Will equip the given Pickaxe or Fishing Rod for automated usage on their respective commands.
+11. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
-12. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+12. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
 <br></br>
 <br></br>
-13. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
+13. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
-14. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+14. `~>richest`: Shows the globally richest people.
 <br></br>
 <br></br>
-15. `~>richest`: Shows the globally richest people.
+15. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 <br></br>
 <br></br>
-16. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+16. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 <br></br>
 <br></br>
-17. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+17. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
-18. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
-<br></br>
-<br></br>
-19. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
+18. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
-20. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
+19. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-21. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
+20. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
-22. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+21. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-23. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
+22. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-24. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
+23. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
 <br></br>
 <br></br>
-25. `~>iteminfo <item>`: Provides you with information about an item.
+24. `~>iteminfo <item>`: Provides you with information about an item.
 <br></br>
 <br></br>
-26. `~>fish {rod name}`: Catch fish using one of your fishing rods.
+25. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 <br></br>
 <br></br>
-27. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
+26. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
 
 ## Game Commands
 
