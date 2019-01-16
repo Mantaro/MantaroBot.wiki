@@ -73,7 +73,7 @@ inline:false}
 ```
 
 ## How to use an embed in custom commands?
-Please pay close attention to the character limits in the image above as-well as the maximum amount of fields. Exceeding those will make your custom command fail! You do not have to use all of the things above you can create your own combinations of them as you like. Additionally please not that `title`, `author`, `field names` and `footer` do *not* support any form of mentions due to discord limitations.
+Please pay close attention to the character limits in the image above as-well as the maximum amount of fields. Exceeding those will make your custom command fail! You do not have to use all of the things above you can create your own combinations of them as you like. Additionally please note that `title`, `author`, `field names` and `footer` do *not* support any form of mentions due to discord limitations.
 
 As an example we will build the embed above using Mantaro. We will be using this as content:
 ```
