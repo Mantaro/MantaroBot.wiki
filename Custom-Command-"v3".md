@@ -41,11 +41,11 @@ If you want to do the opposite and you want the command unassigned an existing i
 In both cases Mantaro will act as if that person did `~>iam <name of the iam role>` and `~>iamnot <name of the iam role>` respectively if they run the command.\
 For more info on iam roles please check [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration).
 
-There is no noticeable difference in v3.
+Please note that neither of these are compatible with v3. Not that there would be any difference anyway.
 
 # Embeds
 ## What is new with this in v3?
-The syntax has changed from `embed:<json>` to `@{embed;<json>}`.
+The syntax has changed from `embed:<json>` to `@{embed;<json>}`. (Note you can still use embed: but it is not compatible with v3)
 
 ## What is an Embed?
 Okay let's start by making a simple embed. First let's look at what an embed even is:
