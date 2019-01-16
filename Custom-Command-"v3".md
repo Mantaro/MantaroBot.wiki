@@ -62,7 +62,7 @@ Okay let's start by making a simple embed. First let's look at what an embed eve
 * `fields:<field sytanx (check slightly below)>` - For this one the syntax with [] and {} is important. As-well as you need at least a value and a name in each {}. Name will set what you see as "Field name" and value what you see as "Field value", inline will determine whether the field will be in a separate line (like the first one in the image) or next to an existing one. Inline can be either true or false or be omitted entirely.
 
 Field Syntax:
-```
+```js
 [
 {name:"name of the first field",
 value:"value of the first field", inline:true},
@@ -78,7 +78,7 @@ Please pay close attention to the character limits in the image above as-well as
 Our syntax for the custom command will have to be `@{embed;<json>}`. With "json" being any assortment of the things you learned above. For instance: `title:"text",description:"text"`. (Note the comma between 2 variables)
 
 As an example we will build the embed above using Mantaro. We will be using this as content:
-```
+```js
 v3:@{embed;title:"Title text (256 chars)",
 description:"Description (2048 chars, Character limit for the **entire** embed is 6000)",
 fields:[
