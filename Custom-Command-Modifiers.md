@@ -19,12 +19,12 @@
     * This will return the avatar URL of the user that joined/left.
 # A list of all Modifiers that can be used in custom commands.
 
-### Base modifier:
+## Base modifier:
 
 * **$(event)**: 
     * This will return a mention of the one who executed the command together with a mention of the channel the command was used in. [Like this.](https://image.prntscr.com/image/qr8q1VC1SVCyrIX6_zleOA.png)
 
-### Guild modifiers:
+## Guild modifiers:
 
 * **$(event.guild)**: 
     * This will return the name of the guild the command was used in. [Like this.](https://image.prntscr.com/image/-DbRUuraRRSZS587IpmJXw.png)
@@ -52,7 +52,7 @@
 * **$(event.guild.totalusers)**:
     * This will return the ammount of users inside the guild the command was used in [Like this.](https://image.prntscr.com/image/8zIF-uq4QDiQ9mT1tzZCbA.png)
 
-### Me (Mantaro) modifiers:
+## Me (Mantaro) modifiers:
 
 * **$(event.me)**:
     * This will return a mention of Mantaro. [Like this.](https://image.prntscr.com/image/GWZTFlOpRz_QKwBehpuymQ.png)
@@ -69,7 +69,7 @@
 * **$(event.me.avatar)**:
     * This will return the avatar URL of Mantaro. [Like this.](https://image.prntscr.com/image/uNxeAiDsSbucYdjj6Q4V2w.png)
 
-### Author (Command executer) modifiers:
+## Author (Command executer) modifiers:
 
 * **$(event.author)**:
     * This will return a mention of the command user. [Like this.](https://image.prntscr.com/image/NW76k6r-QteIy8BJRIkdlA.png)
@@ -88,7 +88,7 @@
 * **$(event.author.avatar)**:
     * This will return the avatar URL of the command user. [Like this.](https://image.prntscr.com/image/1zcxvFh0S_WbX0eEOBIWeA.png)
 
-### Message modifiers:
+## Message modifiers:
 
 * **$(event.message)**:
     * This will return the raw content of the message. (Does not include prefix and command name) [Like this.](https://image.prntscr.com/image/Tk5RfaZNTTmKFsBLR3pz2A.png)
@@ -97,7 +97,7 @@
 * **$(event.message.stripped)**:
     * This will return the stripped (no mentions) content of the message. (Does not include prefix and command name) [Like this.](https://image.prntscr.com/image/uPRyoALESwu7UbsQbH2Kfg.png)
 
-### Channel modifiers:
+## Channel modifiers:
 * **$(event.channel)**:
     * This will return the mention of the channel the command was used in. [Like this.](https://image.prntscr.com/image/N1Hfm5lxRZWTehJehq8UCQ.png)
 * **$(event.channel.topic)**:
@@ -109,21 +109,6 @@
 
 # Levelup Message Exclusive Modifier
 
-* **$(event.author)**:
-    * This will return a mention of the user that leveled up.
-* **$(event.author.username)**:
-    * This will return the username of the user that leveled up.
-* **$(event.author.name)**:
-    * This will return the nickname of the user that leveled up.
-* **$(event.author.discriminator)**:
-    * This will return the discriminator (#XXXX) of the user that leveled up.
-* **$(event.author.game)**:
-    * This will return the current playing game of the user that leveled up. (None if no game).
-* **$(event.author.status)**:
-    * This will return the current status of the user that leveled up.
-* **$(event.author.id)**:
-    * This will return the id (unique identifier) of the user that leveled up.
-* **$(event.author.avatar)**:
-    * This will return the avatar URL of the user that leveled up..
+* **[All of the author modifiers above](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#author-command-executer-modifiers)** (Please note that "author" here means the person that leveled up)
 * **$(level)**:
     * This will return the current level of that user.
