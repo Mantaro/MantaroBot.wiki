@@ -22,5 +22,3 @@ Hope you have a good day!
 ## Currency
 **[Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)**\
 **[Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)**
-
-<sub>Documentation written with love by MrLar#2565, feel free to contact me on Discord if you find any spelling/content/other issues with the wiki.</sub>
