@@ -18,6 +18,7 @@ Hope you have a good day!
 ## Custom Commands
 **[Custom commands usage](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)**\
 **[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**
+**[Custom commands "v3"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-%22v3%22)**
 
 ## Currency
 **[Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)**\
