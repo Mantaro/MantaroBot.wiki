@@ -216,44 +216,41 @@ Do *not* include either of them when executing the command.
 13. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
-14. `~>richest`: Shows the globally richest people.
+14. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 <br></br>
 <br></br>
-15. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+15. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 <br></br>
 <br></br>
-16. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+16. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
 <br></br>
 <br></br>
-17. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
-<br></br>
-<br></br>
-18. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
+17. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
-19. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
+18. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-20. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
+19. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
-21. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+20. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-22. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
+21. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-23. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
+22. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
 <br></br>
 <br></br>
-24. `~>iteminfo <item>`: Provides you with information about an item.
+23. `~>iteminfo <item>`: Provides you with information about an item.
 <br></br>
 <br></br>
-25. `~>fish {rod name}`: Catch fish using one of your fishing rods.
+24. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 <br></br>
 <br></br>
-26. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
+25. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
 
 ## Game Commands
 
