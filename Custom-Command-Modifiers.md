@@ -1,3 +1,5 @@
+# Into
+In order to use any of these you will have to type *exactly* what you see under the first bulletin every time, whether it is custom commands, level up messages or welcome messages. So if you for instance want the author username in a custom command you would type *exactly* $(event.author.username).
 # Modifiers for welcome/leave messages:
 * **[All of the guild modifiers below](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#guild-modifiers)**
 * **[All of the me (Mantaro) modifiers below](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#me-mantaro-modifiers)**
@@ -22,90 +24,90 @@
 ## Base modifier:
 
 * **$(event)**: 
-    * This will return a mention of the one who executed the command together with a mention of the channel the command was used in. [Like this.](https://image.prntscr.com/image/qr8q1VC1SVCyrIX6_zleOA.png)
+    * This will return a mention of the one who executed the command together with a mention of the channel the command was used in.
 
 ## Guild modifiers:
 
 * **$(event.guild)**: 
-    * This will return the name of the guild the command was used in. [Like this.](https://image.prntscr.com/image/-DbRUuraRRSZS587IpmJXw.png)
+    * This will return the name of the guild the command was used in.
 * **$(event.guild.name)**: 
-    * This will return the name of the guild the command was used in. [Like this.](https://image.prntscr.com/image/UaOL6t_nRAO86CfQKzxSIA.png)
+    * This will return the name of the guild the command was used in.
 * **$(event.guild.owner)**: 
-    * This will return a mention of the guild owner of the guild command was used in. [Like this.](https://image.prntscr.com/image/kTqYi80TT5_Dr9KsTfqHiA.png)
+    * This will return a mention of the guild owner of the guild command was used in.
 * **$(event.guild.owner.username)**: 
-    * This will return the username of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/XF7reaS-Tfy2cKUqLfugCw.png)
+    * This will return the username of the guild owner of the guild the command was used in.
 * **$(event.guild.owner.discriminator)**:
-    * This will return the discriminator (#XXXX) of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/lBetCMKhTm6PosfTuuLGfQ.png)
+    * This will return the discriminator (#XXXX) of the guild owner of the guild the command was used in.
 * **$(event.guild.owner.game)**:
-    * This will return the current playing status of the guild owner of the guild the command was used in. (None if no game) [Like this.](https://image.prntscr.com/image/z_uSh7hCRsmpn3q4AM4pkQ.png)
+    * This will return the current playing status of the guild owner of the guild the command was used in. (None if no game)
 * **$(event.guild.owner.status)**:
-    * This will return the current online status of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/oOA5EZ8fRZyzT3wwvJMNWg.png)
+    * This will return the current online status of the guild owner of the guild the command was used in.
 * **$(event.guild.owner.id)**:
-    * This will return the id (unique identifier) of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/2pHYkADTQgGmIgmENtJ6Ew.png)
+    * This will return the id (unique identifier) of the guild owner of the guild the command was used in.
 * **$(event.guild.owner.name)**:
-    * This will return the current nickname of the guild owner of the guild the command was used in. (Username if none) [Like this.](https://image.prntscr.com/image/rtfEwEqsQ7u5UAQsogS5mw.png)
+    * This will return the current nickname of the guild owner of the guild the command was used in. (Username if none)
 * **$(event.guild.owner.avatar)**:
-    * This will return the avatar url of the guild owner of the guild the command was used in. [Like this.](https://image.prntscr.com/image/ZcIXa3tHRkeZLSGRxlmrQQ.png)
+    * This will return the avatar url of the guild owner of the guild the command was used in.
 * **$(event.guild.region)**:
-    * This will return the Voice Region of the guild the command was used in [Like this.](https://image.prntscr.com/image/j5UZhIxxSDmGN14YbiR5mg.png)
+    * This will return the Voice Region of the guild the command was used in
 
 * **$(event.guild.totalusers)**:
-    * This will return the ammount of users inside the guild the command was used in [Like this.](https://image.prntscr.com/image/8zIF-uq4QDiQ9mT1tzZCbA.png)
+    * This will return the ammount of users inside the guild the command was used in
 
 ## Me (Mantaro) modifiers:
 
 * **$(event.me)**:
-    * This will return a mention of Mantaro. [Like this.](https://image.prntscr.com/image/GWZTFlOpRz_QKwBehpuymQ.png)
+    * This will return a mention of Mantaro.
 * **$(event.me.username)**:
-    * This will return the username of Mantaro. [Like this.](https://image.prntscr.com/image/rOmv5rJ8Q42aS4pVtfXKfw.png)
+    * This will return the username of Mantaro.
 * **$(event.me.name)**:
-    * This will return the current nickname of Mantaro. (Username if non) [Like this.](https://image.prntscr.com/image/1c6EMG21Teer7DQliBI1YQ.png)
+    * This will return the current nickname of Mantaro. (Username if non)
 * **$(event.me.game)**:
-    * This will return the current playing game of Mantaro. (Note: this will always be "Hold on to your seatbelts") [Like this.](https://image.prntscr.com/image/5q0UeMiTSLSFIkhkx-BjgA.png)
+    * This will return the current playing game of Mantaro. (Note: this will always be "Hold on to your seatbelts")
 * **$(event.me.status)**:
-    * This will return the current online status of Mantaro. (Note: this will always be "Online".) [Like this.](https://image.prntscr.com/image/v1TZFFwPSNGrii8dPPEQNg.png)
+    * This will return the current online status of Mantaro. (Note: this will always be "Online".)
 * **$(event.me.id)**:
-    * This will return the id (unique identifier) of Mantaro. [Like this.](https://image.prntscr.com/image/xOe072fmTpSHvmvncF-LQQ.png)
+    * This will return the id (unique identifier) of Mantaro.
 * **$(event.me.avatar)**:
-    * This will return the avatar URL of Mantaro. [Like this.](https://image.prntscr.com/image/uNxeAiDsSbucYdjj6Q4V2w.png)
+    * This will return the avatar URL of Mantaro.
 
 ## Author (Command executer) modifiers:
 
 * **$(event.author)**:
-    * This will return a mention of the command user. [Like this.](https://image.prntscr.com/image/NW76k6r-QteIy8BJRIkdlA.png)
+    * This will return a mention of the command user.
 * **$(event.author.username)**:
-    * This will return the username of the command user. [Like this.](https://image.prntscr.com/image/KTD-IY9STUq5eTOSjf_51w.png)
+    * This will return the username of the command user.
 * **$(event.author.name)**:
-    * This will return the nickname of the command user. (Username if none) [Like this.](https://image.prntscr.com/image/tHcmZnbdRbO7K2Z5-NMU5g.png)
+    * This will return the nickname of the command user. (Username if none)
 * **$(event.author.discriminator)**:
-    * This will return the discriminator (#XXXX) of the command user. [Like this.](https://image.prntscr.com/image/7rND7AVpR-65w-X_k3VtfA.png)
+    * This will return the discriminator (#XXXX) of the command user.
 * **$(event.author.game)**:
-    * This will return the current playing game of the command user. (None if no game) [Like this.](https://image.prntscr.com/image/1WRv4DKoS2WnNapfRk_urw.png)
+    * This will return the current playing game of the command user. (None if no game)
 * **$(event.author.status)**:
-    * This will return the current status of the command user. [Like this.](https://image.prntscr.com/image/64OJMRpLQuSPXxynDB2Drw.png)
+    * This will return the current status of the command user.
 * **$(event.author.id)**:
-    * This will return the id (unique identifier) of the command user. [Like this.](https://image.prntscr.com/image/rtSahA-PTii7GksrZZ7rRQ.png)
+    * This will return the id (unique identifier) of the command user.
 * **$(event.author.avatar)**:
-    * This will return the avatar URL of the command user. [Like this.](https://image.prntscr.com/image/1zcxvFh0S_WbX0eEOBIWeA.png)
+    * This will return the avatar URL of the command user.
 
 ## Message modifiers:
 
 * **$(event.message)**:
-    * This will return the raw content of the message. (Does not include prefix and command name) [Like this.](https://image.prntscr.com/image/Tk5RfaZNTTmKFsBLR3pz2A.png)
+    * This will return the raw content of the message. (Does not include prefix and command name)
 * **$(event.message.raw)**:
-    * This will return the raw content of the message. (Does not include prefix and command name) [Like this.](https://image.prntscr.com/image/x6GndHUPRE6DQNp7WoePwg.png)
+    * This will return the raw content of the message. (Does not include prefix and command name)
 * **$(event.message.stripped)**:
-    * This will return the stripped (no mentions) content of the message. (Does not include prefix and command name) [Like this.](https://image.prntscr.com/image/uPRyoALESwu7UbsQbH2Kfg.png)
+    * This will return the stripped (no mentions) content of the message. (Does not include prefix and command name)
 
 ## Channel modifiers:
 * **$(event.channel)**:
-    * This will return the mention of the channel the command was used in. [Like this.](https://image.prntscr.com/image/N1Hfm5lxRZWTehJehq8UCQ.png)
+    * This will return the mention of the channel the command was used in.
 * **$(event.channel.topic)**:
-    * This will return the topic of the channel the command was used in. [Like this.](https://image.prntscr.com/image/iaVAjBkrTie7_btnzwun0w.png)
+    * This will return the topic of the channel the command was used in.
 * **$(event.channel.name)**:
-    * This will return the name of the channel the command was used in. [Like this.](https://image.prntscr.com/image/grrqvseAQcaIhGoZbq5gVA.png)
+    * This will return the name of the channel the command was used in.
 * **$(event.channel.id)**:
-    * This will return the id (unique identifier) of the channel the command was used in. [Like this.](https://image.prntscr.com/image/8MmFYXm1QUyEwt9uAH3zsw.png)
+    * This will return the id (unique identifier) of the channel the command was used in.
 
 # Levelup Message Exclusive Modifier
 
