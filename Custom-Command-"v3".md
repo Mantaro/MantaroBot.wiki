@@ -44,13 +44,12 @@ For more info on iam roles please check [here](https://github.com/Mantaro/Mantar
 There is no noticeable difference in v3.
 
 # Embeds
-
-### What is new with this in v3?
+## What is new with this in v3?
 The syntax has changed from `embed:<json>` to `@{embed;<json>}`.
-### Documentation
+
+## What is an Embed?
 Okay let's start by making a simple embed. First let's look at what an embed even is:
 ![](https://i.imgur.com/PqSsAMG.png)
-
 * `title:"your text here"` - Will set what you see as "Title Text" in the image above.
 * `description:"your text here"` - Will set what you see as "Description".
 * `thumbnail:"valid image url here"` - Will set the top-right image.
@@ -73,6 +72,7 @@ inline:false}
 ]
 ```
 
+## How to use an embed in custom commands?
 Please pay close attention to the character limits in the image above as-well as the maximum amount of fields. Exceeding those will make your custom command fail! You do not have to use all of these you can create your own combinations of them as you like.
 
 As an example we will build the embed above using Mantaro:
