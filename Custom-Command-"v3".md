@@ -75,8 +75,7 @@ inline:false}
 ## How to use an embed in custom commands?
 Please pay close attention to the character limits in the image above as-well as the maximum amount of fields. Exceeding those will make your custom command fail! You do not have to use all of the things above you can create your own combinations of them as you like.
 
-As an example we will build the embed above using Mantaro:
-We will be using this as content:
+As an example we will build the embed above using Mantaro. We will be using this as content:
 ```
 v3:@{embed;title:"Title text (256 chars)",
 description:"Description (2048 chars, Character limit for the **entire** embed is 6000)",
