@@ -9,22 +9,22 @@ Note:
 
 
 
-### Simple command example:
+## Simple command example:
 Let's start off easy. Making a command that just says something in plain text is a piece of cake, just do `~>custom new <name> <reply>` [like this](https://i.imgur.com/AEdRgZT.png). Isn't it fun? (They also support markdown, so you can send bold, italic, striked and underscored messages if you want)
 
-### Let's jump a little bit higher.
+## Let's jump a little bit higher.
 Let's say you want a command that posts an image. Well, that's actually easy too! You just need to do `~>custom new <name> embed:image:"<image>"` [like this](https://i.imgur.com/dqUYmTT.png) (easy, huh?).
 
 Additionally you can mark a custom command as Not-Safe-For-Work (nsfw) and it cannot used outside of channels marked as NSFW. This is achieved by appending -nsfw to your command creation. [Example](https://i.imgur.com/FU8JSuJ.png)
 
 To see the contents of a command just do `~>custom raw <command>` [like this](https://i.imgur.com/MDVlkNp.png), and it will show the exact content you put for the ~~magic~~ command to work.
 
-### Wanna add a playlist to a custom command?
+## Wanna add a playlist to a custom command?
 You can! Just use `~>custom new <name> play:<playlist url>`. It can be a youtube or soundcloud playlist too. It can even be a single song if you want.
 
 An example can be found [here](https://i.imgur.com/ynDgS1K.png).
 
-### Wanna jump even higher?
+## Wanna jump even higher?
 Custom commands support what's called *modifiers*, which are a set of predetermined custom command actions which might make your commands *spicier* and better. 
 A list of those can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers), so here we will see examples on how they work.
 The most useful ones are:
@@ -41,13 +41,13 @@ _Basically, you can use those in any form of command._
 
 To create a command with those modifiers just create a command and use those. ([Example](https://i.imgur.com/HBbUZzt.png)). Works with multiple responses too.
 
-### Automating autorole (aka automating ~>iam and ~>iamnot)
+## Automating autorole (aka automating ~>iam and ~>iamnot)
 Yes you can. Though, you'd have to add it to the ~>iam and ~>iamnot list. (With `~>opts autoroles add <name> <role name>`)
 To make this work you need to make a command like `~>custom new iam:<name>`, [just like in this example!](https://i.imgur.com/gsiw9PG.png). `iamnot:` works in the same way, but removes the role.
 
 **Note:** The role has to be in the ~>iam list page.
 
-### Let's go to the final level. Embedded commands.
+## Let's go to the final level. Embedded commands.
 To be honest, you can make a lot of things with this command, but since this is an tutorial, I'll explain what each variable does before starting. To use this mode, start your command response with `embed:`
 
 There are a few things to consider, but let's start with the modifiers. You can reference where each of those go [here](https://i.imgur.com/XJRMxwe.png). As a note, you don't have to use all of those, only the ones you need.
@@ -65,7 +65,7 @@ To use them you need to first separate them with commas, an example being `embed
 
 Yes, you can also use all of the previous things in embeds!
 
-### Let's go to the actual final level. Conditional Customs.
+## Let's go to the actual final level. Conditional Customs.
 
 _**"If and else" commands:**_
 
@@ -97,21 +97,21 @@ Example: `~>custom new wew2 @if{$(event.message.raw);equals;memes;embed:title:"m
 
 _**There are more options for the conditionals besides equals/not-equals and @if{}. Further information to be added in the future.**_
 
-### Custom import
+## Custom import
 Allows you to import a custom command from another server [like this](https://i.imgur.com/eFfxYKN.png)
-### Custom Eval
+## Custom Eval
 So you want to use custom commands to show something, but you don't actually want to create the command? Sure thing.
 Using `~>custom eval` allows you to evaluate (simulate) a custom command without creating it. It supports everything that you can find in this guide. [Here is an example.](https://i.imgur.com/1cMMXwM.png)
 
-### Custom Edit
+## Custom Edit
 So you made a mistake while making a custom command? No worries. You can edit any response using `~>custom edit <command> <response number> <new content>`. [Like this.](https://i.imgur.com/Gc4Ymjv.png)
 
-### Custom Rename
+## Custom Rename
 You want to change the name of an existing custom command? I gotchu. You can use `~>custom rename <old name> <new name>` to edit the name of any custom command. [Like this.](https://i.imgur.com/tqAwdqg.png)
 
-### Custom View
+## Custom View
 
 You can view a single response of a custom command by using `~>custom view <command name> <response number>`
 
-### Custom info
+## Custom info
 Custom info provides you with information about who made the command and what meta data it has. The best part about this is it carries over from imports so you can see who original made an imported command! [Example](https://i.imgur.com/VC3nXRB.png)
