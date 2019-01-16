@@ -16,8 +16,7 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 | Isekai          | ![](http://i.imgur.com/XcV891Z.png) | Have more than 7526527671 credits at any given time.                               | Self explanatory                                                                                               | Yes                   |
 | Marathon Winner         | ![](https://imgur.com/XO3q6iW.png)       | Reach Level 200+.                                                                     | Self explanatory                                                                                               | Yes                   |
 | Addicted Gamer | ![](https://i.imgur.com/B3JFbZ6.png) | Win 1000 games. | Self explanatory | Yes |
-| Lucky | ![](http://i.imgur.com/tWT9Nz9.png) | Be lucky enough to loot a lootcrate | Self explanatory | Yes |
-| Upvoter         | ![](https://imgur.com/sResj3y.png) | Upvoted Mantaro on Discord Bot List                                        | Head to   [Discordbots.org](https://discordbots.org/bot/mantaro)     log in and click the upvote button on Mantaros profile.                                                                                       | No, broken due to third party changes.                  |
+| Lucky | ![](http://i.imgur.com/tWT9Nz9.png) | Be lucky enough to loot a lootcrate | Self explanatory | Yes |                 |
 | Shopper         | ![](http://i.imgur.com/CcNXUg5.png) | Have any item 5000 times at any given time.                                        | Self explanatory                                                                                               | Yes                   |
 | The Secret           | ![](https://imgur.com/gCHMwZY.png)       | Open a loot crate.                                                                     | Self explanatory                                                                                               | Yes                   |
 | Marathon Runner          | ![](https://imgur.com/GHkDiSU.png)       | Reach Level 150+.                                                                     | Self explanatory                                                                                               | Yes                   |
@@ -85,6 +84,7 @@ These badges are meant to be harder to obtain. In order to find out how to get t
 
 | Badge Name      | Badge Icon                          | Description                                                                       
 |-----------------|-------------------------------------|------------------------------------------------------------------------------------|
+| Upvoter         | ![](https://imgur.com/sResj3y.png) | Broke from 3rd Party changes and will not come back |
 | DJ     | ![](https://i.imgur.com/x99OhpN.png) |      Legacy Badge (Unused and unobtainable). |
 | Bugged     | ![](http://i.imgur.com/FlaResW.png) |      Bugged Helper. (Old Broken Helper Badge).         | 
 | Bugged 2     | ![](http://i.imgur.com/FlaResW.png) |      Bugged Donor. (Old Broken Donator Badge).         | 
