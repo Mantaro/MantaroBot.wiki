@@ -25,3 +25,5 @@ Use the links below to navigate to the section you would like to know more of.
 #### [Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
 
 See you!
+
+<sub>Documentation written with love by MrLar#2565, feel free to contact me on Discord if you find any spelling/content/other issues with the wiki.</sub>
