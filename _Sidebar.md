@@ -1,6 +1,7 @@
 Welcome to Mantaro Bot. 
 
 This is a wiki to help you navigate through Mantaro easily. 
+Use the links below to navigate to the section you would like to know more of.
 
 Hope you have a good day!
 
