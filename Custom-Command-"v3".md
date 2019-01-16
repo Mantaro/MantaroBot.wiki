@@ -5,7 +5,7 @@ Please understand that this wiki as-well as v3 itself is in a very early (though
 
 # How do you use v3?
 First of all for normal non-embed, non-conditional commands there is no actual difference and you are far better off reading the legacy wiki of v2 which you can find [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands).\
-If you do however use embeds or conditionals you may read on in this wiki. A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. For the sake of future migration and ease of reading we will however go over normal custom commands here.
+If you do however use embeds or conditionals you may read on in this wiki. A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
 
 <sub>All documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
 
