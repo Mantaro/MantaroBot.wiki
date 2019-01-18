@@ -6,17 +6,17 @@
 - Up to two times money from ~>loot
 - No Music length limit
 - Volume command
-- The abillity to queue Youtube & Twitch streams
+- The ability to queue Youtube & Twitch streams
 - 25% less ratelimits for selected currency commands
-- No queue limit, queue as much songs as you may like
+- No queue limit, queue as many songs as you may like
 - Access to premium crate drops from mine and fish
 - Able to customize your User Profile
 
 ### Guild Perks:
 
 - No Music length limit for everyone
-- No queue limit for everyone, queue as much songs as you may like
-- The abillity to queue Youtube & Twitch streams for everyone
+- No queue limit for everyone, queue as many songs as you may like
+- The ability to queue Youtube & Twitch streams for everyone
 - Volume command for everyone
 
 # What you get for Donating via PayPal
@@ -40,35 +40,35 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 
 ### 2$. - Friend!
 - 1 premium key that you apply to yourself (365 days).
-- 1 premium key that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 1 premium key that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 
 ### 4$. - Patreon Bot
 - 1 premium key that you apply to yourself (365 days).
-- 2 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 2 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 
 ### 8$ - Milestoner
 - 1 premium key that you apply to yourself (365 days).
-- 4 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 4 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 14$. - Server Supporter
 - 1 premium key that you apply to yourself (365 days).
-- 7 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 7 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 15$ or more. - Awooosome
 - 1 premium key that you apply to yourself (365 days).
-- 7 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 7 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 - An extra premium key for every 2 dollars more.
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 
 ### 100$. - B-But why?! 
 - 1 premium key that you apply to yourself (365 days).
-- 50 premium keys that you can either apply to a Guild (Length depends on the size), yourself (365 days) or a user (180 days).
+- 50 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
 - Access to the Patreon Bot which has lag free music and beta features.
 - A custom role that display seperately from all other users.
 - We will add any feature you request as long as its possible and not unethical.
@@ -89,5 +89,5 @@ If you donated via paypal simply poke us and we will create the proper amount of
 - Paypal: <http://paypal.me/mantarobot>
 
 ### Note:
-- To allow the patreon bot to join a guild we will need that guilds ID (unique idetifier). You don't know how to get those?
+- To allow the patreon bot to join a guild we will need that guilds ID (unique identifier). You don't know how to get those?
 Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
