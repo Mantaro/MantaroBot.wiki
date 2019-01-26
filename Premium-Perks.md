@@ -90,4 +90,4 @@ If you donated via paypal simply poke us and we will create the proper amount of
 
 ### Note:
 - To allow the patreon bot to join a guild we will need that guilds ID (unique identifier). You don't know how to get those?
-Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
+Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the ~>serverinfo command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
