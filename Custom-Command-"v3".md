@@ -60,7 +60,7 @@ For more info on iam roles please check [here](https://github.com/Mantaro/Mantar
 
 # Embeds
 ## What is new with this in v3?
-The syntax has changed from `embed:<json>` to `@{embed;<json>}`.\
+The syntax has changed from `embed:<json>` to `@{embed;<json>}`.
 
 Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi.
 
