@@ -151,8 +151,6 @@ Note: Reversed means logically reversed i.E contains checks if it is *in* the th
 You also have a handful of other conditionals to choose from.
 - `@{not-empty;argument1;argument2;....}`: Returns the first value that is not empty (You can feed this unlimited arguments). [Example](https://i.imgur.com/KRLgId2.png) (Note: this does not ignore values that are only a space)
 - `@{not-empty-strict;argument1;argument2;....}`: Same as not-empty but also considers values that are only a space to be empty.
-- `@{url;any value}`: URL encodes the value given. [Example](https://i.imgur.com/OtIgNVM.png)
-- `@{jsonescape;any value}`: JSON escapes the value
 - `@{set;key;value}`: Explained in detail in the Modifiers section up above
 - `@{embed;embed syntax}`: Explained in detail in the embeds section up above
 
