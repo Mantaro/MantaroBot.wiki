@@ -62,7 +62,9 @@ Please note that neither of these are compatible with v3 (aka you cannot do v3:p
 
 # Embeds
 ## What is new with this in v3?
-The syntax has changed from `embed:<json>` to `@{embed;<json>}`. (Note you can still use embed: but it is not compatible with v3 (aka you cannot do v3:embed: but v3:@{embed;...})
+The syntax has changed from `embed:<json>` to `@{embed;<json>}`. (Note you can still use embed: but it is not compatible with v3 (aka you cannot do v3:embed: but v3:@{embed;...}).\
+
+Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi.
 
 ## What is an Embed?
 Okay let's start by making a simple embed. First let's look at what an embed even is:
