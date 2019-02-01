@@ -159,5 +159,5 @@ You also have a handful of other conditionals to choose from.
 - You can now use embed fields in ifs
 - You can now use newlines in ifs
 - You can now check whether or not something contains a discord mention
-- You can now chain if's (use multiple ifs in the same command) and have their else actually work
+- You can now chain if's (use multiple ifs in the same command) and have their else actually work. In general you can use all conditions/special syntaxes *anywhere in your command*. Meaning you can have text with an embed etc
 
