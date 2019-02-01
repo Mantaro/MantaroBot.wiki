@@ -17,9 +17,9 @@ Use the links below to navigate to the section you would like to know more of.
 #### [Welcome/Leave Message Conf.](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
 
 ## Custom Commands
-#### [Custom commands usage](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
-#### [Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
 #### [Custom commands "v3"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-%22v3%22)
+#### [Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
+#### [Custom commands "v2" (Legacy)](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 
 ## Currency
 #### [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
