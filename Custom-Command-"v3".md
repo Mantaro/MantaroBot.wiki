@@ -1,13 +1,13 @@
 # What is v3?
-v3 will be the future of custom commands. Currently it is not available in Mantaro but in Mantaro Patreon (Premium Bot). It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
+v3 is be the future of custom commands. It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
 
-Please understand that this wiki as-well as v3 itself is in a very early (though mostly bug free stage) and there might be things that don't work and/or are not properly documented.
+Please understand that this wiki as-well as v3 itself is in a very new so things in these Doc's may not be fully accurate or some things may be missing.
 
 # How do you use v3?
 First of all for normal non-embed, non-conditional commands there is no actual difference and you are far better off reading the legacy wiki of v2 which you can find [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands).\
 If you do however use embeds or conditionals you may read on in this wiki. A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
 
-<sub>All documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
+<sub>Some documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
 
 # Basics
 
@@ -28,7 +28,24 @@ Okay so let's start off super simple by just creating a very easy custom command
 Seems easy enough right? Well it is. Please note that even if you do use v3 here (`v3:Hi!`) there will be no actual difference (From here on every documentation point that has no difference will say "no noticeable difference"). Obviously you want to know how to go a bit more complex though.
 
 # Modifiers
-WIP
+Custom commands support what's called *modifiers*, which are a set of predetermined custom command actions which might make your commands *spicier* and better. 
+A list of those can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers), so here we will see examples on how they work.
+The most useful ones are:
+* $(event.author.mention) `Mentions the person who executed the command.`
+* $(event.me.mention) `Mentions mantaro.`
+* $(event.message.raw) `Basically you can use this to make a ~>say command. Repeats what's after the command.`
+* $(event.channel.mention) `Mentions the channel the command was executed on.`
+* $(event.channel.topic) `Says the channel topic.`
+* $(event.guild.name) `The name of your server.`
+* $(event.guild.owner.name) `The server owner's name.`
+* $(event.guild.region) `The server region.`
+
+_Basically, you can use those in any form of command._
+
+To create a command with those modifiers just create a command and use those. ([Example](https://i.imgur.com/HBbUZzt.png)). Works with multiple responses too.
+There is only one noticeable difference in v3. The difference is that you can basically set up your own modifiers *per command*. What that means is that you can define a value that you can then call using its modifier. And example of this would be:
+
+![](https://i.imgur.com/GdmaZYk.png)
 
 # Automating Play and Iam roles
 
@@ -98,4 +115,48 @@ In action:
 ![](https://i.imgur.com/oPs5t44.png)
 
 # Conditional Custom Commands
-WIP
+## If-else conditionals
+You can also perform conditions with custom commands (if-else etc)
+A very easy example of this would be:
+![](https://i.imgur.com/UwEaIDA.png)
+As you can see the if above uses the message author ID to check whether or not it equals 132584525296435200 if it does it sends "Yes this is you" and else it sends "No this is not you".
+
+Since these things are fairly easy to understand we will only be documenting the comparators and how to use them as the if format is always the same. `@{if;thing to check;comparator;thing to check against;if met;if not met (else)}`
+
+### Available comparators
+
+- `equals`: As seen in the example above will check if the thing to check equals the thing to check against
+- `not-equals`: Same as equals but reversed
+- `ignorecase-equals`: Same as equals but ignores casing (i.e A == a)
+- `ignorecase-not-equals`: Same as ignorecase-equals but reversed
+- `greater-than`: Whether or not the thing to check is greater than what the thing to check against is (i.e 2 > 1)
+- `less-than`:Whether or not the thing to check is less than what the thing to check against is (i.e 1 < 2)
+- `not-greater-than`: Same as greater-than but reversed
+- `not-less-than`: Same as less-than but reversed
+- `ignorecase-greater-than`: Same as greater-than but ignores casing
+- `ignorecase-less-than`: Same as less-than but ignores casing
+- `ignorecase-not-greater-than`: Same as not-greater-than but ignores casing
+- `ignorecase-not-less-than`: Same as not-less-than but ignores casing
+- `contains`: Whether or not the thing to check includes the thing to check against
+- `not-contains`: Same as contains but reversed
+- `usermention`: Check if the thing to check is equal to a discord mention (The thing to check against is ignored for this one)
+
+
+Note: Reversed means logically reversed i.E contains checks if it is *in* the thing and not-contains checks if it is *not in* the thing.
+
+## Other conditionals
+
+You also have a handful of other conditionals to choose from.
+- `@{not-empty;argument1;argument2;....}`: Returns the first value that is not empty (You can feed this unlimited arguments). [Example](https://i.imgur.com/KRLgId2.png) (Note: this does not ignore values that are only a space)
+- `@{not-empty-strict;argument1;argument2;....}`: Same as not-empty but also considers values that are only a space to be empty.
+- `@{url;any value}`: URL encodes the value given. [Example](https://i.imgur.com/OtIgNVM.png)
+- `@{jsonescape;any value}`: JSON escapes the value
+- `@{set;key;value}`: Explained in detail in the Modifiers section up above
+- `@{embed;embed syntax}`: Explained in detail in the embeds section up above
+
+## What do we get in v3 for conditionals?
+- You can now nest ifs (i.E use a new if as else of another to create chains)!
+- You can now use embed fields in ifs
+- You can now use newlines in ifs
+- You can now check whether or not something contains a discord mention
+
