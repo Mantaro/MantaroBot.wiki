@@ -4,8 +4,8 @@ v3 is be the future of custom commands. It features a far more customizable and 
 Please understand that this wiki as-well as v3 itself is in a very new so things in these Doc's may not be fully accurate or some things may be missing.
 
 # How do you use v3?
-First of all for normal non-embed, non-conditional commands there is no actual difference and you are far better off reading the legacy wiki of v2 which you can find [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands).\
-If you do however use embeds or conditionals you may read on in this wiki. A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
+First of all for normal non-embed, non-conditional commands there is no actual difference.\
+A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. However you cannot use v3: with iam:, iamnot: and embed:. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
 
 <sub>Some documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
 
@@ -58,11 +58,9 @@ If you want to do the opposite and you want the command unassigned an existing i
 In both cases Mantaro will act as if that person did `~>iam <name of the iam role>` and `~>iamnot <name of the iam role>` respectively if they run the command.\
 For more info on iam roles please check [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration).
 
-Please note that neither of these are compatible with v3 (aka you cannot do v3:play:, v3:iam:, v3:iamnot due to only one "type" being usable at once). Not that there would be any difference anyway.
-
 # Embeds
 ## What is new with this in v3?
-The syntax has changed from `embed:<json>` to `@{embed;<json>}`. (Note you can still use embed: but it is not compatible with v3 (aka you cannot do v3:embed: but v3:@{embed;...}).\
+The syntax has changed from `embed:<json>` to `@{embed;<json>}`.\
 
 Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi.
 
