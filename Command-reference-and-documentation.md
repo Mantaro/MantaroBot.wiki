@@ -177,7 +177,7 @@ Do *not* include either of them when executing the command.
     * **Example 4:** `~>gamble 30%` Gamble 30% of your credits at once.
 <br></br>
 <br></br>
-3. `~>inventory {@mention/username/tag/nickname} {-brief/-calculate} `: Shows your current inventory and item stats. Using -brief will give you a shorter response and using -calculate will show your your items worth.
+3. `~>inventory {@mention/username/tag/nickname} {-info/-calculate} `: Shows your current inventory and item stats. Using -info will give you a longer more detailed response and using -calculate will show your your items worth.
 <br></br>
 <br></br>
 4. `~>loot`: Loot the chat for possible credits and items. (Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.)
@@ -241,7 +241,7 @@ Do *not* include either of them when executing the command.
 21. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-22. `~>useitem <ls/item>`: Allows you to use items (Detailed wiki to come).
+22. `~>useitem <ls/item (-amount <amount>)>`: Allows you to use items (Detailed wiki to come) Specifying -amount X will use X items instead of just one.
 <br></br>
 <br></br>
 23. `~>iteminfo <item>`: Provides you with information about an item.
@@ -344,7 +344,7 @@ Do *not* include either of them when executing the command.
 9. `~>waifu {stats/claim @mention/unclaim @mention/buyslot}`: Manage your waifus.
     * **Example 1:** `~>waifu` Will show all waifus you have claimed.
     * **Example 2:** `~>waifu claim @mention` Will claim the person you mentioned if not already claimed.
-    * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed. You can also use User ID's to unclaim people you do not share servers with.
+    * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed. You can also use User ID's to unclaim people you do not share servers with. You can unclaim "Unknown Users" by appending -unknown.
     * **Example 4:** `~>waifu buyslot` Allows you to expand your waifu slots up to 20.
 
 ## Moderation Commands
