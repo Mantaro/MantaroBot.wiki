@@ -1,5 +1,5 @@
 # What is v3?
-v3 is be the future of custom commands. It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
+v3 is the future of custom commands. It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
 
 Please understand that this wiki as-well as v3 itself is in a very new so things in these Doc's may not be fully accurate or some things may be missing.
 
