@@ -17,7 +17,8 @@ A general thing to understand is that in order to use v3 you will *have* to prep
 *   `~>custom raw <name>` Will show you all responses (including response numbers) of a custom command.
 *   `~>custom info <name>` Will print detailed information about a custom command. Creator, nsfw flag etc.
 *   `~>custom view <name> <response number>` Will show you the exact content of a specific response.
-*   `~>custom rename <edit> <response number> <new content>` Allows you to edit a specific response of a custom command.
+*   `~>custom rename <name>` Allows you to rename a command.
+*   `~>custom edit <name> <response number> <new content>` Allows you to edit a specific response of a custom command.
 *   `~>custom eval <content>` Allows you to evaluate (run without creating it) a custom command.
 *   `~>custom import <name>` Allows you to import a custom command from another server you are in.
 
