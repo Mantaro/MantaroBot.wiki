@@ -73,6 +73,8 @@ You can enable server logs to see deleted and edited messages as well as Moderat
 | Include an excluded Channel | `~>opts logs exclude remove <name>` | [Like This](https://i.imgur.com/p954bI6.png) |
 | Exclude a user | `~>opts modlog blacklist @mention` | [Like This](https://i.imgur.com/sz20iJN.png) |
 | Include an excluded User | `~>opts modlog whitelist @mention` | [Like This](https://i.imgur.com/9DPRABC.png) |
+| Add blacklisted word to logs | `opts modlog blacklistwords add <word>` | N/A |
+| Remove blacklisted word to logs | `opts modlog blacklistwords remove <word>` | N/A |
 
 ## Disabling Commands & Channels & Categories
 | Type               | Command                                 | Preview                                     |
