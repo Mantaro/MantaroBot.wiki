@@ -28,7 +28,7 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 | Lucky 7           | ![](https://imgur.com/52732Lw.png)       | **Gain more** than 175 million credits in a **single** slots game.                                                                     | Self explanatory                                                                                               | Yes                   |
 | Big Claimer      | ![](https://imgur.com/Fi80kM4.png) | Reach a daily streak of **higher than** 100.                                                         | Self Explanatory  | Yes
 | Claimer      | ![](https://i.imgur.com/eFtZNYp.png) | Reach a daily streak of **higher than** 10.                                                         | Self Explanatory  | Yes
-| Mutual      | ![](https://i.imgur.com/SEsI6Z3.png) | Waifu of your waifu.                                                         | Claim a person as Waifu who previously claimed you.  | Yes
+| Mutual      | ![](https://i.imgur.com/SEsI6Z3.png) | Waifu of your waifu.                                                         | Claim a person as Waifu who previously claimed you.  | No, currently broken.
 | Best Waifu      | ![](https://i.imgur.com/KYblACB.png) | Get claimed as Waifu 1000 times.                                                         | Self Explanatory  | Yes
 | Known Waifu      | ![](https://i.imgur.com/qZmMU8P.png) | Get claimed as waifu 100 times.                                                        | Self Explanatory  | Yes
 | Popular Waifu      | ![](https://i.imgur.com/IbsI7Yr.png) | Get claimed as waifu 10 times.                                                        | Self Explanatory  | Yes
