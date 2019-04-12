@@ -32,7 +32,7 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 ## Profile, Balance and Reputation
 # How to gain credits
 ## Daily
-There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase gaining your more money up to a cap of 1000$.\
+There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$.\
 You can also give the money to someone else (will not affect your streak) yielding them ever so slightly more. To do so simply mention them while running the command.
 
 ## Loot
