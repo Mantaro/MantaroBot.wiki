@@ -91,7 +91,46 @@ Fish is similar to mine, you can use it after buying or casting a fishing rod.\
 You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will yield better items.
 
 # Transferring
+You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <amount> <mention>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
+
+You can also transfer items to another user using `~>itemtransfer <mention> <amount> <item>`. Some items may not be transfered though, and you cannot make them exceed 5000 items.
+
+Additionally we offer a way for transfering your *entire* profile. But before you request this read on.\
+In order to be eligble to a player transfer you need to verify that *both* accounts are owned by *you*.\
+Additionally you need to state the reason as to why you want to transfer.\
+In the event that your old account has been banned/disable from discord you will have to provide the reason/explanation provided by discord as to why.\
+You need to bring patience as there is only one person capable of doing this.
 # Leaderboards
+Mantaro offers a variety of leaderboard you can compete on including: `gamble earnings`, `slots earnings`, `gamble (wins)`, `slots (wins)`, `waifuvalue`, `rep`, `(times waifu) claim(ed)`, `games (wins)`, `(daily) streak`, `lvl`, `money`
+
+To view the gamble and slot earnings top 10 players simply type `~>leaderboard`.
+For the remaining ones listed you can type `~>leaderboard` + whatever you see above (excluding the brackets). For instance `~>leaderboard gamble`.
+
+Note that at times the leaderboard may show less players than 10. This is due to some hard to explain technical reasons.
 # Badges
+While using Mantaro's currency you may stumble across the fact that you have earned badges. Badges essentially are achievements with no reward. They vary in hardness. Some even are tied to riddles and you won't know how to get them based on other people's badge list. For more information regarding badges you can clikc [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
 # Premium Influence
+Premium status for users influences the currency in very specific ways and we may here and there have mentioned some parts of it. However there is more that premium can do. For the sake of not making this wiki any longer you may view what premium does [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 # Waifu System
+# Note regarding Cheating/Exploiting/Selling stuff for real money/Etc.
+## Regarding External Softwares, Macros, etc. (Cheating)
+If you have been caught using any external software, Macros (yes Macros are cheating) or similar you are breaking our [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service) and also [Discord's Terms of Service](https://discordapp.com/terms).\
+Very noteable is that automating your user account in any way using Discord API wrappers is a very bannable offense by discord. ([Context](https://support.discordapp.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-))
+
+You will be blacklisted from using the bot and reported to discord in major cases.\
+In minor cases you will be blacklisted from the bot and you may send a **polite** appeal. An appeal is **not** simply saying you won't do it again.
+
+In very rare cases you may be blacklisted from the bot for being a huge d*ck to Developers or Helpers.\
+In even rarer cases you may be blacklisted from the bot when you have been blacklisted on other bots.
+
+## Regarding Exploiting bugs
+If you are caught exploiting major bugs in Mantaro to gain an advantage we will reset your profile entirely.\
+Depending on the situation you may even be blacklisted.\
+Not reporting a major bug after having found it may cause us to misinterpret things. Your best bet is to simply report them.\
+If you have reported the bug and accidently used it multiple times, you are fine. However intentionally using it multiple times is still a no-go despite reporting it.
+
+## Regarding selling/buying stuff for real money
+Under **no** circumstances are you are allowed to sell/buy *anything* related to Mantaro for real money (this includes crypto currency of any kind). This is to prevent scam. If you are being offered a trade like this report them immediately and do not trade with them.\
+Falling for a scam like this will be faced with no support. You have been warned.
+
+Offering such trades is a permanent blacklistable offense.
