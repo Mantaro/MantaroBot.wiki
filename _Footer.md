@@ -1,1 +1,1 @@
-Copyright 2017-2018 David Alejandro Rubio Escares aka Kodehawa.
+Copyright 2017-Present David Alejandro Rubio Escares aka Kodehawa.
