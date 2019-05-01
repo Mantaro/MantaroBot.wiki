@@ -7,10 +7,10 @@ If you're here to know how to change prefix, you change it with `~>opts prefix s
 Use the links below to navigate to the section you would like to know more of.
 
 ## Basics
-#### [Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)
-#### [FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)
 #### [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
+#### [Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)
 #### [Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
+#### [Outdated FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)
 
 ## Configuration
 #### [Server Conf.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
