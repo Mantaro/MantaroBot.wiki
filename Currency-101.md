@@ -27,9 +27,41 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 \* A sessions lasts as long as you do not find any items/credits or until you are told it ended.\
 \*\* All variations of this item included.
 ## Market
+The market is rather simple to use. You can use just `~>market` to show a list of all items and `~>market buy <amount> <item>` and `~>market sell <amount> <item>` to buy and sell. (Using all as
+
+![](https://i.imgur.com/trdJoXE.png)
+
+Additionally you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completly (for instance if they can't be sold) with `~>market dump <amount> <item>`.
 ## Casting & Dust Level
+Casting allows you to gain more powerful tools like Pickaxes and Fishing Rods. You can start by viewing a list of all castable items with `~>cast ls` (note that is a lowercase L).\
+Casting an item requires you to buy a wrench from the market and your wrench may break in the process.\
+You cast an item buy typing `~>cast <item>`, no you cannot cast multiple ones at onces (yet, it's planned).
+
+You however my notice that while using commands you occasionally collect dust and your dust level increases. Reaching 97% Dust will prevent you from using cast all together until you buy a mop from the market and use it with `~>useitem mop` to clear all your dust. 
 ## Crates
+As shown above there is 3 types of Crates, 2 of which have a Premium version: `Loot Crate`, `Gem Crate`, `Fish Treasure`.\
+While we will not outline 100% what they contain, we will explain what type of items you may expect.
+
+Fish Treasures may contain any item related to fishing, like fishint Rods, fish or even Sharks. With premium containing better items.\
+Gem Crates work identical but with Mine items, like Pickaxes, Gem Fragments and such. Also with Premium containing better items.\
+The generic loot crate may contain any item that you can find buyable on the market, with some exceptions i.E you may stumble across items you cannot buy.
+
+To open a crate you just use `~>opencrate <name of the crate>`
 ## Profile, Balance and Reputation
+The profile is basically your main point of all your stuff in Mantaro's currency. It holds all your items, your money, just about everything. You can simply view it with `~>profile`, or someone else's with `~>profile <mention/name>`.
+
+You can also customize your profile by choosing your own description `~>profile description set <your text here>`. If you are premium you can even change the order of how and what things are displayed using `~>profile widgets`, just using that will give you instuctions of how to use it.\
+Additionally you can configure a timezone you live in using `~>profile timezone <timezone handle>`. As well as add a birthday using `~>birthday dd/mm/yyyy`. You can even change the badge displaying at the very top but more info about that in the badges section way below.
+
+You can view all sorts of stats involving your activity in Currency using `~>profile stats`.\
+Using `~>profile lang <lang handle>` you can also configure how Mantaro talks specifically to you. `~>lang` for more info on that.
+
+While your profile may show all of the info it may not do that very detailed. Using commands like `~>balance` and `~>inventory` you can get a closer/quicker look at your or someone else's balance and inventory.
+
+Finally, reputation. First of all what is Reputation?\
+Reputation is basically just a number that you can be proud of, it does not serve a dedicated purpose other than having a leaderboard. Every 12 hours someone can use `~>rep <mention/name>` to rep a user.\
+Why should you care?\
+Well honestly there is not much of a reason to care unless you like to compete with the leaderboard (More info down below in the leaderboard section).
 # How to gain credits
 ## Daily
 There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$.\
