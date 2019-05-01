@@ -1,3 +1,4 @@
+# This page is hugely outdated and will be deleted in the future. Join our [support server](https://discord.gg/vCccEcy) for an up to date one.
 **1- The bot isn't working??? pls fix**
 
 _R: Check channel permissions. If the bot works on the support guild do `~>shardinfo` and if any shard shows L: >10000ms that means it's dead. Only in that situation should you ping us. Otherwise check permissions in channel._
