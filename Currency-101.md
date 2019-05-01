@@ -108,7 +108,7 @@ For the remaining ones listed you can type `~>leaderboard` + whatever you see ab
 
 Note that at times the leaderboard may show less players than 10. This is due to some hard to explain technical reasons.
 # Badges
-While using Mantaro's currency you may stumble across the fact that you have earned badges. Badges essentially are achievements with no reward. They vary in hardness. Some even are tied to riddles and you won't know how to get them based on other people's badge list. For more information regarding badges you can clikc [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
+While using Mantaro's currency you may stumble across the fact that you have earned badges. Badges essentially are achievements with no reward. They vary in hardness. Some even are tied to riddles and you won't know how to get them based on other people's badge list. For more information regarding badges you can click [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
 # Premium Influence
 Premium status for users influences the currency in very specific ways and we may here and there have mentioned some parts of it. However there is more that premium can do. For the sake of not making this wiki any longer you may view what premium does [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 # Waifu System
