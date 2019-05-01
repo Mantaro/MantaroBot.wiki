@@ -57,6 +57,9 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 These badges are meant to be harder to obtain. In order to find out how to get them you will have to solve the riddles next to their name (Sometimes the name also helps to solve it). All of these badges share the same image: 
 <br></br>![](https://i.imgur.com/Znu0pEG.png)
 
+Please note that there is no `~>answer` command or anything like that. These badges require you to use commands in certain ways for instance queuing a specific Music track.
+
+
 | Badge Name      | Riddle                                                                     
 |-----------------|------------------------------------------------------------------------------------|
 | Numeric Luck     | All the numbers had a party, somehow they all ended up with the same dress. |
