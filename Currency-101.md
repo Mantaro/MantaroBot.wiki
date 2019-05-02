@@ -35,7 +35,8 @@ Additionally you can use `~>market price <item>` to view a specific item's sell 
 ## Casting & Dust Level
 Casting allows you to gain more powerful tools like Pickaxes and Fishing Rods. You can start by viewing a list of all castable items with `~>cast ls` (note that is a lowercase L).\
 Casting an item requires you to buy a wrench from the market and your wrench may break in the process.\
-You cast an item buy typing `~>cast <item>`, no you cannot cast multiple ones at onces (yet, it's planned).
+You cast an item buy typing `~>cast <item>`, no you cannot cast multiple ones at onces (yet, it's planned).\
+All casting ingredients can either be found while mining/fishing or be bought for a comprehensive list of items found by command look [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
 
 You however my notice that while using commands you occasionally collect dust and your dust level increases. Reaching 97% Dust will prevent you from using cast all together until you buy a mop from the market and use it with `~>useitem mop` to clear all your dust. 
 ## Crates
@@ -84,11 +85,40 @@ You can also make use of slot tickets which you can buy from the market. You can
 
 ## Mine
 Mining allows you to make some profit by (auto)selling some minerals.\
-You can start mining after you buy or casting a pickaxe. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff.
+You can start mining after you buy or casting a pickaxe. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff. Some of these items can be used in casting.
 
 ## Fish
 Fish is similar to mine, you can use it after buying or casting a fishing rod.\
-You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will yield better items.
+You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will yield better items. Some of these items can be used in casting.
+
+## Games
+Mantaro offers 3 types of games which can each earn you a little bit of money.\
+All of the games below (with the exception of trivia) can be started using `~>game <type>`
+You can start multiple instances of a single game using `~>game multiple <type> <amount>`\
+You can start muttiple games in a lobby using `~>game lobby <types>` for instance `~>game lobby pokemon, trivia`\
+You can play with people by simply mentioning them at the very end of the command.
+
+### Trivia
+Unlike the other game commands this one is used by typing `~>trivia` or `~>trivia <difficulty>` where difficulty can be easy, medium or hard.\
+However if you want to play multiple instances after another or have it be part of the lobby you would still refer to the above. (Note that appending the difficulty works on multiple and lobby as well using `-diff <difficulty>`)
+
+Trivia is essentially a game of answering the asked question. Depending on the difficulty you will be rewarded with about 
+45 or about 55 credits. You get 2 attempts to solve normal questions and one for true and false questions.\
+Due to technical limitations you may not specify a category.
+
+### Pokeguess (Who is that pokemon)
+You can start this game with `~>game pokemon`.\
+Pokeguess is a simple game of being shown a silhouette of a specific pokemon (and sometimes a very specific form of it).\
+You then get 4-5 attempts to guess the pokemon correctly. If you do so you will be rewarded with about 60 credits.
+
+### Number
+You can start this game with `~>game number`.\
+This is by far the hardest game. You will be asked to guess a number between 0 and 150 within 5 attemots and 30 seconds.\
+You will get hints whether or not the number is lower or higher than you last guess. Guessing right will reward you about 95 credits.
+
+### Character
+You can start this game with `~>game character`.\
+In this game you will be shown an anime character. You then get 4-5 attempts to guess either their full name or their first name. Guessing correctly will grant you about 45 credits.
 
 # Transferring
 You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <amount> <mention>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
