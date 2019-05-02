@@ -38,7 +38,7 @@ Casting an item requires you to buy a wrench from the market and your wrench may
 You cast an item buy typing `~>cast <item>`, no you cannot cast multiple ones at onces (yet, it's planned).\
 All casting ingredients can either be found while mining/fishing or be bought for a comprehensive list of items found by command look [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
 
-You however my notice that while using commands you occasionally collect dust and your dust level increases. Reaching 97% Dust will prevent you from using cast all together until you buy a mop from the market and use it with `~>useitem mop` to clear all your dust. 
+You however may notice that while using commands you occasionally collect dust and your dust level increases. Reaching 97% Dust will prevent you from using cast all together until you buy a mop from the market and use it with `~>useitem mop` to clear all your dust. 
 ## Crates
 As shown above there is 3 types of Crates, 2 of which have a Premium version: `Loot Crate`, `Gem Crate`, `Fish Treasure`.\
 While we will not outline 100% what they contain, we will explain what type of items you may expect.
