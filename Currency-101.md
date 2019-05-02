@@ -128,7 +128,7 @@ You can also transfer items to another user using `~>itemtransfer <mention> <amo
 Additionally we offer a way for transfering your *entire* profile. But before you request this read on.\
 In order to be eligble to a player transfer you need to verify that *both* accounts are owned by *you*.\
 Additionally you need to state the reason as to why you want to transfer.\
-In the event that your old account has been banned/disable from discord you will have to provide the reason/explanation provided by discord as to why.\
+In the event that your old account has been banned/disabled from discord you will have to provide the reason/explanation provided by discord as to why.\
 You need to bring patience as there is only one person capable of doing this.
 # Leaderboards
 Mantaro offers a variety of leaderboard you can compete on including: `gamble earnings`, `slots earnings`, `gamble (wins)`, `slots (wins)`, `waifuvalue`, `rep`, `(times waifu) claim(ed)`, `games (wins)`, `(daily) streak`, `lvl`, `money`
