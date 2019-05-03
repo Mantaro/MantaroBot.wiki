@@ -12,9 +12,9 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 | <img src="https://canary.discordapp.com/assets/deb1db01d54ee99ef50ceccc9aa79bfd.svg" width="64"/> | Mop | Can be bought. Used to clear your current dust level. More details after the casting section. |
 | <img src="https://canary.discordapp.com/assets/4829c20f23f41db51bc88122046d9759.svg" width="64"/> | Waifu Pill | Can be bought. Gives you a significant advantage on mine and fish if one of your waifus (additional info in another section) is valued at over 10 million. Lasts 5 sessions*. |
 | <img src="https://canary.discordapp.com/assets/d9142d48843740db6d3f3f5d2900a1da.svg" width="64"/> | Fishing Bait | Can be bought. Gives you a higher chance of catching fish. |
-| <img src="https://canary.discordapp.com/assets/5d1c4702f5cfaccd74882f2598c4ba0e.svg" width="64"/> | Fishing Rod** | Regular one can be bought, better ones can be casted. Allows you to use the fish command. |
-| <img src="https://canary.discordapp.com/assets/4d61ad14c090b4d6a2d1c989d78bc273.svg" width="64"/> | Pickaxe** | Regular one can be bought, better ones can be casted. Allows you to use the mine command. |
-| <img src="https://canary.discordapp.com/assets/8fcc8d0ef94613a8b00f6caa0c615037.svg" width="64"/> | Slot Ticket | Can be bought. Used with the slot command in place of credits further info in the credit gaining section. |
+| <img src="https://canary.discordapp.com/assets/5d1c4702f5cfaccd74882f2598c4ba0e.svg" width="64"/> | Fishing Rod**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the fish command. |
+| <img src="https://canary.discordapp.com/assets/4d61ad14c090b4d6a2d1c989d78bc273.svg" width="64"/> | Pickaxe**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the mine command. |
+| <img src="https://canary.discordapp.com/assets/8fcc8d0ef94613a8b00f6caa0c615037.svg" width="64"/> | Slot Ticket** | Can be bought. Used with the slot command in place of credits further info in the credit gaining section. |
 | <img src="https://canary.discordapp.com/assets/7247ff3d7a609104aa79cf391ea269b6.svg" width="64"/> | Wrench | Can be bought. Allows you to use the cast command. |
 | <img src="https://canary.discordapp.com/assets/2ae5d700ad126cd09e9ebe000f795c3d.svg" width="64"/> | Love Letter | Given after marrying. Can be used to write a marry letter, more info in profile section. |
 | <img src="https://canary.discordapp.com/assets/1af980baa9905025f174dace30ac031b.svg" width="64"/> | Ring | Can be bought. Two of these are needed to propose a marriage, more info in profile section. |
@@ -25,7 +25,8 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 | <img src="https://cdn.discordapp.com/emojis/493561539450896394.png" width="64"/> | Premium Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate premium treasure` along side a bought crate key. More details below. |
 
 \* A sessions lasts as long as you do not find any items/credits or until you are told it ended.\
-\*\* All variations of this item included.
+\*\* Does mothing when used with ~>useitem.\
+<sub>a</sub> All variations of this item included. 
 ## Market
 The market is rather simple to use. You can use just `~>market` to show a list of all items and `~>market buy <amount> <item>` and `~>market sell <amount> <item>` to buy and sell. (Using all as
 
@@ -161,7 +162,7 @@ You can list the waifu's you have claimed at any time using `~>waifu ls` (this i
 
 ### How do you unclaim a user?
 It is almost as easy as claiming a user if you still share a server with said person. You simply have to type `~>waifu unclaim <mention>`. In the event that you do not share a server with a user you claimed anymore you will have to obtain their unique identifier (ID) which is **not** the numbers after the # in ther user handle. To find out how to get and what is an ID follow [these](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) instructions and then use the command as follows: `~>waifu unclaim <id>`.\
-In the unlikely event that Mantaro itself does not share a server with the user anymore they will show up as Unknown User in your waifu list. You will be given their ID and can then use `~>waifu unclaim <id> -unknwon`.
+In the unlikely event that Mantaro itself does not share a server with the user anymore they will show up as Unknown User in your waifu list. You will be given their ID and can then use `~>waifu unclaim <id> -unknown`.
 
 ### How do I check someone else's waifu value and how do I raise my own?
 To check your own or someone else's waifu value you can simply type `~>waifu stats` for your own or `~>waifu stats <mention/name>` for someone else.
