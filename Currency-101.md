@@ -152,10 +152,10 @@ While using Mantaro's currency you may stumble across the fact that you have ear
 # Premium Influence
 Premium status for users influences the currency in very specific ways and we may here and there have mentioned some parts of it. However there is more that premium can do. For the sake of not making this wiki any longer you may view what premium does [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 # Waifu System
-The waifu system of Mantaro basically allows you to "claim" (please note that this does not imply any relationships or real life events) users for whatever they are worth. Why would you care? Well, the only real reason to care is either the Waifu Pill item mentioned above or to show off how expensive the people you "own" are. It is however noteworthy that you cannot sell waifu's and unclaiming them actually requires your to pay money. They are also are not unique to you, one user can claim a user you already claimed.
+The waifu system of Mantaro basically allows you to "claim" (please note that this does not imply any relationships or real life events) users for whatever they are worth. Why would you care? Well, the only real reason to care is either the Waifu Pill item mentioned above or to show off how expensive the people you "own" are. It is however noteworthy that you cannot sell waifu's and unclaiming them actually requires you to pay money. They are also are not unique to you, one user can claim a user you already claimed.
 
 ### How do you claim a user?
-This is actually rather easy you simply type `~>waifu claim <mention>`. You will then spend the money that user is worth to claim them. This will occupy a slot. By default you have 5 slots and you may buy up to 20 using `~>waifu buyslot`.
+This is actually rather easy you simply type `~>waifu claim <mention>`. You will then spend the money that user is worth to claim them. This will occupy a slot. By default you have 3 slots and you may buy up to 20 using `~>waifu buyslot`.
 
 You can list the waifu's you have claimed at any time using `~>waifu ls` (this is a lowercase L).
 
