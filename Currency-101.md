@@ -54,6 +54,9 @@ The profile is basically your main point of all your stuff in Mantaro's currency
 You can also customize your profile by choosing your own description `~>profile description set <your text here>`. If you are premium you can even change the order of how and what things are displayed using `~>profile widgets`, just using that will give you instuctions of how to use it.\
 Additionally you can configure a timezone you live in using `~>profile timezone <timezone handle>`. As well as add a birthday using `~>birthday dd/mm/yyyy`. You can even change the badge displaying at the very top but more info about that in the badges section way below.
 
+You can also marry a user when you own 2 Rings. Simply type `~>marry <mention>`, they then have to accept your marriage if they do their discord handle will show up on your profile. And you may write a letter and have bonuses for giving them your daily. To write a letter you have to be the person that propsed and write `~>marry createletter <text>`. This letter will then show on `~>marry status`.\
+You may also end your marriage by typing `~>divorce`.
+
 You can view all sorts of stats involving your activity in Currency using `~>profile stats`.\
 Using `~>profile lang <lang handle>` you can also configure how Mantaro talks specifically to you. `~>lang` for more info on that.
 
@@ -63,6 +66,10 @@ Finally, reputation. First of all what is Reputation?\
 Reputation is basically just a number that you can be proud of, it does not serve a dedicated purpose other than having a leaderboard. Every 12 hours someone can use `~>rep <mention/name>` to rep a user.\
 Why should you care?\
 Well honestly there is not much of a reason to care unless you like to compete with the leaderboard (More info down below in the leaderboard section).
+
+# ~~Repairing Items~~
+<sub>This will be documented shortly after the release of Mantaro 5.3 as it is not currently available within Mantaro. This section merely serves to show this feature will exist and to reserve the place in the order.</sub>
+
 # How to gain credits
 ## Daily
 There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$.\
@@ -120,6 +127,9 @@ You will get hints whether or not the number is lower or higher than you last gu
 You can start this game with `~>game character`.\
 In this game you will be shown an anime character. You then get 4-5 attempts to guess either their full name or their first name. Guessing correctly will grant you about 45 credits.
 
+# ~~Seasons~~ 
+<sub>This will be documented shortly after the release of Mantaro 5.3 as it is not currently available within Mantaro. This section merely serves to show this feature will exist and to reserve the place in the order.</sub>
+
 # Transferring
 You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <amount> <mention>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
 
@@ -142,6 +152,25 @@ While using Mantaro's currency you may stumble across the fact that you have ear
 # Premium Influence
 Premium status for users influences the currency in very specific ways and we may here and there have mentioned some parts of it. However there is more that premium can do. For the sake of not making this wiki any longer you may view what premium does [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 # Waifu System
+The waifu system of Mantaro basically allows you to "claim" (please note that this does not imply any relationships or real life events) users for whatever they are worth. Why would you care? Well, the only real reason to care is either the Waifu Pill item mentioned above or to show off how expensive the people you "own" are. It is however noteworthy that you cannot sell waifu's and unclaiming them actually requires your to pay money. They are also are not unique to you, one user can claim a user you already claimed.
+
+### How do you claim a user?
+This is actually rather easy you simply type `~>waifu claim <mention>`. You will then spend the money that user is worth to claim them. This will occupy a slot. By default you have 5 slots and you may buy up to 20 using `~>waifu buyslot`.
+
+You can list the waifu's you have claimed at any time using `~>waifu ls` (this is a lowercase L).
+
+### How do you unclaim a user?
+It is almost as easy as claiming a user if you still share a server with said person. You simply have to type `~>waifu unclaim <mention>`. In the event that you do not share a server with a user you claimed anymore you will have to obtain their unique identifier (ID) which is **not** the numbers after the # in ther user handle. To find out how to get and what is an ID follow [these](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) instructions and then use the command as follows: `~>waifu unclaim <id>`.\
+In the unlikely event that Mantaro itself does not share a server with the user anymore they will show up as Unknown User in your waifu list. You will be given their ID and can then use `~>waifu unclaim <id> -unknwon`.
+
+### How do I check someone else's waifu value and how do I raise my own?
+To check your own or someone else's waifu value you can simply type `~>waifu stats` for your own or `~>waifu stats <mention/name>` for someone else.
+
+In this menu you will see so called "weight values" and a reputation multiplier along your total performance points and your total value.\
+You performance and value can be raised by increasing any of the weight values and or gaining more reputation (please note that a reputation multiplier below 1 gets treated as 1).\
+For instance to raise your badge weight you would have to gain more badges. To raise your claim weight you would have to have yourself get waifu claimed and so on.\
+This also means your total value can drop if any of these values decrease (the only ones that actually can decrease is money and claim).
+
 # Note regarding Cheating/Exploiting/Selling stuff for real money/Etc.
 ## Regarding External Softwares, Macros, etc. (Cheating)
 If you have been caught using any external software, Macros (yes Macros are cheating) or similar you are breaking our [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service) and also [Discord's Terms of Service](https://discordapp.com/terms).\
