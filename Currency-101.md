@@ -24,7 +24,7 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 | <img src="https://cdn.discordapp.com/emojis/490258123966119958.png" width="64"/> | Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate treasure` along side a bought crate key. More details below. |
 | <img src="https://cdn.discordapp.com/emojis/493561539450896394.png" width="64"/> | Premium Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate premium treasure` along side a bought crate key. More details below. |
 
-\* A sessions lasts as long as you do not find any items/credits or until you are told it ended.\
+\* A sessions lasts as long as you do not find any items/credits or until you are told it ended. Bervage sessions last exactly one use of the command each.\
 \*\* Does mothing when used with ~>useitem.\
 <sub>a</sub> All variations of this item included. 
 ## Market
