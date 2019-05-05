@@ -82,13 +82,13 @@ In certain conditions you can even find unique items as outlined [here](https://
 
 ## Gamble
 Gamble is arguably the best for making fast money however it does come with a risk.\
-You can initiate a gamble by using `~>gamble X` where X is any number between 100 and 275 Million (X can also be "all", "half" or "quarter" for the respective amount of your total credits).\
+You can initiate a gamble by using `~>gamble X` where X is any number between 100 credits and 275 Million credits (X can also be "all", "half" or "quarter" for the respective amount of your total credits).\
 With a bit of luck you get to keep what you bet and win some extra credits, if you are out of luck you lose it all though (Chances may vary based on amount bet).\
 One thing to note is that once you have reached 10.737.418.235 credits you cannot bet at all until you drop below this amount.
 
 ## Slots
 Slot is very similar to gamble how ever it has a higher chance at the cost of a lower multiplier.\
-You can roll the slots using `~>slots X` where X is any number between 25 and 175 Million.\
+You can roll the slots using `~>slots X` where X is any number between 25 credits and 175 Million credits.\
 You can also make use of slot tickets which you can buy from the market. You can however not combine tickets with credits and vice versa. Tickets can be used by issuing the command like so: `~>slots -useticket` or `~>slots -useticket -amount X` for multiple.
 
 ## Mine
