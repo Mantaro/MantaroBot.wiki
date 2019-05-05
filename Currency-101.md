@@ -1,4 +1,3 @@
-# PLEASE NOTE THAT THIS WIKI IS VERY MUCH INCOMPLETE AND IN THE WORKINGS
 # Basics
 ## Items and their uses
 Please note that every item **not** listed here does not have any use and is merely for collecting.\
