@@ -132,7 +132,7 @@ In this game you will be shown an anime character. You then get 4-5 attempts to 
 <sub>This will be documented shortly after the release of Mantaro 5.3 as it is not currently available within Mantaro. This section merely serves to show this feature will exist and to reserve the place in the order.</sub>
 
 # Transferring
-You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <amount> <mention>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
+You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <mention> <amount>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
 
 You can also transfer items to another user using `~>itemtransfer <mention> <amount> <item>`. Some items may not be transfered though, and you cannot make them exceed 5000 items.
 
