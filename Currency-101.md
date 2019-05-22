@@ -68,7 +68,7 @@ Why should you care?\
 Well honestly there is not much of a reason to care unless you like to compete with the leaderboard (More info down below in the leaderboard section).
 
 # ~~Repairing Items~~
-<sub>This will be documented shortly after the release of Mantaro 5.3 as it is not currently available within Mantaro. This section merely serves to show this feature will exist and to reserve the place in the order.</sub>
+<sub>This will be documented at a future time as it has just been released</sub>
 
 # How to gain credits
 ## Daily
