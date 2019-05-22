@@ -129,7 +129,7 @@ You can start this game with `~>game character`.\
 In this game you will be shown an anime character. You then get 4-5 attempts to guess either their full name or their first name. Guessing correctly will grant you about 45 credits.
 
 # ~~Seasons~~ 
-<sub>This will be documented shortly after the release of Mantaro 5.3 as it is not currently available within Mantaro. This section merely serves to show this feature will exist and to reserve the place in the order.</sub>
+<sub>This will be documented at a future time as it has just been released</sub>
 
 # Transferring
 You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <mention> <amount>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
