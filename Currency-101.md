@@ -14,14 +14,14 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 | <img src="https://canary.discordapp.com/assets/5d1c4702f5cfaccd74882f2598c4ba0e.svg" width="64"/> | Fishing Rod**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the fish command. |
 | <img src="https://canary.discordapp.com/assets/4d61ad14c090b4d6a2d1c989d78bc273.svg" width="64"/> | Pickaxe**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the mine command. |
 | <img src="https://canary.discordapp.com/assets/8fcc8d0ef94613a8b00f6caa0c615037.svg" width="64"/> | Slot Ticket** | Can be bought. Used with the slot command in place of credits further info in the credit gaining section. |
-| <img src="https://canary.discordapp.com/assets/7247ff3d7a609104aa79cf391ea269b6.svg" width="64"/> | Wrench | Can be bought. Allows you to use the cast command. |
+| <img src="https://canary.discordapp.com/assets/7247ff3d7a609104aa79cf391ea269b6.svg" width="64"/> | Wrench**<sub>a</sub> | Regular one can be bought, better ones can be crafted. Allows you to use the cast command. More info below. |
 | <img src="https://canary.discordapp.com/assets/2ae5d700ad126cd09e9ebe000f795c3d.svg" width="64"/> | Love Letter** | Given after marrying. Can be used to write a marry letter, more info in profile section. |
 | <img src="https://canary.discordapp.com/assets/1af980baa9905025f174dace30ac031b.svg" width="64"/> | Ring** | Can be bought. Two of these are needed to propose a marriage, more info in profile section. |
-| <img src="https://cdn.discordapp.com/emojis/316053940305133568.png" width="64"/> | Loot Crate | Dropped with 1% chance from loot. Contains various items and can be used with `~>opencrate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/490258140462579712.png" width="64"/> | Gem Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem crate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/493561539215753236.png" width="64"/> | Gem Premium Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem premium crate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/490258123966119958.png" width="64"/> | Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate treasure` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/493561539450896394.png" width="64"/> | Premium Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate premium treasure` along side a bought crate key. More details below. |
+| <img src="https://cdn.discordapp.com/emojis/556992254749966346.png" width="64"/> | Loot Crate | Dropped with 1% chance from loot. Contains various items and can be used with `~>opencrate` along side a bought crate key. More details below. |
+| <img src="https://cdn.discordapp.com/emojis/556992254623875073.png" width="64"/> | Gem Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem crate` along side a bought crate key. More details below. |
+| <img src="https://cdn.discordapp.com/emojis/556992254472880129.png" width="64"/> | Gem Premium Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem premium crate` along side a bought crate key. More details below. |
+| <img src="https://cdn.discordapp.com/emojis/556992254770937876.png" width="64"/> | Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate treasure` along side a bought crate key. More details below. |
+| <img src="https://cdn.discordapp.com/emojis/556992254724538417.png" width="64"/> | Premium Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate premium treasure` along side a bought crate key. More details below. |
 
 \* A sessions lasts as long as you do not find any items/credits or until you are told it ended. Beverage sessions last exactly one use of the command each.\
 \*\* Does nothing when used with ~>useitem.\
@@ -35,7 +35,9 @@ Additionally you can use `~>market price <item>` to view a specific item's sell 
 ## Casting & Dust Level
 Casting allows you to gain more powerful tools like Pickaxes and Fishing Rods. You can start by viewing a list of all castable items with `~>cast ls` (note that is a lowercase L).\
 Casting an item requires you to buy a wrench from the market and your wrench may break in the process.\
-You cast an item buy typing `~>cast <item>`, no you cannot cast multiple ones at onces (yet, it's planned).\
+You cast an item buy typing `~>cast "<item>"` (Yes with the quotes).\
+If you have a Tier 2 or Tier 3 Wrench (which you can cast) you can also cast Items for cheaper as well as multiple items at once, simply use `~>cast "<item>" "<name of the wrench>" <amount>` (Yes again with the quotes).\
+For some items you might even be required to use a better wrench.\
 All casting ingredients can either be found while mining/fishing or be bought for a comprehensive list of items found by command look [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
 
 You however may notice that while using commands you occasionally collect dust and your dust level increases. Reaching 97% Dust will prevent you from using cast all together until you buy a mop from the market and use it with `~>useitem mop` to clear all your dust. 
@@ -43,9 +45,9 @@ You however may notice that while using commands you occasionally collect dust a
 As shown above there is 3 types of Crates, 2 of which have a Premium version: `Loot Crate`, `Gem Crate`, `Fish Treasure`.\
 While we will not outline 100% what they contain, we will explain what type of items you may expect.
 
-Fish Treasures may contain any item related to fishing, like fishint Rods, fish or even Sharks. With premium containing better items.\
+Fish Treasures may contain any item related to fishing, like fishing Rods, fish or even Sharks. With premium containing better items.\
 Gem Crates work identical but with Mine items, like Pickaxes, Gem Fragments and such. Also with Premium containing better items.\
-The generic loot crate may contain any item that you can find buyable on the market, with some exceptions i.E you may stumble across items you cannot buy.
+The generic loot crate may contain any item that you can find buy able on the market, with some exceptions i.E you may stumble across items you cannot buy.
 
 To open a crate you just use `~>opencrate <name of the crate>`
 ## Profile, Balance and Reputation
@@ -67,12 +69,13 @@ Reputation is basically just a number that you can be proud of, it does not serv
 Why should you care?\
 Well honestly there is not much of a reason to care unless you like to compete with the leaderboard (More info down below in the leaderboard section).
 
-# ~~Repairing Items~~
-<sub>This will be documented at a future time as it has just been released</sub>
+# Repairing Items
+Occasionally while mining or fishing you will notice that your broken item is returned to your inventory. Those items can be repaired using the repair command. However to do so you will first of all need a Tier 2 or better wrench. The Comet or Sparkle Wrench can be casted, for how to refer to `~>cast ls` or the cast section above.\
+After you have acquired both a broken item and a Tier 2 or Tier 3 wrench you can check available repair recipes with `~>repair ls` (note that this is a lowercase L). Repairs do not cost a lot of money but you will need semi-rare to rare items like Snowflakes and Cobweb as well as the gem for the type of item you are trying to repair (i.E a Star Gem for a Broken Star Pickaxe). Once you are sure you have all the items you need you may use `~>repair "<name of the broken item>"` (Yes with the quotes). You can also choose to specify a Wrench in case you have more than one `~>repair "<name of the broken item>" "<name of the wrench>"` (Yes with the quotes again).
 
 # How to gain credits
 ## Daily
-There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$.\
+There are various way to gain credits within Mantaro the most notable one being `~>daily`, which you can run every 24 hours for a base of 150$. However if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$ as well as a loot crate every multiple of 20.\
 Failing to collect your daily for 48 hours results in your streak being reset to 0.\
 You can also give the money to someone else (will not affect your streak) yielding them ever so slightly more. To do so simply mention them while running the command.
 
@@ -128,8 +131,21 @@ You will get hints whether or not the number is lower or higher than you last gu
 You can start this game with `~>game character`.\
 In this game you will be shown an anime character. You then get 4-5 attempts to guess either their full name or their first name. Guessing correctly will grant you about 45 credits.
 
-# ~~Seasons~~ 
-<sub>This will be documented at a future time as it has just been released</sub>
+# Seasons
+A season is the span of time, of usually 6 months where players compete for the top 10 slots on the money or reputation leaderboard. The winners will get badges and prizes based on their seasonal performance.
+This is to allow a more competitive frame (before, money was pretty much stale) and to make the game a bit more fun.
+
+
+Commands like `daily`, `games`, `trivia`, `loot` and `rep` will apply automatically to your global and your seasonal profile.
+
+
+Other commands like `profile`, `mine`, `fish`, `balance`, `leaderboard`, `slots`, `inventory`, `market`, `cast`, `repair` and `opencrate` will require you do append `-season` to them (or `-s` for short). Meaning using `~>profile -s` will show your seasonal profile and using `~>slots X -s` will beat X credits in the seasonal slots.
+
+
+Any command not listed here does not apply to your seasonal stuff and cannot be used in any way for seasonal stuff.
+
+
+You may at any time read information about the current season using `~>season`
 
 # Transferring
 You may at any time transfer a certain amount of credits to any user, with a maximum of 536 million at once, using `~>transfer <mention> <amount>`. Please note that we deduct a cost of 8%. Additionally players who have 9.6 Billion or more credits may not receive any money by transfers.
