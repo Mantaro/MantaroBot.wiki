@@ -9,7 +9,7 @@ Hope you have a good day!
 **[Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)**\
 **[Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)**\
 **[Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)**\
-**[Outdated FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)**
+**[FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)**
 
 ## Configuration
 **[Server Conf.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)**\
