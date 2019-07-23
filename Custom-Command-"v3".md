@@ -28,6 +28,9 @@ Okay so let's start off super simple by just creating a very easy custom command
 
 Seems easy enough right? Well it is. Please note that even if you do use v3 here (`v3:Hi!`) there will be no actual difference (From here on every documentation point that has no difference will say "no noticeable difference"). Obviously you want to know how to go a bit more complex though.
 
+# Marking a command as nsfw
+This is as simple as adding `-nsfw` to the very end of the command while either using `~>custom new` or `~>custom add`, example being `~>custom new nsfwtest This is a test -nsfw`. Please do note that when you add a new response with custom add and append -nsfw to mark it you will mark **all** responses as nsfw as it is intended to mark the whole command. Additionally using custom edit to mark a command already made as such does not work it will be treated as if it was raw text.
+
 # Modifiers
 Custom commands support what's called *modifiers*, which are a set of predetermined custom command actions which might make your commands *spicier* and better. 
 A list of those can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers), so here we will see examples on how they work.
