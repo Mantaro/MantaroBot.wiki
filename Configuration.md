@@ -17,6 +17,7 @@ These include some basic configuration you can do like setting a custom Prefix
 | Disable Birthday announcer | `~>opts birthday disable` | [Like This](https://i.imgur.com/ryKLTsM.png) |
 | Test the Birthday announcer | `~>opts birthday test @mention`| [Like This](https://i.imgur.com/eqbw6On.png) |
 | Set a custom Birthday announcer message<br>($(user) is the user that has their bday) | `~>opts birthday message set <message>` | [Like This](https://i.imgur.com/M6EqdAB.png)
+| Clear the custom Birthday announcer message | `~>opts birthday message clear` | N/A
 | Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | [Like This](https://i.imgur.com/7lhsI2B.png) |
 | Unblacklist a tag from imageboard commands | `~>opts imageboard tags blacklist remove <tag>` | [Like This](https://i.imgur.com/lttgtkY.png) |
 | Set the guild language | `~>opts language set <lang>` | [Like This](https://i.imgur.com/45NZOr7.png) |
