@@ -28,7 +28,7 @@ All of the items below cannot be bought from the market *some* cannot be sold ei
 | Gem Fragment | <img src="https://canary.discordapp.com/assets/8df4c34679d6d9b893feb682d7568dbd.svg" width="64"/> | Randomly dropped from mining. | Yes |
 | Comet Gem | <img src="https://canary.discordapp.com/assets/cfd4367196d227d2d84f94e62b9b9a8a.svg" width="64"/> | Randomly dropped from mining. | Yes |
 | Star Gem | <img src="https://canary.discordapp.com/assets/e4d52f4d69d7bba67e5fd70ffe26b70d.svg" width="64"/> | Randomly dropped from mining. | Yes |
-| Sparkle Fragment | <img src="https://canary.discordapp.com/assets/c90098069e61110397d4552647ade33d.svg" width="64"/> | Randomly dropped from mining with a Star Pickaxe or higher. | Yes |
+| Sparkle Fragment | <img src="https://canary.discordapp.com/assets/c90098069e61110397d4552647ade33d.svg" width="64"/> | Randomly dropped from mining with a very slim chance, the chance is higher if you use a Star Pickaxe. | Yes |
 | Cobweb | <img src="https://canary.discordapp.com/assets/432935945ad8b549c10692b2679e5768.svg" width="64"/> | Randomly dropped from mining. | Yes |
 | Moon Rune | <img src="https://canary.discordapp.com/assets/beb0c376af200f686ff857f476214da5.svg" width="64"/> | Randomly dropped from mining. | Yes |
 | Snowflake | <img src="https://canary.discordapp.com/assets/490f3ebaf8012cc0a2c3109ab3faff63.svg" width="64"/> | Randomly dropped from mining. | Yes |
