@@ -7,7 +7,6 @@
 - No Music length limit
 - Volume command
 - The ability to queue Youtube & Twitch streams
-- 25% less ratelimits for selected currency commands
 - No queue limit, queue as many songs as you may like
 - Access to premium crate drops from mine and fish
 - Able to customize your User Profile
