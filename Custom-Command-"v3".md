@@ -143,7 +143,7 @@ Since these things are fairly easy to understand we will only be documenting the
 - `ignorecase-not-less-than`: Same as not-less-than but ignores casing
 - `contains`: Whether or not the thing to check includes the thing to check against
 - `not-contains`: Same as contains but reversed
-- `usermention`: Check if the thing to check is equal to a discord mention (The thing to check against is ignored for this one)
+- `usermention`: Check if the thing to check is equal to a discord mention (The thing to check against is **not present** for this one, meaning you do `@{if;thing to check;comparator;if met;if not met (else)}`)
 
 
 Note: Reversed means logically reversed i.E contains checks if it is *in* the thing and not-contains checks if it is *not in* the thing.
