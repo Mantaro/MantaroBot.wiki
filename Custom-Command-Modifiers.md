@@ -114,3 +114,16 @@ In order to use any of these you will have to type *exactly* what you see under 
 * **[All of the author modifiers above](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#author-command-executer-modifiers)** (Please note that "author" here means the person that leveled up)
 * **$(level)**:
     * This will return the current level of that user.
+
+# Modifiers for Log Messages
+## Shared between edited/deleted messages and user banned/unbanned
+* **[All of the modifiers from welcome messages](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages)** (event.user in the case of bans is the person banned, in case of messages the author of the message)
+* **$(hour)**: Prints the time at which the log message occurred (Based on the location of the bot)
+## Message Edited and Message Deleted
+* **[All of the channel modifiers above](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#channel-modifiers)**
+### Message Edited only
+* **$(old)**: Replaced with the old content of the message.
+* **$(new)**: Replaced with the new content of the message.
+### Message Deleted only
+* **$(content)**: Replaced with the content of the deleted message.
+* **$(event.message.id)**: Replaced with the unique identifier of the deleted message.
