@@ -175,7 +175,7 @@ This all comes with very handy logical operators:
 
 ## Operations
 
-You also have a handful of other Operations to choose from.
+You have a handful of operations to choose from, while we already talked about most of them, here is a list of all:
 - `@{if;syntax}`: Used to make conditional responses, it's syntax is dependent on how it is used and all syntax are explained in the respective sections for predicting, comparing and asserting.
 - `@{not-empty;argument1;argument2;....}`: Returns the first value that is not empty (You can feed this unlimited arguments). [Example](https://i.imgur.com/KRLgId2.png) (Note: this does not ignore values that are only a space)
 - `@{not-empty-strict;argument1;argument2;....}`: Same as not-empty but also considers values that are only a space to be empty.
