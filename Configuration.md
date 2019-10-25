@@ -59,6 +59,8 @@ You can assign newly joined members to a specific role as well as you can setup 
 | Add a Self-Assignable | `~>opts autoroles add <iam name> <name of the role>` | [Like This](https://i.imgur.com/KPWrQEH.png) |
 | Remove a Self-Assignable | `~>opts autoroles remove <iam name>` | [Like This](https://i.imgur.com/hjq4PYw.png) |
 | Clear all Self-Assignables | `~>opts autoroles clear` | [Like This](https://i.imgur.com/ysPMOXO.png) |
+| Categorize a Self-Assignable (used for ~>iam ls) | `~>opts autoroles category add <category name> <iam name>` | [Like This](https://i.imgur.com/wtOgcnn.png) |
+| Remove a Self-Assignable from a category | `~>opts autoroles category remove <category name> <iam name>` | N/A |
 
 
 ## Server Logs
