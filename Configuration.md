@@ -26,10 +26,8 @@ Please note that the role you provide in the birthday announcer commands is **no
 
 
 ## Welcome and Leave messages
-These include all the things you need for Welcome and Leave messages you can also use one of [these](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages) in them
-To get started you will have to run the commands in the order they are in this table :>. They also support embedded messages
+These include all the things you need for Welcome and Leave messages, you can also use any of [these](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages) in them. They also support embedded messages
 check the [custom command documentation.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands) for that.
-
 For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
 
 
@@ -65,6 +63,7 @@ You can assign newly joined members to a specific role as well as you can setup 
 
 ## Server Logs
 You can enable server logs to see deleted and edited messages as well as Moderation actions etc.
+Custom log messages (editmessage, deletemessage and banmessage) support all of [these](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-log-messages).
 
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
@@ -76,6 +75,14 @@ You can enable server logs to see deleted and edited messages as well as Moderat
 | Include an excluded User | `~>opts modlog whitelist @mention` | [Like This](https://i.imgur.com/9DPRABC.png) |
 | Add blacklisted word to logs | `opts modlog blacklistwords add <word>` | N/A |
 | Remove blacklisted word to logs | `opts modlog blacklistwords remove <word>` | N/A |
+| Set a custom format for edited messages | `~>opts logs editmessage <message>` or `~>opts editmessage <message>` | [Like This](https://i.imgur.com/rvfovrK.png) |
+| Remove custom format for edited messages | To be documented | N/A |
+| Set a custom format for deleted messages | `~>opts logs deletemessage <message>` or `~>opts deletemessage <message>` | [Like This](https://i.imgur.com/MVM8nwN.png) |
+| Remove custom format for deleted messages | To be documented | N/A |
+| Set custom message for bans | `~>opts logs banmessage` or `~>opts banmessage` | [Like This](https://i.imgur.com/75Vmujs.png) |
+| Remove custom message for bans | To be documented | N/A |
+| Set custom message for unbans | `~>opts logs unbanmessage` or `~>opts unbanmessage` | [Like This](https://i.imgur.com/XDUTZKH.png) |
+| Remove custom message for unbans | To be documented | N/A |
 
 ## Disabling Commands & Channels & Categories
 | Type               | Command                                 | Preview                                     |
