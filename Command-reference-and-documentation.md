@@ -241,7 +241,7 @@ Do *not* include either of them when executing the command.
 21. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-22. `~>useitem <ls/item (-amount <amount>)>`: Allows you to use items (Detailed wiki to come) Specifying -amount X will use X items instead of just one.
+22. `~>useitem <ls/item (-amount <amount>)>`: Allows you to use items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more) Specifying -amount X will use X items instead of just one.
 <br></br>
 <br></br>
 23. `~>iteminfo <item>`: Provides you with information about an item.
@@ -250,7 +250,7 @@ Do *not* include either of them when executing the command.
 24. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 <br></br>
 <br></br>
-25. `~>cast {ls/item}`: Cast various items (Detailed wiki to come).
+25. `~>cast {ls/item}`: Cast various items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more).
 
 ## Game Commands
 
