@@ -191,10 +191,11 @@ You have a handful of operations to choose from, while we already talked about m
 - `@{lower;text}`: Same as upper but with lowercase
 - `@{replace;character(s) to replace;replace with;replace in}`: Used for replacing occurrences of characters in a text. Example would be `@{replace;r;test;$(event.message)}` to replace all r's with test in event.message
 
-## What do we get in v3 for conditionals?
+## What do we get in v3 vs old v2
 - You can now nest ifs (i.E use a new if as else of another to create chains)!
 - You can now use embed fields in ifs
 - You can now use newlines in ifs
 - You can now check whether or not something contains a discord mention
 - You can now chain if's (use multiple ifs in the same command) and have their else actually work. In general you can use all conditions/special syntaxes *anywhere in your command*. Meaning you can have text with an embed etc
+- Generally a far more in depth and detailed interaction with if-else due to the high amount of operations available
 
