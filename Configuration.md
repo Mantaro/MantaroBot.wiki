@@ -106,7 +106,7 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Disallow a role to use a whole category | `~>opts category role specific disable <category> <role name>` | [Like This](https://i.imgur.com/dzkot4K.png) |
 | Allow a role to use a whole category | `~>opts category role specific enable <category> <role name>` | [Like This](https://i.imgur.com/MdFKFiq.png) |
 
-### Note on disabling
+### Note on disabling (Disabling Priority)
 Please keep in mind that if you disable a category on a specific channel (\~>opts category specific disable), let's say currency, and you then enable a command in that category in that channel (\~>opts server command specific allow), let's say loot, it will *NOT* work again. In general the following holds true:
 
 Disabled Channel -> Disabled Category (Server wide) -> Disabled Category (Channel wide) -> Disabled Command (Server wide) -> Disabled Command (Channel wide)
