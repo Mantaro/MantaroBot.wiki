@@ -36,13 +36,13 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Channel            | `~>opts usermessage channel <channel>`           | [Like This](https://i.imgur.com/qVOZGgF.png) |
-| Join/Leave Message | `~>opts usermessage leavemessage/joinmessage ` | [Like This](https://i.imgur.com/dLo0VAQ.png) |
+| Join/Leave Message | `~>opts usermessage leavemessage/joinmessage` or `~>opts leavemessage/joinmessage` | [Like This](https://i.imgur.com/dLo0VAQ.png) |
 | Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | [Like This](https://i.imgur.com/5ftNF7v.png) |
 | Disabling | `~>opts usermessage resetdata` | [Like This](https://i.imgur.com/VSbjJQx.png) |
-| Set a separate channel for join | `~>opts usermessage join channel <channel>` | [Like This](https://i.imgur.com/CFOZWPh.png) |
-| Set a separate channel for leave | `~>opts usermessage leave channel <channel>` | [Like This](https://i.imgur.com/6Su2Kf5.png) |
-| Reset the separate channel for join | `~>opts usermessage leave resetchannel` | [Like This](https://i.imgur.com/GnkPkAq.png) |
-| Reset the separate channel for leave | `~>opts usermessage join resetchannel` | [Like This](https://i.imgur.com/zUKIzeb.png) |
+| Set a separate channel for join | `~>opts usermessage join channel <channel>` or `~>opts joinchannel <channel>` | [Like This](https://i.imgur.com/CFOZWPh.png) |
+| Set a separate channel for leave | `~>opts usermessage leave channel <channel>` or `~>opts leavechannel <channel>` | [Like This](https://i.imgur.com/6Su2Kf5.png) |
+| Reset the separate channel for join | `~>opts usermessage leave resetchannel` or `~>opts resetleavechannel` | [Like This](https://i.imgur.com/GnkPkAq.png) |
+| Reset the separate channel for leave | `~>opts usermessage join resetchannel` or `~>opts resetjoinchannel`| [Like This](https://i.imgur.com/zUKIzeb.png) |
 | Add additional welcome messages | `~>opts usermessage joinmessages add <message>` | [Like This](https://i.imgur.com/SZxr2lz.png) |
 | Remove additional welcome messages | `~>opts usermessage joinmessages remove <index>` | [Like This](https://i.imgur.com/3OfTnnR.png) |
 | List Additional welcome messages | `~>opts usermessage joinmessages list` | [Like This](https://i.imgur.com/sV1BAZl.png) |
@@ -80,20 +80,20 @@ You can enable server logs to see deleted and edited messages as well as Moderat
 ## Disabling Commands & Channels & Categories
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
-| Disable a Command fully | `~>opts server command disallow <command name>` | [Like This](https://i.imgur.com/tHnMpDL.png) |
-| Allow a command again | `~>opts server command allow <command name>` | [Like This](https://i.imgur.com/GnhGeev.png) |
-| Disable a channel fully | `~>opts server channel disallow <channel name>` | [Like This](https://i.imgur.com/FVC5L1Z.png) |
-| Enable a channel again | `~>opts server channel allow <channel name>` | [Like This](https://i.imgur.com/KTpQhjr.png) |
-| Disable a command in a channel | `~>opts server command specific disallow <channel name> <command name>` | [Like This](https://i.imgur.com/hGFuR1R.png) |
-| Enable a command in a channel | `~>opts server command specific allow <channel name> <command name>` | [Like This](https://i.imgur.com/cpANjeY.png) |
+| Disable a Command fully | `~>opts server command disallow <command>` or `~>opts command disable <command>` | [Like This](https://i.imgur.com/tHnMpDL.png) |
+| Allow a command again | `~>opts server command allow <command>` or `~>opts command enable <command>` | [Like This](https://i.imgur.com/GnhGeev.png) |
+| Disable a channel fully | `~>opts server channel disallow <channel>` or `~>opts channel disable <channel>` | [Like This](https://i.imgur.com/FVC5L1Z.png) |
+| Enable a channel again | `~>opts server channel allow <channel>` or `~>opts channel enable <channel>` | [Like This](https://i.imgur.com/KTpQhjr.png) |
+| Disable a command in a channel | `~>opts server command specific disallow <channel> <command>` or `~>opts command specific disable <channel> <command>` | [Like This](https://i.imgur.com/hGFuR1R.png) |
+| Enable a command in a channel | `~>opts server command specific allow <channel> <command>` or `~>opts command specific enable <channel> <command> | [Like This](https://i.imgur.com/cpANjeY.png) |
 | Disable a category fully | `~>opts category disable <category>` | [Like This](https://i.imgur.com/FpxVVUM.png) |
 | Enable a category again | `~>opts category enable <category>` | [Like This](https://i.imgur.com/h2QpjQY.png) |
 | Disable a category in a channel | `~>opts category specific disable <category> <channel name>` | [Like This](https://i.imgur.com/EKKVv9w.png) |
 | Enable a category in a channel | `~>opts category specific enable <category> <channel name>` | [Like This](https://i.imgur.com/r2AqYsN.png) |
 | Disable a role from using commands | `~>opts server role disallow <role name>` | [Like This](https://i.imgur.com/wusK9Fu.png) |
-| Allow a role to use commands |  `~>opts server role allow <role name>` | [Like This](https://i.imgur.com/IXw05Lu.png) |
-| Disallow a role to use a specific command | `~>opts server role specific disallow <command> <role name>` | [Like This](https://i.imgur.com/Lrri02q.png) |
-| Allow a role to use a specific command | `~>opts server role specific allow <command> <role name>` | [Like This](https://i.imgur.com/eOCMYOg.png) |
+| Allow a role to use commands |  `~>opts server role allow <role name>`| [Like This](https://i.imgur.com/IXw05Lu.png) |
+| Disallow a role to use a specific command | `~>opts server role specific disallow <command> <role name>` or `~>opts role specific disable <role name>` | [Like This](https://i.imgur.com/Lrri02q.png) |
+| Allow a role to use a specific command | `~>opts server role specific allow <command> <role name>` or `~>opts role specific enable <role name>` | [Like This](https://i.imgur.com/eOCMYOg.png) |
 | Disallow a role to use a whole category | `~>opts category role specific disable <category> <role name>` | [Like This](https://i.imgur.com/dzkot4K.png) |
 | Allow a role to use a whole category | `~>opts category role specific enable <category> <role name>` | [Like This](https://i.imgur.com/MdFKFiq.png) |
 
@@ -121,10 +121,10 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
 | Link Protection | `~>opts linkprotection toggle` | [Like This](https://i.imgur.com/u6U1cqH.png) |
-| Link Protection Channel Whitelist | `~>opts linkprotection channel allow <channel>` | [Like This](https://i.imgur.com/sV3bjh4.png)
-| Link Protection Channel Blacklist | `~>opts linkprotection channel disallow <channel>` | [Like This](https://i.imgur.com/DbbOSe0.png) |
-| Link Protection User Whitelist | `~>opts linkprotection user allow @mention` | [Like This](https://i.imgur.com/XDOwbBo.png) |
-| Link Protection User Blacklist | `~>opts linkprotection user disallow @mention` | [Like This](https://i.imgur.com/KbxcfLa.png) |
+| Link Protection Channel Whitelist | `~>opts linkprotection channel allow/enable <channel>` | [Like This](https://i.imgur.com/sV3bjh4.png)
+| Link Protection Channel Blacklist | `~>opts linkprotection channel disallow/disbale <channel>` | [Like This](https://i.imgur.com/DbbOSe0.png) |
+| Link Protection User Whitelist | `~>opts linkprotection user allow/enable @mention` | [Like This](https://i.imgur.com/XDOwbBo.png) |
+| Link Protection User Blacklist | `~>opts linkprotection user disallow/disable @mention` | [Like This](https://i.imgur.com/KbxcfLa.png) |
 | Mute role | `~>opts muterole set <role name>` | [Like This](https://i.imgur.com/y8dHHfg.png)
 | Set Default Mute Timeout | `~>opts defaultmutetimeout set <time>` | [Like This](https://i.imgur.com/4MEqQeo.png) |
 | Reset Default Mute Timeout | `~>opts defaultmutetimeout reset` | [Like This](https://i.imgur.com/rkCjW1j.png) |
