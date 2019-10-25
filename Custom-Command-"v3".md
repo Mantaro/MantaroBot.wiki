@@ -8,9 +8,7 @@ A general thing to understand is that in order to use v3 you will *have* to prep
 <sub>Some documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
 
 # Basics
-
-*   `~>custom new <name> <response>` Will make a NEW command using the name given, and override any command with the same name.
-*   `~>custom add <name> <response>` Will create an additional response if a command with that name already exists, otherwise it will make a new one.
+*   `~>custom add/new <name> <response>` Will create an additional response if a command with that name already exists, otherwise it will make a new one.
 *   `~>custom rm <name>` Removes a custom command entirely.
 *   `~>custom raw <name>` Will show you all responses (including response numbers) of a custom command.
 *   `~>custom info <name>` Will print detailed information about a custom command. Creator, nsfw flag etc.
