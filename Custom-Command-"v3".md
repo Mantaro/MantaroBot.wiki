@@ -4,7 +4,7 @@ v3 is the future of custom commands. It features a far more customizable and cle
 Please understand that this wiki as-well as v3 itself is in a very new so things in these Doc's may not be fully accurate or some things may be missing.
 
 # How do you use v3?
-First of all for normal non-embed, non-conditional commands there is no actual difference.\
+First of all for normal non-embed, non-operative commands there is no actual difference.\
 A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. However you cannot use v3: with iam:, iamnot: and embed:. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
 
 <sub>Some documentation is done on the Premium bot due to not being a feature in Mantaro at the time of documenting</sub>
@@ -118,43 +118,78 @@ color:"c91191"}
 In action:
 ![](https://i.imgur.com/oPs5t44.png)
 
-# Conditional Custom Commands
-## If-else conditionals
-You can also perform conditions with custom commands (if-else etc)
-A very easy example of this would be:
+# Operative Custom Commands
+## Comparing
+Comparing is the act of taking one value and comparing it to another, for instance with this you can check if the content of a message is equal to something you set, or in our example check if someone's user ID is equal to the correct one:
 ![](https://i.imgur.com/UwEaIDA.png)
-As you can see the if above uses the message author ID to check whether or not it equals 132584525296435200 if it does it sends "Yes this is you" and else it sends "No this is not you".
 
-Since these things are fairly easy to understand we will only be documenting the comparators and how to use them as the if format is always the same. `@{if;thing to check;comparator;thing to check against;if met;if not met (else)}`
+The syntax for a comparing with if-else is always `@{if;thing to compare;comparator;thing compare with;if met;if not met (else)}`.\
+Additionally you can also use the compare operation to assert a boolean (true or false), uses for that are in the Asserting section down below. Syntax for this is `@{compare;thing to compare;comparator;thing to compare with}`.
 
 ### Available comparators
 
-- `equals`: As seen in the example above will check if the thing to check equals the thing to check against
-- `not-equals`: Same as equals but reversed
-- `ignorecase-equals`: Same as equals but ignores casing (i.e A == a)
-- `ignorecase-not-equals`: Same as ignorecase-equals but reversed
-- `greater-than`: Whether or not the thing to check is greater than what the thing to check against is (i.e 2 > 1)
-- `less-than`:Whether or not the thing to check is less than what the thing to check against is (i.e 1 < 2)
-- `not-greater-than`: Same as greater-than but reversed
-- `not-less-than`: Same as less-than but reversed
-- `ignorecase-greater-than`: Same as greater-than but ignores casing
-- `ignorecase-less-than`: Same as less-than but ignores casing
-- `ignorecase-not-greater-than`: Same as not-greater-than but ignores casing
-- `ignorecase-not-less-than`: Same as not-less-than but ignores casing
-- `contains`: Whether or not the thing to check includes the thing to check against
-- `not-contains`: Same as contains but reversed
-- `usermention`: Check if the thing to check is equal to a discord mention (The thing to check against is **not present** for this one, meaning you do `@{if;thing to check;comparator;if met;if not met (else)}`)
+- `equals`: As seen in the example above will check if the thing to compare equals the thing to compare with.
+- `not-equals`: Same as equals but reversed*.
+- `ignorecase-equals`: Same as equals but ignores casing (i.e A == a).
+- `ignorecase-not-equals`: Same as ignorecase-equals but reversed*.
+- `greater-than`: Whether or not the thing to compare is greater than what the thing to compare with is (i.e 2 > 1).
+- `less-than`:Whether or not the thing to compare is less than what the thing to compare with is (i.e 1 < 2).
+- `not-greater-than`: Same as greater-than but reversed*.
+- `not-less-than`: Same as less-than but reversed*.
+- `ignorecase-greater-than`: Same as greater-than but ignores casing.
+- `ignorecase-less-than`: Same as less-than but ignores casing.
+- `ignorecase-not-greater-than`: Same as not-greater-than but ignores casing.
+- `ignorecase-not-less-than`: Same as not-less-than but ignores casing.
+- `contains`: Whether or not the thing to compare includes the thing to compare with.
+- `not-contains`: Same as contains but reversed*.
+- `starts-with`: Checks if the thing to compare starts with the thing to compare with.
+- `ignorecase-starts-with`: Same as starts-with but ignores casing.
+- `ends-with`: Checks if the thing to compare ends with the thing to compare with.
+- `ignorecase-ends-with`: Same as ends-with but ignores casing.
 
 
-Note: Reversed means logically reversed i.E contains checks if it is *in* the thing and not-contains checks if it is *not in* the thing.
+\* Note: Reversed means logically reversed i.E contains checks if it is *in* the thing and not-contains checks if it is *not in* the thing.
 
-## Other conditionals
+## Predicting
+Predicting is the act of checking whether or not something meets a predicate. In simpler terms this can be anything like checking if a value is empty or checking if it's equal to a preset value.
 
-You also have a handful of other conditionals to choose from.
+The syntax for if-else for this one is `@{if;thing to predict;predicate;if met;if not met (else)}`.\
+You can additionally use the test operation to assert a boolean, uses for that are in the Asserting section down below. Syntax for this is `@{test;predicate;value to predict}`
+
+### Available Predicates
+- `usermention`: Check if the thing you check is a user mention.
+- `is-empty`: Checks whether the thing to check is empty (aka has no characters).
+- `is-not-empty`: Same as is-empty but reversed*.
+
+
+\* Note: Reversed means logically reversed i.E contains checks if it is *in* the thing and not-contains checks if it is *not in* the thing.
+
+## Asserting (True and False)
+Asserting a boolean means anything that returns a true or a false. We have mentioned the compare and test operations up above, both of these will when used outside of an if give you a "true" or a "false" as a message. However these truth values can be used in if commands to make more complex structures.
+
+The structure for if-else changes drastically for this one. It is as follows: `@{if;if met;assertive;if not met}`
+This all comes with very handy logical operators:
+- `@{and;operation;operation;....}`: This can be used to only return true when all operations passed assert to true.
+- `@{or;operation;operation;....}`: This can be used to return true when *any* of the operations passed assert to true.
+- `@{not;assertive}`: This can be used to negate an assertive, meaning a true will become a false and vice versa.
+
+## Operations
+
+You also have a handful of other Operations to choose from.
+- `@{if;syntax}`: Used to make conditional responses, it's syntax is dependent on how it is used and all syntax are explained in the respective sections for predicting, comparing and asserting.
 - `@{not-empty;argument1;argument2;....}`: Returns the first value that is not empty (You can feed this unlimited arguments). [Example](https://i.imgur.com/KRLgId2.png) (Note: this does not ignore values that are only a space)
 - `@{not-empty-strict;argument1;argument2;....}`: Same as not-empty but also considers values that are only a space to be empty.
 - `@{set;key;value}`: Explained in detail in the Modifiers section up above
 - `@{embed;embed syntax}`: Explained in detail in the embeds section up above
+- `@{compare;syntax}`: Explained in detail in the comparing section up above
+- `@{test;syntax}`: Explained in detail in the predicting section up above
+- `@{and;syntax}`: Explained in detail in the asserting section up above
+- `@{or;syntax}`: Explained in detail in the asserting section up above
+- `@{not;syntax}`: Explained in detail in the asserting section up above
+- `@{timestamp;format;zone}`: Used to print a time/date in any format you like from any timezone you like. Format is a bit more complex an example would be: `d MMM uuuu`, for the current date (more info for format on [Java Docs](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html), the time zone can be any of [these](https://atalanta.site/static/timezones.json) (include every character even underlines).
+- `@{upper;text}`: Used to convert a text to fully uppercase
+- `@{lower;text}`: Same as upper but with lowercase
+- `@{replace;character(s) to replace;replace with;replace in}`: Used for replacing occurrences of characters in a text. Example would be `@{replace;r;test;$(event.message)}` to replace all r's with test in event.message
 
 ## What do we get in v3 for conditionals?
 - You can now nest ifs (i.E use a new if as else of another to create chains)!
