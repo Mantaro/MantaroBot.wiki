@@ -1,8 +1,6 @@
 # What is v3?
 v3 is the future of custom commands. It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
 
-Please understand that this wiki as-well as v3 itself is in a very new so things in these Doc's may not be fully accurate or some things may be missing.
-
 # How do you use v3?
 First of all for normal non-embed, non-operative commands there is no actual difference.\
 A general thing to understand is that in order to use v3 you will *have* to prepend `v3:` to your custom command contents. However you cannot use v3: with iam:, iamnot: and embed:. For the sake of future migration and ease of reading we will however go over all aspects of custom commands here.
@@ -60,6 +58,9 @@ If you want to create a music shortcut your content will have to be `play:<url t
 If you want to make the command assign an existing iam role your content will have to be `iam:<name of the iam role>`\
 If you want to do the opposite and you want the command unassigned an existing iam role you will have to put `iamnot:<name of the iam role>`.\
 In both cases Mantaro will act as if that person did `~>iam <name of the iam role>` and `~>iamnot <name of the iam role>` respectively if they run the command.\
+You can also specify your own custom message if you would like to, this works in both v3 and v2.\
+The v2 syntax for this would be `iamcustom:<name of the iam role> "<message>"` (same for iamnotcustom:).\
+The v3 syntax for this is `@{iam/iamnot;name of iam role;message}` where the message is optional, meaning you can use iam roles in v3 now, and that combined with embeds, texts, ifs and so on.
 For more info on iam roles please check [here](https://github.com/Mantaro/MantaroBot/wiki/Configuration).
 
 # Embeds
