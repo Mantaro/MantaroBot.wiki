@@ -11,6 +11,8 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the nickname of the user that joined/left.
 * **$(event.user.discriminator)**:
     * This will return the discriminator (#XXXX) of the user that joined/left.
+* **$(event.user.tag)**:
+    * Short hand for $(event.user.username)#$(event.user.discriminator).
 * **$(event.user.game)**:
     * This will return the current playing game of the user that joined/left (None if no game).
 * **$(event.user.status)**:
@@ -81,6 +83,8 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the nickname of the command user. (Username if none)
 * **$(event.author.discriminator)**:
     * This will return the discriminator (#XXXX) of the command user.
+* **$(event.author.tag)**:
+    * Short hand for $(event.author.username)#$(event.author.discriminator).
 * **$(event.author.game)**:
     * This will return the current playing game of the command user. (None if no game)
 * **$(event.author.status)**:
@@ -118,12 +122,17 @@ In order to use any of these you will have to type *exactly* what you see under 
 # Modifiers for Log Messages
 ## Shared between edited/deleted messages and user banned/unbanned
 * **[All of the modifiers from welcome messages](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages)** (event.user in the case of bans is the person banned, in case of messages the author of the message)
-* **$(hour)**: Prints the time at which the log message occurred (Based on the location of the bot)
+* **$(hour)**: 
+    * Prints the time at which the log message occurred (Based on the location of the bot)
 ## Message Edited and Message Deleted
 * **[All of the channel modifiers above](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#channel-modifiers)**
 ### Message Edited only
-* **$(old)**: Replaced with the old content of the message.
-* **$(new)**: Replaced with the new content of the message.
+* **$(old)**: 
+    * Replaced with the old content of the message.
+* **$(new)**: 
+    * Replaced with the new content of the message.
 ### Message Deleted only
-* **$(content)**: Replaced with the content of the deleted message.
-* **$(event.message.id)**: Replaced with the unique identifier of the deleted message.
+* **$(content)**: 
+    * Replaced with the content of the deleted message.
+* **$(event.message.id)**: 
+    * Replaced with the unique identifier of the deleted message.
