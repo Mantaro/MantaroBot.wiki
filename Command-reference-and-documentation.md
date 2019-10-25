@@ -396,7 +396,7 @@ Do *not* include either of them when executing the command.
 4. `~>avatar {@mention/username/user tag}`: Grab your own avatar or the given person's avatar.
 <br></br>
 <br></br>
-5. `~>help {command}`: Get all commands or, if you specify a command, get more information on the command specified.
+5. `~>help {command/category}`: Get all commands or, if you specify a command, get more information on the command specified or if you specified a category, you will see all commands in that category.
 <br></br>
 <br></br>
 6. `~>invite`: Get the invite necessary to add Mantaro to your server, The support server Invite, and the Patreon URL.
