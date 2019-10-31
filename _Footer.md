@@ -1,1 +1,1 @@
-Copyright 2017-Present David Alejandro Rubio Escares aka Kodehawa. Wiki maintained by MrLar#2565.
+Copyright 2017-Present David Alejandro Rubio Escares aka Kodehawa. Wiki maintained by Haxiz#4470, majority written by MrLar#1810.
