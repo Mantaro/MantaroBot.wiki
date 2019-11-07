@@ -72,6 +72,12 @@ Ok so you learned how to use embeds and modifiers. What about both in one?
 
 ![](https://i.imgur.com/3aBjQIh.png)
 
+Another way of combining what you know is by using both plain text and embeds. It may sound complicated but it is not. All you have to do is write whatever you want as plain text and then follow it with an embed, like so:
+
+`~>opts usermessage joinmessage Welcome to $(event.guild.name) embed:authorImg:"https://i.imgur.com/VoVaJ0K.png", title:"Please be sure to read our rules carefully thanks~", description:"Please enjoy your stay $(event.user.mention)", thumbnail:"$(event.user.avatar)", color:"c91191",footer:"Server owned by $(event.guild.owner.username)", footerImg:"$(event.guild.owner.avatar)"`
+
+![](https://i.imgur.com/pqXQund.png)
+
 # Extra
 You can also add multiple leave and welcome message. Since this basically works the same way as this entire tutorial we will not make any visuals for it. The only change is that you use `~>opts usermessage joinmessages add <message>` for adding another welcome message and `~>opts usermessage leavemessages add <message>` for adding another leave message.
 <br></br>In order to remove a message that you added you will need to first get a list of them `~>opts usermessage joinmessages list` & `~>opts usermessage leavemessages list` and then use the number displayed next to the one you want to remove in `~>opts usermessage joinmessages remove <index>` or `~>opts usermessage leavemessages remove <index>` respectively.
