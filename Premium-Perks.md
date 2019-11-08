@@ -17,6 +17,7 @@
 - No queue limit for everyone, queue as many songs as you may like
 - The ability to queue Youtube & Twitch streams for everyone
 - Volume command for everyone
+- The ability to have more than 100 custom commands.
 
 # What you get for Donating via PayPal
 
