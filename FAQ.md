@@ -11,7 +11,7 @@ You can read more info about premium, the patreon bot and PayPal and Patreon don
 While levels do not serve much of a purpose right now they kind of give you an idea of how active someone is on discord (within servers that Mantaro is also in). To gain experience you simple send messages in any server with Mantaro. Spam won't work, there's a 30~35 seconds ratelimit between it counting messages. Every counted message counts towards 1~8XP and commands/interactive operation stuff won't gain you experience.
 
 # 4.- Some of Mantaro's commands are not showing any content (empty message), for instance on help?
-Make sure that within your user settings (<https://mrlar.dev/i/BAnfODqUqKjlKTX.png>) you have "Link Preview" enabled (<https://mrlar.dev/i/vQptDDpr5I5Lre8.png>), as that is necessary to be able to see embeds.
+Make sure that within your user settings (<https://i.imgur.com/BhTarjg.png>) you have "Link Preview" enabled (<https://i.imgur.com/8TV4qn0.png>), as that is necessary to be able to see embeds.
 If that does not help the server you are on might have disabled Embed Links as a permission.
 If however neither is the case feel free to report it in #support, to gain assistance or insight as to why that's happening.
 
