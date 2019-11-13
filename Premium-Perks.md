@@ -10,6 +10,7 @@
 - No queue limit, queue as many songs as you may like
 - Access to premium crate drops from mine and fish
 - Able to customize your User Profile
+- A Donator badge for your Profile
 
 ### Guild Perks:
 
@@ -36,48 +37,50 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 #### To claim these you will have to have your Discord linked to patreon. Unsure how to do this? View [this](https://patreon.zendesk.com/hc/en-us/articles/212052266-How-do-I-receive-my-Discord-role) Wiki article.
 
 ### 1$. - Supporter
-- 1 premium key that you apply to yourself (365 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
 
 ### 2$. - Friend!
-- 1 premium key that you apply to yourself (365 days).
-- 1 premium key that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 1 premium key that you can either apply to a Guild, yourself or another user.
 
 ### 4$. - Patreon Bot
-- 1 premium key that you apply to yourself (365 days).
-- 2 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 2 premium keys that you can either apply to a Guild, yourself or another user.
 - Access to the Patreon Bot which has lag free music and beta features.
 
 ### 8$ - Milestoner
-- 1 premium key that you apply to yourself (365 days).
-- 4 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 4 premium keys that you can either apply to a Guild, yourself or another user.
 - Access to the Patreon Bot which has lag free music and beta features.
-- A custom role that display seperately from all other users.
+- A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 14$. - Server Supporter
-- 1 premium key that you apply to yourself (365 days).
-- 7 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 7 premium keys that you can either apply to a Guild, yourself or another user.
 - Access to the Patreon Bot which has lag free music and beta features.
-- A custom role that display seperately from all other users.
+- A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
-### 15$ or more. - Awooosome
-- 1 premium key that you apply to yourself (365 days).
-- 7 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
-- An extra premium key for every 2 dollars more.
+### 50$. - Awooosome
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 24 premium keys that you can either apply to a Guild, yourself or another user.
 - Access to the Patreon Bot which has lag free music and beta features.
-- A custom role that display seperately from all other users.
+- A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+
+### 70$. - Funder
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 34 premium keys that you can either apply to a Guild, yourself or another user.
+- Access to the Patreon Bot which has lag free music and beta features.
+- A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 100$. - B-But why?! 
-- 1 premium key that you apply to yourself (365 days).
-- 50 premium keys that you can either apply to a Guild (180 days), yourself (365 days) or a user (180 days).
+- 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+- 50 premium keys that you can either apply to a Guild, yourself or another user.
 - Access to the Patreon Bot which has lag free music and beta features.
-- A custom role that display seperately from all other users.
+- A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 - We will add any feature you request as long as its possible and not unethical.
 - (Note this perk is highly to change as we dont expect anyone to actually do this much. If you do thank you very very much.)
 
 # Claiming and Using your Perks
-
-­
-­
 ### How do I claim my rewards.
 
 - Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server. To get additional keys (if you pledged more than 1$) just poke us and we will create them for you. To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a guild premium just do `~>activatekey <key>` with a guild key in that guild. 
