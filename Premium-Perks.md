@@ -1,4 +1,4 @@
-**We appreciate every single pledge even if just one dollar and if you are a donator you are amazing and we love you :heart:**
+**We appreciate everyone who pledges and/or donates to Mantaro, love you all :heart:**
 # Premium Perks
 ### User perks:
 
