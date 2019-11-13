@@ -2,22 +2,22 @@
 # Premium Perks
 ### User perks:
 
-- The feel of being amazing
-- Up to two times money from ~>loot
-- No Music length limit
-- Volume command
-- The ability to queue Youtube & Twitch streams
-- No queue limit, queue as many songs as you may like
-- Access to premium crate drops from mine and fish
-- Able to customize your User Profile
-- A Donator badge for your Profile
+- The feel of being amazing.
+- Up to two times money from `~>loot`.
+- No Music length limit.
+- Volume command.
+- The ability to queue Youtube & Twitch streams.
+- No queue limit, queue as many songs as you may like.
+- Access to premium crate drops from mine and fish.
+- Able to customize your User Profile.
+- A Donator badge for your Profile.
 
 ### Guild Perks:
 
-- No Music length limit for everyone
-- No queue limit for everyone, queue as many songs as you may like
-- The ability to queue Youtube & Twitch streams for everyone
-- Volume command for everyone
+- No Music length limit for everyone.
+- No queue limit for everyone, queue as many songs as you may like.
+- The ability to queue Youtube & Twitch streams for everyone.
+- Volume command for everyone.
 - The ability to have more than 100 custom commands.
 
 # What you get for Donating via PayPal
