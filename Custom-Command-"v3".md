@@ -20,6 +20,7 @@ A general thing to understand is that in order to use v3 you will *have* to prep
 
 # Simple Commands
 Okay so let's start off super simple by just creating a very easy custom command.\
+
 ![](https://i.imgur.com/7drG29o.png)
 
 Seems easy enough right? Well it is. Please note that even if you do use v3 here (`v3:Hi!`) there will be no actual difference (From here on every documentation point that has no difference will say "no noticeable difference"). Obviously you want to know how to go a bit more complex though.
@@ -65,11 +66,15 @@ For more info on iam roles please check [here](https://github.com/Mantaro/Mantar
 ## What is new with this in v3?
 The syntax has changed from `embed:<json>` to `@{embed;<json>}`.
 
-Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi.
+Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi. You will need to add ``v3:`` before any of the command's contents for this to work as in this example:
+
+![](https://i.imgur.com/VGwGhwl.png)
 
 ## What is an Embed?
 Okay let's start by making a simple embed. First let's look at what an embed even is:
+
 ![](https://i.imgur.com/PqSsAMG.png)
+
 * `title:"your text here"` - Will set what you see as "Title Text" in the image above.
 * `description:"your text here"` - Will set what you see as "Description".
 * `thumbnail:"valid image url here"` - Will set the top-right image.
@@ -115,11 +120,13 @@ image:"https://cdn.discordapp.com/avatars/302810118335102976/88bc9d0aa3e196aba1f
 color:"c91191"}
 ```
 In action:
+
 ![](https://i.imgur.com/oPs5t44.png)
 
 # Operative Custom Commands
 ## Comparing
 Comparing is the act of taking one value and comparing it to another, for instance with this you can check if the content of a message is equal to something you set, or in our example check if someone's user ID is equal to the correct one:
+
 ![](https://i.imgur.com/UwEaIDA.png)
 
 The syntax for a comparing with if-else is always `@{if;thing to compare;comparator;thing compare with;if met;if not met (else)}`.\
