@@ -4,12 +4,13 @@
 
 - The feel of being amazing.
 - Up to two times money from `~>loot`.
+- The ability to use `~>dailycrate`
 - No Music length limit.
 - Volume command.
 - The ability to queue Youtube & Twitch streams.
 - No queue limit, queue as many songs as you may like.
 - Access to premium crate drops from mine and fish.
-- Able to customize your User Profile.
+- Ability to customize your User Profile.
 - A Donator badge for your Profile.
 
 ### Guild Perks:
