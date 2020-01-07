@@ -53,6 +53,17 @@ Badges are basically achievements that you can gain. Badges will show on your pr
 | Denied      | ![](https://imgur.com/nhjqc6O.png) |      Have your marriage proposal turned down.         | Self explanatory                                                                                                | Yes                   |
 | Buyer     | ![](https://imgur.com/M8TbXVD.png) |      Buy something from the Market.         | Self explanatory                                                                                                | Yes                   |
 
+# Seasonal Badges
+These badges are given to those who participate in one of Mantaro's seasons and obtains a high ranking. The badges are the same no matter the season its obtained in. The name of the Badge is dependant on the number of season it was obtained on and the ranking to which its attached (Money/Rep).
+
+| Badge Name      | Badge Icon                          | Description                                                                        | Currently Obtainable? |
+|-----------------|-------------------------------------|------------------------------------------------------------------------------------|-----------------------|
+| Season <#>: Top #1 <Money/Rep>      | <img src="https://discordapp.com/assets/e2f8f101328a4b4ae7875945716345b3.svg" width="64"/> | Given to the person who achieved first place in the leaderboard for either Money or Rep.                                                      | Yes                   |
+| Season <#>: Top #2 <Money/Rep>      | <img src="https://discordapp.com/assets/c65da98dd1cd29756d4d5901ed549661.svg" width="64"/> | Given to the person who achieved second place in the leaderboard for either Money or Rep.                                                      | Yes     
+| Season <#>: Top #3 <Money/Rep>      | <img src="https://discordapp.com/assets/9ecf90770f4de9be7b44cb601d49722c.svg" width="64"/> | Given to the person who achieved third place in the leaderboard for either Money or Rep.                                                      | Yes     
+| Season <#>: Top #4 <Money/Rep>      | <img src="https://discordapp.com/assets/c9b563417a1ff01700edc358b5fc309f.svg" width="64"/> | Given to the person who achieved fourth place in the leaderboard for either Money or Rep.                                                      | Yes     
+| Season <#>: Top #5 <Money/Rep>      | <img src="https://discordapp.com/assets/6ca609cb5fe0c1a5a74633567c2e743f.svg" width="64"/> | Given to the person who achieved fifth place in the leaderboard for either Money or Rep.                                                      | Yes     
+
 # Riddle Badges
 These badges are meant to be harder to obtain. In order to find out how to get them you will have to solve the riddles next to their name (Sometimes the name also helps to solve it). All of these badges share the same image: 
 <br></br>![](https://i.imgur.com/Znu0pEG.png)
