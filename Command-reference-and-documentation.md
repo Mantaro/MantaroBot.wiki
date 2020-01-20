@@ -263,7 +263,7 @@ Do *not* include either of them when executing the command.
     * **Example 3:** `~>game pokemon @Members` will start a guess the pokemon game with you and everyone in the role called Members.
     * **Example 4:** `~>game lobby pokemon, trivia` will start a guess the pokemon game and then a trivia guessing game.
     * **Example 5:** `~>game multiple pokemon 10` will start 10 instances of guess the pokemon game.
-    * **Example 6:** `~>game multiple trivia 10 -diff hard` will start 10 instances of the trivia game all with a hard difficulty.
+    * **Example 6:** `~>game multiple trivia {@mention(s)/@role(s)} 10 -diff hard` will start 10 instances of the trivia game all with a hard difficulty.
 <br></br>
 <br></br>
 2. `~>osustats <recent/best/user> <player> {-mode <number>}`: Returns some Osu Stats.
