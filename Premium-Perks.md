@@ -23,8 +23,8 @@
 
 # What you get for Donating via PayPal
 
-* 6 USD: 6-months key.
-* 12 USD: 1-year key. 
+* 6 USD: 6-months key. (User key)
+* 12 USD: 1-year key. (User or Guild key)
 * 50 USD: Patreon bot for one server.
 
 Note: If you donate, let's say, $24USD, you can get either 2 1-year keys, or one 1-year key and 2 6-month keys, etc. Your choice!
