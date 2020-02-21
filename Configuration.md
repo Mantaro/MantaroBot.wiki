@@ -94,7 +94,7 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Disable a channel fully | `~>opts server channel disallow <channel>` or `~>opts channel disable <channel>` | [Like This](https://i.imgur.com/FVC5L1Z.png) |
 | Enable a channel again | `~>opts server channel allow <channel>` or `~>opts channel enable <channel>` | [Like This](https://i.imgur.com/KTpQhjr.png) |
 | Disable a command in a channel | `~>opts server command specific disallow <channel> <command>` or `~>opts command specific disable <channel> <command>` | [Like This](https://i.imgur.com/hGFuR1R.png) |
-| Enable a command in a channel | `~>opts server command specific allow <channel> <command>` or `~>opts command specific enable <channel> <command> | [Like This](https://i.imgur.com/cpANjeY.png) |
+| Enable a command in a channel | `~>opts server command specific allow <channel> <command>` or `~>opts command specific enable <channel> <command>` | [Like This](https://i.imgur.com/cpANjeY.png) |
 | Disable a category fully | `~>opts category disable <category>` | [Like This](https://i.imgur.com/FpxVVUM.png) |
 | Enable a category again | `~>opts category enable <category>` | [Like This](https://i.imgur.com/h2QpjQY.png) |
 | Disable a category in a channel | `~>opts category specific disable <category> <channel name>` | [Like This](https://i.imgur.com/EKKVv9w.png) |
