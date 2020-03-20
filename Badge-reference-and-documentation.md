@@ -85,7 +85,7 @@ Please note that there is no `~>answer` command or anything like that. These bad
 | Slowly Approaching Destiny | One in 90, or more. Luck shall decide, you have no choice but go with it |
 | Revelation | A gun as a weapon, a chessboard as a world, passing through universes and flying through emotions. |
 | Finding a Waifu | Two Xs and some horns, what a deal. |
-| Flying Maleware | Finding a piece of flying malware on your e-mail it's quite the deal, isn't it? And it talks! |
+| Flying Malware | Finding a piece of flying malware on your e-mail it's quite the deal, isn't it? And it talks! |
 | God Value | Nine gold tails and a person. Finding it might not be an ordeal, but the deal is not favorable. |
 | Luck Behind | A one-in-six chance of counting the tale, maybe slightly too much, maybe slightly too little. |
 | Too Big To Fit | The small magical box contained between dimensions, soon forever gone. |
