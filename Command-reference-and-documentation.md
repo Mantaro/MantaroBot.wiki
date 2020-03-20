@@ -209,7 +209,7 @@ Do *not* include either of them when executing the command.
 6.1. `~>profile stats {@mention}`: Will show all sorts of statistics about your usage of Mantaro's currency.
 <br></br>
 <br></br>
-6.2. `~>profile claimlock`: Locks you from being waifu claimed. Needs a claim key that you can buy from the market.
+6.2. `~>profile claimlock {remove}`: Locks you from being waifu claimed. Needs a claim key that you can buy from the market. If you include the remove then you get unlocked.
 <br></br>
 <br></br>
 6.3. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
