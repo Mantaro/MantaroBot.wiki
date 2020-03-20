@@ -13,14 +13,22 @@ These include some basic configuration you can do like setting a custom Prefix
 | Custom Prefix | `~>opts prefix set <prefix>` | [Like This](https://i.imgur.com/LPkMAuL.png) |
 | Restricting Custom<br>Command Creation| `~>opts admincustom true/false`| [Like This](https://i.imgur.com/igMkJ5I.png)|
 | Time Setting for time based commands | `~>opts timedisplay set 12h/24h` | [Like This](https://i.imgur.com/ea8AUeZ.png) |
+| Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | [Like This](https://i.imgur.com/7lhsI2B.png) |
+| Unblacklist a tag from imageboard commands | `~>opts imageboard tags blacklist remove <tag>` | [Like This](https://i.imgur.com/lttgtkY.png) |
+| Set the guild language | `~>opts language set <lang>` | [Like This](https://i.imgur.com/45NZOr7.png) |
+
+
+## Birthday Announcer
+These are the commands you can use to allow/edit the Birthday Announcer.
+
+| Type          | Command             | Preview                                     |
+|:---------------:|:---------------------:|:---------------------------------------------:|
 | Enable Birthday announcer | `~>opts birthday enable <channel name> <role name>` | [Like This](https://i.imgur.com/yvrQQCV.png) |
 | Disable Birthday announcer | `~>opts birthday disable` | [Like This](https://i.imgur.com/ryKLTsM.png) |
 | Test the Birthday announcer | `~>opts birthday test @mention`| [Like This](https://i.imgur.com/eqbw6On.png) |
 | Set a custom Birthday announcer message<br>($(user) is the user that has their bday) | `~>opts birthday message set <message>` | [Like This](https://i.imgur.com/M6EqdAB.png)
 | Clear the custom Birthday announcer message | `~>opts birthday message clear` | N/A
-| Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | [Like This](https://i.imgur.com/7lhsI2B.png) |
-| Unblacklist a tag from imageboard commands | `~>opts imageboard tags blacklist remove <tag>` | [Like This](https://i.imgur.com/lttgtkY.png) |
-| Set the guild language | `~>opts language set <lang>` | [Like This](https://i.imgur.com/45NZOr7.png) |
+| Blacklist user from Birthday announcer | `~>opts birthdayblacklist add/remove @mention`| Pending |
 
 Please note that the role you provide in the birthday announcer commands is **not** a determination for who will be checked. Mantaro will check every person on the server and **assign** that role to them on their birthday and remove it the next day.
 
