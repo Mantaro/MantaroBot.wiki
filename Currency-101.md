@@ -7,7 +7,7 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 |:-----------:|:-----------:|:-----------:|
 | <img src="https://canary.discordapp.com/assets/771f1b2ac96411a6c12b14ed3d0279ba.svg" width="64"/> | Haste Potion | Can be bought. Allows you to collect more stuff from commands like loot for 2 sessions*. |
 | <img src="https://canary.discordapp.com/assets/2113c50fce3233fa9f9095bae3d314b4.svg" width="64"/> | Milky Potion | Can be bought. Used to clear **all** active potion effects. |
-| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/> | Energy Beverage | Can be bought. Gives less chance of a pickaxe/rod breaking while mining/fishing. Lasts only 3 mining sessions*. |
+| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/> | Energy Beverage | Can be bought. Gives less durability loss when mining. Lasts only 3 mining sessions*. |
 | <img src="https://canary.discordapp.com/assets/deb1db01d54ee99ef50ceccc9aa79bfd.svg" width="64"/> | Mop | Can be bought. Used to clear your current dust level. More details after the casting section. |
 | <img src="https://canary.discordapp.com/assets/4829c20f23f41db51bc88122046d9759.svg" width="64"/> | Waifu Pill | Can be bought. Gives you a significant advantage on mine and fish if one of your waifus (additional info in another section) is valued at over 10 million. Lasts 5 sessions*. |
 | <img src="https://canary.discordapp.com/assets/d9142d48843740db6d3f3f5d2900a1da.svg" width="64"/> | Fishing Bait | Can be bought. Gives you a higher chance of catching fish. |
@@ -50,6 +50,9 @@ Gem Crates work identical but with Mine items, like Pickaxes, Gem Fragments and 
 The generic loot crate may contain any item that you can find buy able on the market, with some exceptions i.E you may stumble across items you cannot buy.
 
 To open a crate you just use `~>opencrate <name of the crate>`
+
+If you are a premium user you can use `~>dailycrate` to get a free crate daily.
+
 ## Profile, Balance and Reputation
 The profile is basically your main point of all your stuff in Mantaro's currency. It holds all your items, your money, just about everything. You can simply view it with `~>profile`, or someone else's with `~>profile <mention/name>`.
 
@@ -68,6 +71,11 @@ Finally, reputation. First of all what is Reputation?\
 Reputation is basically just a number that you can be proud of, it does not serve a dedicated purpose other than having a leaderboard. Every 12 hours someone can use `~>rep <mention/name>` to rep a user.\
 Why should you care?\
 Well honestly there is not much of a reason to care unless you like to compete with the leaderboard (More info down below in the leaderboard section).
+
+# Item durability
+Items like picks and fishing rods now have durability attached to them. The way durability works is that every time that everytime you use the appropiate command (mine for pick, fish for rods), the item you have equipped can lose anywhere from 3 to 16 durability points. The chances of losing a lot of durability (like 16) are low, and the average should be somewhere around 5~8 points lost.
+
+**If you unequip an item its durability is lost immediately.** 
 
 # Repairing Items
 Occasionally while mining or fishing you will notice that your broken item is returned to your inventory. Those items can be repaired using the repair command. However to do so you will first of all need a Tier 2 or better wrench. The Comet or Sparkle Wrench can be casted, for how to refer to `~>cast ls` or the cast section above.\
@@ -96,10 +104,10 @@ You can also make use of slot tickets which you can buy from the market. You can
 
 ## Mine
 Mining allows you to make some profit by (auto)selling some minerals.\
-You can start mining after you buy or casting a pickaxe. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff, yield more money and give a chance to find more items. Some of these items can be used in casting.
+You can start mining after you equip a pickaxe using `~>equip <name of pickaxe>`. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff, yield more money and give a chance to find more items. Some of these items can be used in casting.
 
 ## Fish
-Fish is similar to mine, you can use it after buying or casting a fishing rod.\
+Fish is similar to mine, you can use it after you equip a fishing rod using `~>equip <name of fishing rod>`.\
 You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will can yield better items, yield more money and a chance to find more items. Some of these items can be used in casting.
 
 ## Games
