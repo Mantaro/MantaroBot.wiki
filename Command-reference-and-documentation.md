@@ -76,8 +76,15 @@ Do *not* include either of them when executing the command.
 <br></br>
 <br></br>
 16. `~>restartsong` Will rewind the current song back to the start.
+<br></br>
+<br></br>
 17. `~>playnow <song url/query>` Will but the requested song to the top of the queue and play it.
+<br></br>
+<br></br>
 18. `~>nextsong` Will show you the song that will play next.
+<br></br>
+<br></br>
+19. `~>lyrics {current/search term}` Will show you the lyrics for the current song you are playing or for the song you want to search.
 
 ## Action Commands
 
@@ -163,6 +170,10 @@ Do *not* include either of them when executing the command.
 <br></br>
 20. `~>holdhands <@mention>`: Hold someones hand.
     * **Example:** `~>holdhands @Kodehawa#3457`
+<br></br>
+<br></br>
+21. `~>holdhands <@mention>`: Lick someone ~~kinky~~.
+    * **Example:** `~>lick @Kodehawa#3457`
 
 ## Currency Commands
 
@@ -195,65 +206,83 @@ Do *not* include either of them when executing the command.
     * **Example 1:** `~>profile` will return your own profile and `~>profile @Kodehawa#3457` will return Kodehawa's Profile.
 <br></br>
 <br></br>
-7. `~>profile widgets <ls/Widgets>`: Allows you to customize the look of your Profile (Premium Only)
+6.1. `~>profile stats {@mention}`: Will show all sorts of statistics about your usage of Mantaro's currency.
 <br></br>
 <br></br>
-8. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` Will set your user language to English.
+6.2. `~>profile claimlock`: Locks you from being waifu claimed. Needs a claim key that you can buy from the market.
 <br></br>
 <br></br>
-9. `~>profile stats`: Will show all sorts of statistics about your usage of Mantaro's currency.
+6.3. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
 <br></br>
 <br></br>
-19. `~>profile equip <item>`: Will equip the given Pickaxe or Fishing Rod for automated usage on their respective commands.
+6.4. `~>profile description set <description>`: Allows you to set your profile description.
 <br></br>
 <br></br>
-11. `~>profile timezone <location or timezone/reset>`: Set your profile's time zone. Example: `~>profile timezone GMT+2` will set your timezone to GMT+2 and `~>profile timezone Europe/Berlin` will set your time to what time Berlin in Germany has.
+6.5. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
 <br></br>
 <br></br>
-12. `~>profile displaybadge <badge>`: Set the badge that should Display on your Profile picture when opening your Profile. Example: `~>profile displaybadge Contributor` would display the Contributor badge on your picture (assuming you have it).
+6.6. `~>profile lang <lang code>`: Will set your user language. For instance `~>profile lang en_US` Will set your user language to English.
 <br></br>
 <br></br>
-13. `~>profile hidetag`: Causes the descriminator (#xxxx) of the person you are married to as well as all your waifus, to be hidden.
+6.7. `~>profile widgets <ls/Widgets>`: Allows you to customize the look of your Profile (Premium Only).
 <br></br>
 <br></br>
-14. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
+6.8. `~>profile hidetag`: Causes the descriminator (#xxxx) of the person you are married to as well as all your waifus, to be hidden.
 <br></br>
 <br></br>
-15. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
+7. `~>rep <@mention/username/user tag>`: Give someone Reputation. Example `~>rep @Kodehawa#3457`
 <br></br>
 <br></br>
-16. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
+8. `~>transfer <@mention> <amount>`: Transfer someone money. Example: `~>transfer @Kodehawa#3457 6969` will grant Kodehawa 6969 of your credits.
 <br></br>
 <br></br>
-17. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+9. `~>itemtransfer <@mention> <item emoji> {amount}`: Transfer one of your items to someone else. Example: `~>itemtransfer @Kodehawa#3457 :rose:` will give one of your Roses to Kodehawa. (Emojis can be found by doing ~>market)
 <br></br>
 <br></br>
-18. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}` Returns the Top 10 for various statistics in Mantaro.
+10. `~>opencrate {crate name}`: Open one of your Lootboxes. Requires you to have both a Lootbox and a Key to open it.
+<br></br>
+<br></br>
+11. `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}`: Returns the Top 10 for various statistics in Mantaro.
     * **Example:** `~>leaderboard rep` will return the Top 10 for Reputation
 <br></br>
 <br></br>
-19. `~>balance {@mention/username/user tag}` Returns your current amount of money or the amount of money of the person that was given.
+12. `~>balance {@mention/username/user tag}`: Returns your current amount of money or the amount of money of the person that was given.
 <br></br>
 <br></br>
-20. `~>slots {amount|-useticket {-amount <amount>}}` Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
+13. `~>slots {amount|-useticket {-amount <amount>}}`: Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead by using `~>slots -useticket -amount <amount of tickets to use>`.
 <br></br>
 <br></br>
-21. `~>badges {@mention/username/user tag}` Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
+14. `~>badges {@mention/username/user tag}`: Show a list of your own badges or a list of the badges from the given user. **Keep in mind that Badges are in a very early version and that most of them do not work as of now.**
 <br></br>
 <br></br>
-22. `~>mine {pickaxe}` Use one of your pickaxes to mine minerals.
+15. `~>mine {pickaxe}`: Use one of your pickaxes to mine minerals.
 <br></br>
 <br></br>
-23. `~>useitem <ls/item (-amount <amount>)>`: Allows you to use items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more) Specifying -amount X will use X items instead of just one.
+16. `~>useitem <ls/item (-amount <amount>)>`: Allows you to use items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more) Specifying -amount X will use X items instead of just one.
 <br></br>
 <br></br>
-24. `~>iteminfo <item>`: Provides you with information about an item.
+17. `~>iteminfo <item>`: Provides you with information about an item.
 <br></br>
 <br></br>
-25. `~>fish {rod name}`: Catch fish using one of your fishing rods.
+18. `~>fish {rod name}`: Catch fish using one of your fishing rods.
 <br></br>
 <br></br>
-26. `~>cast {ls/item}`: Cast various items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more).
+19. `~>cast <ls/item>`: Cast various items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more).
+<br></br>
+<br></br>
+20. `~>dailycrate`: Allows you to receive a random crate once per day (Premium only).
+<br></br>
+<br></br>
+21. `~>equip <item name/emoji>`: Allows you to equip an item (Picks or Rods).
+<br></br>
+<br></br>
+22. `~>level {@mention}`: Allows you to check your level or the level of someone else.
+<br></br>
+<br></br>
+23. `~>repair <ls/item>`: Allows you to repair items (Check [Currency 101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101) for more).
+<br></br>
+<br></br>
+24. `~>unequip <pick/rod>`: Allows you to unequip previously equipped items.
 
 ## Game Commands
 
@@ -384,13 +413,13 @@ Do *not* include either of them when executing the command.
 
 ## Info commands
 
-1. `~>about`: Get Mantaro's information.
+1. `~>info`: Get Mantaro's technical information.
 <br></br>
 <br></br>
-2. `~>about credits`: See who contributed to Mantaro.
+2. `~>prefix`: See information about Mantaro's prefix.
 <br></br>
 <br></br>
-3. `~>about patreon`: See who is supporting Mantaro via Patreon.
+3. `~>season`: See information about how to take part in the seasons.
 <br></br>
 <br></br>
 4. `~>avatar {@mention/username/user tag}`: Grab your own avatar or the given person's avatar.
@@ -439,6 +468,9 @@ Do *not* include either of them when executing the command.
 <br></br>
 <br></br>
 19. `~>lang`: Show info on how to change your language and what languages are available.
+<br></br>
+<br></br>
+20. `~>support`: Gives you a link to the support server.
 
 ## Utility Commands
 
@@ -454,49 +486,58 @@ Do *not* include either of them when executing the command.
 3. `~>custom new <name> <response>`: Creates a custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 <br></br>
 <br></br>
-4. `~>custom add <name> <response>`: Adds a reponse to an existing custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
+3.1. `~>custom add <name> <response>`: Adds a reponse to an existing custom command. For further info check [here](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 <br></br>
 <br></br>
-5. `~>custom <remove|rm> <name>`: Removes a custom command.
+3.2. `~>custom import <search>`: Imports a custom command by its name from another guild.
 <br></br>
 <br></br>
-6. `~>custom import <search>`: Imports a custom command by its name from another guild.
+3.3. `~>custom edit <command> <response number> <new content>`: Edit a response of an existing custom command.
 <br></br>
 <br></br>
-7. `~>custom <list|ls>`: Shows all custom commands for this guild. 
+3.4. `~>custom clear`: Clears all custom commands.
 <br></br>
 <br></br>
-8. `~>custom eval`: Evaluates (Simulates) a custom command without creating it.
+3.5. `~>custom raw <name>`: Shows the raw responses of the specified command.
 <br></br>
 <br></br>
-9. `~>custom edit <command> <response number> <new content>`: Edit a response of an existing custom command.
+3.6. `~>custom <list|ls>`: Shows all custom commands for this guild. 
 <br></br>
 <br></br>
-10. `~>custom rename <old command name> <new command name>`: Rename an existing custom command.
+3.7. `~>custom <remove|rm> <name>`: Removes a custom command.
 <br></br>
 <br></br>
-11. `~>custom view <command> <response>`: View a specific response of a custom command
+3.8. `~>custom view <command> <response>`: View a specific response of a custom command
 <br></br>
 <br></br>
-12. `~>dictionary <word>`: Searches for the meaning of the word specified.
+3.9. `~>custom deleteresponse <name> <number>`: Deletes a response from a custom command.
 <br></br>
 <br></br>
-13. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+3.10. `~>custom eval`: Evaluates (Simulates) a custom command without creating it.
 <br></br>
 <br></br>
-14. `~>urban <term>`: Search urban dictionary for something.
+3.11. `~>custom rename <old command name> <new command name>`: Rename an existing custom command.
 <br></br>
 <br></br>
-15. `~>weather <location>`: Shows the current weather in the region specified.
+3.12. `~>custom info <name>`: Shows the information about an specific command.
 <br></br>
 <br></br>
-16. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://i.imgur.com/ak3gDdi.png), [Reminder](https://i.imgur.com/jlzoouM.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+4. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
 <br></br>
 <br></br>
-17.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage/items}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+5. `~>urban <term>`: Search urban dictionary for something.
 <br></br>
 <br></br>
-18.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
+6. `~>weather <location>`: Shows the current weather in the region specified.
+<br></br>
+<br></br>
+7. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://i.imgur.com/ak3gDdi.png), [Reminder](https://i.imgur.com/jlzoouM.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+<br></br>
+<br></br>
+8.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage/items}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
+<br></br>
+<br></br>
+9.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
 
 
 ## Misc Commands
@@ -510,14 +551,8 @@ Do *not* include either of them when executing the command.
 3. `~>iamnot`: Removes a self-assignable role from you.
 <br></br>
 <br></br>
-4. `~>misc reverse <text>`: Reverses the text you specified.
+4. `~>randomfact`: Send a random fact. Duh.
 <br></br>
 <br></br>
-5. `~>misc rndcolor`: Prints you a random hex color.
-<br></br>
-<br></br>
-6. `~>randomfact`: Send a random fact. Duh.
-<br></br>
-<br></br>
-7. `~>createpoll (-options <options1>,<option2>,<option3>,..) (-time <time>) (-name <name>) (-image <url>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
+5. `~>createpoll (-options <options1>,<option2>,<option3>,..) (-time <time>) (-name <name>) (-image <url>)`: Create a poll with options. (The person that created the poll can cancel it by typing `&cancelpoll`)
      * **Example:** `~>createpoll -options Hi,Bye -time 30s -name Test` will create a poll with the options "Hi" and "Bye" with the name "Test" and a timeout of 30 seconds.
