@@ -63,6 +63,7 @@ The information is highly confidential and won't be sold or used by any other pu
 
 3.6.- *Account deletion*: We will delete your account and all the data associated with it on request, done through the support guild or by sending a DM to Kodehawa#3457.
 
+3.7.- **Trading for other bot's credits**: This is usually considered a gray area and not encouraged. You're better off not doing this if you don't wanna risk your account under any circumstances.
 
 -------------------------------
 
