@@ -11,6 +11,7 @@ These include some basic configuration you can do like setting a custom Prefix
 | Type          | Command             | Preview                                     |
 |:---------------:|:---------------------:|:---------------------------------------------:|
 | Custom Prefix | `~>opts prefix set <prefix>` | [Like This](https://i.imgur.com/LPkMAuL.png) |
+| Reset Custom Prefix | `~>opts prefix clear` | [Like This](https://i.imgur.com/JDPKVCC.png) |
 | Restricting Custom<br>Command Creation| `~>opts admincustom true/false`| [Like This](https://i.imgur.com/igMkJ5I.png)|
 | Time Setting for time based commands | `~>opts timedisplay set 12h/24h` | [Like This](https://i.imgur.com/ea8AUeZ.png) |
 | Blacklist a tag from imageboard commands (danbooru etc.) | `~>opts imageboard tags blacklist add <tag>` | [Like This](https://i.imgur.com/7lhsI2B.png) |
