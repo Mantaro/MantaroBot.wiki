@@ -8,7 +8,7 @@ Kodehawa (and the other developers of Mantaro) has developed a Discord(tm) Bot (
 
 By using the bot in any way or triggering the use of its systems you agree to be bound by this Agreement to all of its extent.
 
-This might be change, prior warning, at any time.
+This might be changed, prior warning, at any time.
 
 **By using the bot, either by accessing its commands or using any of its features, you affirm that you have read this agreement, understands it and agrees to be bound by it.**
 
