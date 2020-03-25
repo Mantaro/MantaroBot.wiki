@@ -60,6 +60,7 @@ The information is highly confidential and won't be sold or used by any other pu
 * Why should we trust you.
 
 3.5.- **Money transfers**: It's NOT allowed to exchange credits for real money. If you're caught doing this your profile is on a high risk of being deleted from the database completely without warning. This also comes into play if you're in a server who does that kind of transaction.
+This _includes_ Discord Nitro trades, as some people just tend to send the money through PayPal. Anything that _involves_ any kind of real money is utterly and completely prohibited.
 
 3.6.- **Account deletion**: We will delete your account and all the data associated with it on request, done through the support guild or by sending a DM to Kodehawa#3457.
 
