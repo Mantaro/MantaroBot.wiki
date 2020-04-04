@@ -172,7 +172,7 @@ Do *not* include either of them when executing the command.
     * **Example:** `~>holdhands @Kodehawa#3457`
 <br></br>
 <br></br>
-21. `~>holdhands <@mention>`: Lick someone ~~kinky~~.
+21. `~>lick <@mention>`: Lick someone ~~kinky~~.
     * **Example:** `~>lick @Kodehawa#3457`
 
 ## Currency Commands
