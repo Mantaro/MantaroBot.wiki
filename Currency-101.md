@@ -7,7 +7,7 @@ All of these items (if not outlined otherwise) can be used with `~>useitem <item
 |:-----------:|:-----------:|:-----------:|
 | <img src="https://canary.discordapp.com/assets/771f1b2ac96411a6c12b14ed3d0279ba.svg" width="64"/> | Haste Potion | Can be bought. Allows you to collect more stuff from commands like loot for 2 sessions*. |
 | <img src="https://canary.discordapp.com/assets/2113c50fce3233fa9f9095bae3d314b4.svg" width="64"/> | Milky Potion | Can be bought. Used to clear **all** active potion effects. |
-| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/> | Energy Beverage | Can be bought. Gives less durability loss when mining or fishing. Lasts only 3 mining sessions*. |
+| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/> | Energy Beverage | Can be bought. Gives less durability loss when mining or fishing. Lasts only 3 sessions*. |
 | <img src="https://canary.discordapp.com/assets/deb1db01d54ee99ef50ceccc9aa79bfd.svg" width="64"/> | Mop | Can be bought. Used to clear your current dust level. More details after the casting section. |
 | <img src="https://canary.discordapp.com/assets/4829c20f23f41db51bc88122046d9759.svg" width="64"/> | Waifu Pill | Can be bought. Gives you a significant advantage on mine and fish if one of your waifus (additional info in another section) is valued at over 10 million. Lasts 5 sessions*. |
 | <img src="https://canary.discordapp.com/assets/d9142d48843740db6d3f3f5d2900a1da.svg" width="64"/> | Fishing Bait | Can be bought. Gives you a higher chance of catching fish. |
