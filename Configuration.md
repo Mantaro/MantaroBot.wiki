@@ -44,7 +44,7 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 
 | Type               | Command                                 | Preview                                     |
 |:--------------------:|:-----------------------------------------:|:---------------------------------------------:|
-| Channel            | `~>opts usermessage channel <channel>`           | [Like This](https://i.imgur.com/qVOZGgF.png) |
+| Set a Channel for the Message            | `~>opts usermessage channel <channel>`           | [Like This](https://i.imgur.com/qVOZGgF.png) |
 | Join/Leave Message | `~>opts usermessage leavemessage/joinmessage` or `~>opts leavemessage/joinmessage` | [Like This](https://i.imgur.com/dLo0VAQ.png) |
 | Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | [Like This](https://i.imgur.com/5ftNF7v.png) |
 | Disabling | `~>opts usermessage resetdata` | [Like This](https://i.imgur.com/VSbjJQx.png) |
