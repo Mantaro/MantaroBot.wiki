@@ -2,7 +2,7 @@
 
 I hope you like your time with it, in this page you'll find quite a lot of information in regards on how to use it.
 
-If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>`
+If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <> :P)
 
 Use the links below to navigate to the section you would like to know more of.
 
