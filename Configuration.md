@@ -89,13 +89,9 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Add blacklisted word to logs | `opts modlog blacklistwords add <word>` | N/A |
 | Remove blacklisted word to logs | `opts modlog blacklistwords remove <word>` | N/A |
 | Set a custom format for edited messages | `~>opts logs editmessage <message>` or `~>opts editmessage <message>` | [Like This](https://i.imgur.com/rvfovrK.png) |
-| Remove custom format for edited messages | To be documented | N/A |
 | Set a custom format for deleted messages | `~>opts logs deletemessage <message>` or `~>opts deletemessage <message>` | [Like This](https://i.imgur.com/MVM8nwN.png) |
-| Remove custom format for deleted messages | To be documented | N/A |
 | Set custom message for bans | `~>opts logs banmessage` or `~>opts banmessage` | [Like This](https://i.imgur.com/75Vmujs.png) |
-| Remove custom message for bans | To be documented | N/A |
 | Set custom message for unbans | `~>opts logs unbanmessage` or `~>opts unbanmessage` | [Like This](https://i.imgur.com/XDUTZKH.png) |
-| Remove custom message for unbans | To be documented | N/A |
 
 ## Disabling Commands & Channels & Categories
 | Type               | Command                                 | Preview                                     |
