@@ -10,6 +10,7 @@
 - The ability to queue Youtube & Twitch streams.
 - No queue limit, queue as many songs as you may like.
 - Access to premium crate drops from mine and fish.
+- Access to dailycrate.
 - Ability to customize your User Profile.
 - A Donator badge for your Profile.
 
