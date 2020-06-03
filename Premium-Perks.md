@@ -91,7 +91,7 @@ If you donated via paypal simply poke us and we will create the proper amount of
 ### Donation methods
 
 - Patreon: <http://patreon.com/mantaro>
-- Paypal: <http://paypal.me/mantarobot>
+- Paypal: <https://www.paypal.me/kodemantaro>
 
 ### Note:
 - To allow the patreon bot to join a guild we will need that guilds ID (unique identifier). You don't know how to get those?
