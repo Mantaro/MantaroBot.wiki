@@ -104,11 +104,11 @@ You can also make use of slot tickets which you can buy from the market. You can
 
 ## Mine
 Mining allows you to make some profit by (auto)selling some minerals.\
-You can start mining after you equip a pickaxe using `~>equip <name of pickaxe>`. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff, yield more money and give a chance to find more items. Some of these items can be used in casting.
+You can start mining after you equip a pickaxe using `~>equip <name of pickaxe>`. You will gain a random amount of credits or be met with your pickaxe breaking. Additionally you may find some additional items a list of which can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#mining) where better pickaxes have a chance of dropping better stuff, yield more money and give a chance to find more items. Some of these items can be used in casting. Each time you mine you will get anywhere from 3 to 5 Mining XP.
 
 ## Fish
 Fish is similar to mine, you can use it after you equip a fishing rod using `~>equip <name of fishing rod>`.\
-You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will can yield better items, yield more money and a chance to find more items. Some of these items can be used in casting.
+You will find a random fish which you can either collect or sell, with some luck you will also find other items or rare fish which are all outlined [here](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items#fishing) where better fishing rods will can yield better items, yield more money and a chance to find more items. Some of these items can be used in casting. Each time you fish you will get anywhere from 3 to 5 Fishing XP.
 
 ## Games
 Mantaro offers 3 types of games which can each earn you a little bit of money.\
