@@ -324,12 +324,12 @@ Do *not* include either of them when executing the command.
 <br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag). 
 <br></br>
 <br></br>
-5. `~>yandere <tag> <rating*> {additional Tags}` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
+5. `~>yandere <tag/rating*> {additional Tags}` Returns an image from yandere with a specific tag and rating (Can only be used if the channel it's used in is marked as NSFW due to improper rating of the webpage). 
     * **Example:** `~>yandere Flat safe` Will send a random image with the Flat tag with a safe rating.
 <br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).  
 <br></br>
 <br></br>
-6. `~>danbooru <tag> <rating*> {additional Tags}` Returns an image from danbooru. 
+6. `~>danbooru <tag/rating*> {additional Tags}` Returns an image from danbooru. 
     * **Example:** `~>danbooru Flat safe` Will send a random image with the Flat tag with a safe rating.
 <br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).  
 <br></br>
@@ -339,7 +339,7 @@ Do *not* include either of them when executing the command.
 <br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag).
 <br></br>
 <br></br>
-8. `~>konachan <tag> <rating*> {additional Tags}` Returns an image from safebooru.
+8. `~>konachan <tag/rating*> {additional Tags}` Returns an image from safebooru.
     * **Example:** `~>konachan Flat safe` Will send a random image with the Flat tag with a safe rating.
 <br></br>(You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.).   
 
