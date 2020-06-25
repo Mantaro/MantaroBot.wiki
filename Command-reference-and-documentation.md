@@ -373,11 +373,12 @@ Do *not* include either of them when executing the command.
 8. `~>love <@mention> {@mention]`: Calculate the love between two people.
 <br></br>
 <br></br>
-9. `~>waifu {stats/claim @mention/unclaim @mention/buyslot}`: Manage your waifus.
+9. `~>waifu {stats/claim @mention/unclaim @mention/buyslot/optout}`: Manage your waifus.
     * **Example 1:** `~>waifu` Will show all waifus you have claimed.
     * **Example 2:** `~>waifu claim @mention` Will claim the person you mentioned if not already claimed.
     * **Example 3:** `~>waifu unclaim @mention` Will inclaim the person you mentioned if already claimed. You can also use User ID's to unclaim people you do not share servers with. You can unclaim "Unknown Users" by appending -unknown.
     * **Example 4:** `~>waifu buyslot` Allows you to expand your waifu slots up to 20.
+    * **Example 5:** `~>waifu optout` Allows you to opt out **completely** from the waifu command. **YOU CANNOT UNDO THIS**. You will become unclaimable and you wont be able to claim people either.
 
 ## Moderation Commands
 *All of the following commands require admin permissions. These commands also work in all channels even if you disabled the channel via ~>opts.*
