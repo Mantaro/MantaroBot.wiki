@@ -1,4 +1,4 @@
-# Into
+# Intro
 In order to use any of these you will have to type *exactly* what you see under the first bulletin every time, whether it is custom commands, level up messages or welcome messages. So if you for instance want the author username in a custom command you would type *exactly* $(event.author.username).
 # Modifiers for welcome/leave messages:
 * **[All of the guild modifiers below](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#guild-modifiers)**
@@ -51,10 +51,11 @@ In order to use any of these you will have to type *exactly* what you see under 
 * **$(event.guild.owner.avatar)**:
     * This will return the avatar url of the guild owner of the guild the command was used in.
 * **$(event.guild.region)**:
-    * This will return the Voice Region of the guild the command was used in
-
+    * This will return the Voice Region of the guild the command was used in.
 * **$(event.guild.totalusers)**:
-    * This will return the ammount of users inside the guild the command was used in
+    * This will return the ammount of users inside the guild the command was used in.
+* **$(event.guild.icon)**:
+    * This will return the url of the guild icon.
 
 ## Me (Mantaro) modifiers:
 
@@ -93,6 +94,8 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the id (unique identifier) of the command user.
 * **$(event.author.avatar)**:
     * This will return the avatar URL of the command user.
+* **$(event.author.nickname)**:
+    * This will return the nickname of the user that is using the command (If the user has no nickname it returns their name).
 
 ## Message modifiers:
 
@@ -102,6 +105,8 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the raw content of the message. (Does not include prefix and command name)
 * **$(event.message.stripped)**:
     * This will return the stripped (no mentions) content of the message. (Does not include prefix and command name)
+* **$(event.message.mentionnames)**:
+    * This will return the names of everyone mentioned on the command.
 
 ## Channel modifiers:
 * **$(event.channel)**:
