@@ -295,13 +295,7 @@ Do *not* include either of them when executing the command.
     * **Example 6:** `~>game multiple trivia {@mention(s)/@role(s)} 10 -diff hard` will start 10 instances of the trivia game all with a hard difficulty.
 <br></br>
 <br></br>
-2. `~>osustats <recent/best/user> <player> {-mode <number>}`: Returns some Osu Stats.
-    * **Example 1:** `~>osustats user xasuma` will return the player stats of xasuma.
-    * **Example 2:** `~>osustats recent xasuma` will return the most recent song stats of xasuma.
-    * **Example 2:** `~>osustats best xasuma` will return the best song stats of xasuma.
-<br></br>
-<br></br>
-3. `~>trivia {easy/medium/hard} {@mention(s)/@role(s)}`: Asks for the answer to a random trivia question
+2. `~>trivia {easy/medium/hard} {@mention(s)/@role(s)}`: Asks for the answer to a random trivia question
     * **Example 1:** `~>trivia` will start a trivia game with only you.
     * **Example 2:** `~>trivia @Kodehawa#3457` will start a trivia game with you and Kodehawa.
     * **Example 3:** `~>trivia @Members` will start a trivia game with you and everyone in the role called Members.
@@ -462,16 +456,13 @@ Do *not* include either of them when executing the command.
 16.  `~>donate`: Shows all of Mantaro's donation methods.
 <br></br>
 <br></br>
-17.  `~social`: Shows Mantaro's various social media accounts.
+17.  `~>roleinfo {role name}`: Shows info about a given role or your highest role.
 <br></br>
 <br></br>
-18.  `~>roleinfo {role name}`: Shows info about a given role or your highest role.
+18. `~>lang`: Show info on how to change your language and what languages are available.
 <br></br>
 <br></br>
-19. `~>lang`: Show info on how to change your language and what languages are available.
-<br></br>
-<br></br>
-20. `~>support`: Gives you a link to the support server.
+19. `~>support`: Gives you a link to the support server.
 
 ## Utility Commands
 
@@ -530,16 +521,13 @@ Do *not* include either of them when executing the command.
 5. `~>urban <term>`: Search urban dictionary for something.
 <br></br>
 <br></br>
-6. `~>weather <location>`: Shows the current weather in the region specified.
+6. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://i.imgur.com/ak3gDdi.png), [Reminder](https://i.imgur.com/jlzoouM.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
 <br></br>
 <br></br>
-7. `~>remindme <reminder|list|cancel> -time <time>`: Reminds you of something after the given time ran out. Example: [Execution](https://i.imgur.com/ak3gDdi.png), [Reminder](https://i.imgur.com/jlzoouM.png). Using `~>remindme list` will show you all reminders pending and `~>remindme cancel` will allow you to cancel one of them.
+7.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage/items}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
 <br></br>
 <br></br>
-8.  `~>wiki {opts/custom/faq/commands/modifiers/badges/tos/usermessage/items}`: Will link you to the respective GitHub wiki pages. Example: `~>wiki commands` will link you to the page you are currently looking at. 
-<br></br>
-<br></br>
-9.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
+8.  `~>activatekey <key>`: Will use a premium key to make either you or the guild premium (Whenever it will be you or the guild is determined by the key itself).
 
 
 ## Misc Commands
