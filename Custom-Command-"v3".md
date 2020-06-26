@@ -19,7 +19,7 @@ A general thing to understand is that in order to use v3 you will *have* to prep
 *   `~>custom import <name>` Allows you to import a custom command from another server you are in.
 
 # Simple Commands
-Okay so let's start off super simple by just creating a very easy custom command.\
+Okay so let's start off super simple by just creating a very easy custom command.
 
 ![](https://i.imgur.com/7drG29o.png)
 
