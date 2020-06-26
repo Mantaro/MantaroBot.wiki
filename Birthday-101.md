@@ -19,6 +19,8 @@ Once again there's a couple of things to keep in mind.
 *   If your role name has spaces on it (it's not a single word) then you have to type the name in quotes. "Just like this"
 *   If your role name has special characters on it know that Mantaro at times does not recognize them and will fail the command because of them. You can rename the role so it does not have special characters, setup the announcer and then rename your role back.
 
+# How to setup a custom birthday message?
+
 
 
 
