@@ -34,7 +34,7 @@ To use them you just have to type the modifier wherever you want it to be in you
 Important things to keep in mind:
 
 *   **You cannot mention roles or @everyone**. This is intentional. The reason for this is that each birthday message is its own individual message, meaning that if you have several people with the same birthday, there would be several messages and in consequence several mentions.
-*   The size of your message is limited by Discord's own message limit.
+*   The size of your message is limited by Discord's own message limit (2000 characters - 26 characters from the command - 2 characters from the default prefix (this one can vary if you have a custom prefix)).
 
 
 
