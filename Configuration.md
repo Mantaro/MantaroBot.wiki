@@ -21,7 +21,7 @@ These include some basic configuration you can do like setting a custom Prefix
 
 
 ## Birthday Announcer
-These are the commands you can use to allow/edit the Birthday Announcer.
+These are the commands you can use to allow/edit the Birthday Announcer. You can check our birthday announcer tutorial [here](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101).
 
 | Type          | Command             | Preview                                     |
 |:---------------:|:---------------------:|:---------------------------------------------:|
