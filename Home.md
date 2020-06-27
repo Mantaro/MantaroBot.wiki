@@ -15,6 +15,7 @@ Use the links below to navigate to the section you would like to know more of.
 ## Configuration
 #### [Server Conf.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
 #### [Welcome/Leave Message Conf.](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
+#### [Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)
 
 ## Custom Commands
 #### [Custom commands "v3"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-%22v3%22)
