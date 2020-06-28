@@ -112,6 +112,7 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Allow a role to use a specific command | `~>opts server role specific allow <command> <role name>` or `~>opts role specific enable <role name>` | [Like This](https://i.imgur.com/eOCMYOg.png) |
 | Disallow a role to use a whole category | `~>opts category role specific disable <category> <role name>` | [Like This](https://i.imgur.com/dzkot4K.png) |
 | Allow a role to use a whole category | `~>opts category role specific enable <category> <role name>` | [Like This](https://i.imgur.com/MdFKFiq.png) |
+| Disable/Enable game lobby/multiple | `->opts commands lobby disable/enable` | [Like This](https://i.imgur.com/GaxVAKl.png) |
 
 ### Note on disabling (Disabling Priority)
 Please keep in mind that if you disable a category on a specific channel (\~>opts category specific disable), let's say currency, and you then enable a command in that category in that channel (\~>opts server command specific allow), let's say loot, it will *NOT* work again. In general the following holds true:
