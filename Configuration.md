@@ -89,9 +89,13 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Add blacklisted word to logs | `opts modlog blacklistwords add <word>` | N/A |
 | Remove blacklisted word to logs | `opts modlog blacklistwords remove <word>` | N/A |
 | Set a custom format for edited messages | `~>opts logs editmessage <message>` or `~>opts editmessage <message>` | [Like This](https://i.imgur.com/rvfovrK.png) |
+| Reset the format for edited messages | `~>opts logs editmessage reset` | [Like This](https://i.imgur.com/sHX8Tx5.png) |
 | Set a custom format for deleted messages | `~>opts logs deletemessage <message>` or `~>opts deletemessage <message>` | [Like This](https://i.imgur.com/MVM8nwN.png) |
-| Set custom message for bans | `~>opts logs banmessage` or `~>opts banmessage` | [Like This](https://i.imgur.com/75Vmujs.png) |
-| Set custom message for unbans | `~>opts logs unbanmessage` or `~>opts unbanmessage` | [Like This](https://i.imgur.com/XDUTZKH.png) |
+| Reset the format for deleted messages | `~>opts logs deletemessage reset` | [Like This](https://i.imgur.com/PLtcBCB.png) |
+| Set custom message for bans | `~>opts logs banmessage <message>` or `~>opts banmessage <message>` | [Like This](https://i.imgur.com/75Vmujs.png) |
+| Reset the format for ban messages | `~>opts logs banmessage reset` | [Like This](https://i.imgur.com/og05FB7.png) |
+| Set custom message for unbans | `~>opts logs unbanmessage <message>` or `~>opts unbanmessage <message>` | [Like This](https://i.imgur.com/XDUTZKH.png) |
+| Reset the format for unban messages | `~>opts logs unbanmessage reset` | [Like This](https://i.imgur.com/8hVievx.png) |
 
 ## Disabling Commands & Channels & Categories
 | Type               | Command                                 | Preview                                     |
