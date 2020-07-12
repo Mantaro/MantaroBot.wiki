@@ -467,7 +467,7 @@ Do *not* include either of them when executing the command.
 ## Utility Commands
 
 1. `~>birthday <date/remove/month {number/list}>`: Set/Remove your own birthday or show everyone with a birthday this month.
-    * **Example 1:** `~>birthday 01-02-2017` will set your birthday to 1st of Feburary 2017.
+    * **Example 1:** `~>birthday 01-02` will set your birthday to 1st of Feburary.
     * **Example 2:** `~>birthday remove` will remove your current birthday.
     * **Example 3:** `~>birthday month 10` will show all birthdays of the 10th month in the server you are on.
     * **Example 4:** `~>birthday list` will show the birthdays of everyone in the server.
