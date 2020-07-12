@@ -2,7 +2,7 @@
 The Birthday Announcer is a function in Mantaro that allows her to send a birthday message to celebrate someone's birthday. Mantaro will send a message in the specified channel for each user and will provide them with the specified birthday role for that day.
 
 ## Important commands
-*   `~>birthday <date>` Allows you to specify your birthday (dd-mm-yyyy format).
+*   `~>birthday <date>` Allows you to specify your birthday (dd-mm format).
 *   `~>opts birthday enable <channel name> <role name>` Allows you to setup the Birthday Announcer.
 *   `~>opts birthday message set <message>` Allows you to set a Custom Birthday Message.
 
