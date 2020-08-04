@@ -135,13 +135,10 @@ Do *not* include either of them when executing the command.
     * **Example:** `~>meow` or `~>meow @Kodehawa#3457`
 <br></br>
 <br></br>
-13. `~>greet`: Send a greeting in a random langauge.
+13. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
 <br></br>
 <br></br>
-14. `~>tsundere`: Deny that you are cute ~~like me (Lars)~~.
-<br></br>
-<br></br>
-15. `~>pout <@mention>`: Pout at someone on the server 
+14. `~>pout <@mention>`: Pout at someone on the server 
     * **Example:** `~>pout @Kodehawa#3457`
 <br></br>
 <br></br>
