@@ -9,6 +9,7 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ## Information Collection and Use
 We only collect the data you give us through the bot usage. Exceptions to this include levels and other passive methods of gaining levels, like the amount of times you've been claimed.
+Welcome messages and such are only stored for the purpose of actually giving the welcome message and nothing else. Same goes for all of the data you give the bot, which is only used to provide the service you need.
 
 The only personally identifiable information we collect is your date of birth, which you have to give the bot by yourself if you want to have your birthday set.
 
