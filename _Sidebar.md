@@ -7,6 +7,7 @@ Hope you have a good day!
 
 ## Basics
 **[Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)**\
+**[Privacy Policy](https://github.com/Mantaro/MantaroBot/wiki/Privacy-Policy)**\
 **[Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)**\
 **[Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)**\
 **[FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)**
