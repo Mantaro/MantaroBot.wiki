@@ -8,7 +8,9 @@ The terms used in this Privacy Policy have the same meanings as in our Terms and
 
 ## Information Collection and Use
 We only collect the data you give us through the bot usage. Exceptions to this include levels and other passive methods of gaining levels, like the amount of times you've been claimed.
+
 The only personally identifiable information we collect is your date of birth, which you have to give the bot by yourself if you want to have your birthday set.
+
 We save your data securely and the user identifier is the unique user ID (snowflake) Discord gives you.
 
 
@@ -21,6 +23,7 @@ We do not collect any personal information, except for your date of birth, which
 
 ## Website
 The website is literally a static page with no code except markdown [(I'm not kidding, source here)](https://github.com/Mantaro/mantaro.github.io), so you can be sure we do not put Google's analytics or whatever analytics method people use now.
+
 We *do* have Cloudflare's analytics, but that's because the page is routed through Cloudflare to prevent DDOS attacks.
 
 
