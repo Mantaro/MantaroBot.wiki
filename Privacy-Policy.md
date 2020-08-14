@@ -13,7 +13,7 @@ The only personally identifiable information we collect is your date of birth, w
 
 We save your data securely and the user identifier is the unique user ID (snowflake) Discord gives you.
 
-Anything stated here can be reviewed on the [source](https://github.com/Mantaro/MantaroBot). If I missed something important, scroll down to the "contact us" area and let us know.
+Anything stated here can be reviewed on the [source](https://github.com/Mantaro/MantaroBot). If we missed something important, scroll down to the "contact us" area and let us know.
 
 
 ## Log Data
