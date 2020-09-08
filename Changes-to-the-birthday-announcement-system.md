@@ -17,7 +17,8 @@ As with the last one, we can resume the need for this change in a single paragra
 ## **The need for change**
 
 A few months ago, Discord introduced [Gateway Intents](https://discord.com/developers/docs/topics/gateway#gateway-intents), which Mantaro is now using.
-This change made a bot unable to use chunking, which is what we used to cache all members on startup, to combat this we're not using GUILD_PRESENCES to cache users as needed, which populates the member cache fairly quickly.
+This change made a bot unable to use chunking, which is what we used to cache all members on startup: to combat this we're not using GUILD_PRESENCES to cache users as needed, which populates the member cache fairly quickly.
+
 This change introduced one issue, though: There were *privileged* intents, that you needed to apply to. Mantaro got approved for GUILD_MEMBERS (else welcome/leave messages would have to go), but not for GUILD_PRESENCES (because we only use it for caching), which meant that permanent cache had to go, eventually, and that eventually had to be before the deprecation date of October 2020.
 
 
@@ -26,6 +27,7 @@ This change introduced one issue, though: There were *privileged* intents, that 
 A month ago (August 2020) we started working on a way for Mantaro to work without a permanent, on-startup cache of all members:
 Turns out this wasn't exactly easy, since the bot made a LOT of assumptions about users being in cache, which caused quite a few issues when a user wasn't in cache (things as simple as looking up a profile or running a custom command would give an unexpected exception).
 Well, we had to start working.
+
 [Kodehawa opened PR 342](https://github.com/Mantaro/MantaroBot/pull/342), which tracked the removal of PRESENCE_UPDATE as needed to operate the bot.
 As you can see by the amount of lines change and custom implementations needed to make the bot assumptions about users stay true were significant, with about ~2k worth of line changes (the entirety of Mantaro's codebase is about 30k lines of code, so it isn't all of the bot, at least).
 
@@ -45,6 +47,7 @@ The second issue was big: we *can't* create a guildMap by retrieving all members
 Eventually we came up with a solution: make the users themselves create the map.
 This involves users themselves "approving" the server to display their birthday, which adds them to a property called allowedBirthdays in GuildData: this all means that the old guildMap is replaced by the user ids on the allowedBirthdays map on GuildData.
 Phew. No useless requests done to Discord! 
+
 But you're seeing this because nobody got announced and this page was on the warning message, right?
 Yeah. That is because you need to make your users aware they now have to run `~>birthday server allow` to allow the server they're running the command on to announce their birthday as set on the profile.
 
