@@ -56,6 +56,7 @@ In short:
 
 Eventually we came up with a solution: make the users themselves create the map.
 This involves users themselves "approving" the server to display their birthday, which adds them to a property called allowedBirthdays in GuildData: this all means that the old guildMap is replaced by the user ids on the allowedBirthdays map on GuildData.
+
 Phew. No useless requests done to Discord! 
 
 This tackles the issue above, because now the ids are associated with the server at the user's request on the GuildData object.
