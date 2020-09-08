@@ -1,4 +1,4 @@
-**Changes to the birthday system on Mantaro**
+This information is valid for the change done after Mantaro version 5.5.6-1 (so, in 5.6.0)
 
 If you're reading this, is probably either because you're curious, no birthdays popped on your servers or you saw the notice on the Mantaro server, in either case, don't fear, you're safe, and nothing broke. 
 
