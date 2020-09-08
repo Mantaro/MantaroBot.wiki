@@ -37,7 +37,7 @@ There were two issues with this change:
 1. Mute handler assumed a user was in cache
 2. Birthday handling created a so-called guildMap with all of the cached users of the guild
 
-The first issue was fairly issue to tackle by just retrieving the user, as not too many people get muted.
+The first issue was fairly easy to tackle by just retrieving the user, as not too many people get muted.
 The second issue was big: we *can't* create a guildMap by retrieving all members: this would create 40 million requests to discord in a minute! That's silly big!
 
 In short:
