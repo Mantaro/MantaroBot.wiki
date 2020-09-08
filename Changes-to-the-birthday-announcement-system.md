@@ -23,7 +23,7 @@ This change introduced one issue, though: There were *privileged* intents, that 
 
 ## **The change**
 
-A month ago we started working on a way for Mantaro to work without a permanent, on-startup cache of all members:
+A month ago (August 2020) we started working on a way for Mantaro to work without a permanent, on-startup cache of all members:
 Turns out this wasn't exactly easy, since the bot made a LOT of assumptions about users being in cache, which caused quite a few issues when a user wasn't in cache (things as simple as looking up a profile or running a custom command would give an unexpected exception).
 Well, we had to start working.
 [Kodehawa opened PR 342](https://github.com/Mantaro/MantaroBot/pull/342), which tracked the removal of PRESENCE_UPDATE as needed to operate the bot.
