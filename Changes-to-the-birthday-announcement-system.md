@@ -7,7 +7,7 @@ If you're reading this, is probably either because you're curious, no birthdays 
 
 **To summarize the change: Now users need to allow the announcement of their birthday in a per-server basis, by using the command `~>birthday server allow`**. Just announce this with a ping and you should be fine.
 
-If you're interesting on the technical aspect of this, why it came to be and why this was needed, you can keep reading, but it's gonna include a ton of technical details that might fly over your head.
+If you're interested on the technical aspect of this, why it came to be and why this was needed, you can keep reading, but it's gonna include a ton of technical details that might fly over your head.
 
 As with the last one, we can summarize the need for this change in a single paragraph: We can't cache all users anymore due to discord nerfing the stuff needed to do so, so we don't know what users are in a server, which made for the need to users to opt-in themselves, to create a map of which users need to be announced.
 
