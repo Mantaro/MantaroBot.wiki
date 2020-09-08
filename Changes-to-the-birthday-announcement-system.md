@@ -29,7 +29,7 @@ Turns out this wasn't exactly easy, since the bot made a LOT of assumptions abou
 Well, we had to start working.
 
 [Kodehawa opened PR 342](https://github.com/Mantaro/MantaroBot/pull/342), which tracked the removal of PRESENCE_UPDATE as needed to operate the bot.
-As you can see by the amount of lines change and custom implementations needed to make the bot assumptions about users stay true were significant, with about ~2k worth of line changes (the entirety of Mantaro's codebase is about 30k lines of code, so it isn't all of the bot, at least).
+As you can see by the amount of lines change and custom implementations needed to make the bot assumptions about users stay true, the changes were significant, with about ~2k worth of line changes (the entirety of Mantaro's codebase is about 30k lines of code, so it isn't all of the bot, at least).
 
 
 ## **The issues**
