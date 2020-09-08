@@ -3,13 +3,13 @@
 
 ## **Introduction**
 
-If you're reading this, is probably either because you're curious, no birthdays popped on your servers or you saw the notice on the Mantaro server, in either case, don't fear, you're safe, and nothing broke. 
+If you're reading this, is probably either because you're curious, no birthdays popped on your servers or you saw the notice on the Mantaro server, in either case, don't fear: you're safe, and nothing broke. 
 
 **To summarize the change: Now users need to allow the announcement of their birthday in a per-server basis, by using the command `~>birthday server allow`**. Just announce this with a ping and you should be fine.
 
 If you're interested on the technical aspect of this, why it came to be and why this was needed, you can keep reading, but it's gonna include a ton of technical details that might fly over your head.
 
-As with the last one, we can summarize the need for this change in a single paragraph: We can't cache all users anymore due to discord nerfing the stuff needed to do so, _so we don't know what users are in a server_, which was needed to see what users of what server we announced, which made for the need to users to opt-in themselves, to create a map of which users need to be announced.
+**TL;DR:** We can't cache all users anymore due to discord nerfing the stuff needed to do so, _so we don't know what users are in a server_, which was needed to see what users of what server we announced, which made for the need to users to opt-in themselves, to create a map of which users need to be announced per-server.
 
 
 
@@ -42,8 +42,9 @@ The second issue was big: we *can't* create a guildMap by retrieving all members
 
 In short:
 1. BirthdayTask is a global task.
-2. We no longer store all members of all guilds in memory (which was what the cache did)
-3. Even if we know which users have a birthday today, we have no clue in *what server* they're in without making a request to discord.
+2. We have 500k guilds which *may* have members having a birthday today.
+3. We no longer store all members of all guilds in memory (which was what the cache did), which means we have no clue of *what members are where*
+4. Even if we know which users have a birthday today, we have no clue in *what server* they're in without making a request to discord.
 
 
 ## **The solution?**
