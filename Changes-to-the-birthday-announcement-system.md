@@ -16,7 +16,7 @@ As with the last one, we can summarize the need for this change in a single para
 ## **The need for change**
 
 A few months ago, Discord introduced [Gateway Intents](https://discord.com/developers/docs/topics/gateway#gateway-intents), which Mantaro is now using.
-This change made a bot unable to use chunking, which is what we used to cache all members on startup: to combat this we're not using GUILD_PRESENCES to cache users as needed, which populates the member cache fairly quickly.
+This change made a bot unable to use chunking, which is what we used to cache all members on startup, so to combat this we used to use GUILD_PRESENCES to cache users as needed (before PR #342), which populates the member cache fairly quickly.
 
 This change introduced one issue, though: There were *privileged* intents, that you needed to apply to. Mantaro got approved for GUILD_MEMBERS (else welcome/leave messages would have to go), but not for GUILD_PRESENCES (because we only use it for caching), which meant that permanent cache had to go, eventually, and that eventually had to be before the deprecation date of October 2020.
 
