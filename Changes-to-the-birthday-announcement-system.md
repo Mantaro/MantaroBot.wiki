@@ -39,9 +39,11 @@ There were two issues with this change:
 2. Birthday handling created a so-called guildMap with all of the cached users of the guild
 
 The first issue was fairly easy to tackle by just retrieving the user, as not too many people get muted.
+
 The second issue was big: we *can't* create a guildMap by retrieving all members: this would create 40 million requests to discord in a minute! That's silly big!
 
 Neither can we retrieve all users in a guild by doing one request per guild, as that would create ~500k requests in a minute, which is also silly big and would surely get us either API banned or Cloudflare banned.
+
 
 In short:
 1. BirthdayTask is a global task.
