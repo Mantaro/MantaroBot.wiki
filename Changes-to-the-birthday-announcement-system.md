@@ -4,24 +4,32 @@ If you're reading this, is probably either because you're curious, no birthdays 
 
 **To resume the change: Now users need to allow the announcement of their birthday in a per-server basis, by using the command `~>birthday server allow`**. Just announce this with a ping and you should be fine.
 
+
 *If you're interesting on the technical aspect of this, why it came to be and why this was needed, you can keep reading, but it's mostly gonna include a ton of technical details.*
 As with the last one, we can resume the need for this change in a single paragraph: We can't cache all users anymore due to discord nerfing the stuff needed to do so, so we don't know what users are in a server, which made for the need to users to opt-in themselves, to create a map of which users need to be announced.
 
+
 * * *
 
+
 **The need for change**
+
 A few months ago, Discord introduced [Gateway Intents](https://discord.com/developers/docs/topics/gateway#gateway-intents), which Mantaro is now using.
 This change made a bot unable to use chunking, which is what we used to cache all members on startup, to combat this we're not using GUILD_PRESENCES to cache users as needed, which populates the member cache fairly quickly.
 This change introduced one issue, though: There were *privileged* intents, that you needed to apply to. Mantaro got approved for GUILD_MEMBERS (else welcome/leave messages would have to go), but not for GUILD_PRESENCES (because we only use it for caching), which meant that permanent cache had to go, eventually, and that eventually had to be before the deprecation date of October 2020.
 
+
 **The change**
+
 A month ago we started working on a way for Mantaro to work without a permanent, on-startup cache of all members:
 Turns out this wasn't exactly easy, since the bot made a LOT of assumptions about users being in cache, which caused quite a few issues when a user wasn't in cache (things as simple as looking up a profile or running a custom command would give an unexpected exception).
 Well, we had to start working.
 [Kodehawa opened PR 342](https://github.com/Mantaro/MantaroBot/pull/342), which tracked the removal of PRESENCE_UPDATE as needed to operate the bot.
 As you can see by the amount of lines change and custom implementations needed to make the bot assumptions about users stay true were significant, with about ~2k worth of line changes (the entirety of Mantaro's codebase is about 30k lines of code, so it isn't all of the bot, at least).
 
+
 **The issues**
+
 There were two issues with this change:
 1. Mute handler assumed a user was in cache
 2. Birthday handling created a so-called guildMap with all of the cached users of the guild
@@ -29,21 +37,29 @@ There were two issues with this change:
 The first issue was fairly issue to tackle by just retrieving the user, as not too many people get muted.
 The second issue was big: we *can't* create a guildMap by retrieving all members: this would create 40 million requests to discord in a minute! That's silly big!
 
+
 **The solution?**
+
 Eventually we came up with a solution: make the users themselves create the map.
 This involves users themselves "approving" the server to display their birthday, which adds them to a property called allowedBirthdays in GuildData: this all means that the old guildMap is replaced by the user ids on the allowedBirthdays map on GuildData.
 Phew. No useless requests done to Discord! 
 But you're seeing this because nobody got announced and this page was on the warning message, right?
 Yeah. That is because you need to make your users aware they now have to run `~>birthday server allow` to allow the server they're running the command on to announce their birthday as set on the profile.
 
+
 **Conclusion**
+
 This wasn't exactly an easy change, as many servers will be affected by this, but at the same time this creates two benefits:
 1. The time to loop through the users that need to be assigned will be decreased tenfold.
 2. The user's privacy is enhanced by making them aware and in control of which servers to allow to notify their birthday.
 
+
 **Random other improvements done**
+
 1. We no longer send one message per birthday, instead we attempt to send one message and if such message is bigger than 2000 characters, it's split on the latest new line it can be split to, and sent in multiple messages, but we avoid sending one message *per* birthday.
 2. Due to this change and us not tracking PRESENCE_UPDATE anymore, nor caching all users, the memory and CPU usage of the bot goes down *significantly*: what took us 90GB of RAM and a ton of CPU time to mantain is now down to about 40GB of RAM and minimal CPU usage due to not having to process and serialize hundreds of thousands of PRESENCE_UPDATE payloads anymore.
+
+
 
 Love you all, and thanks for using Mantaro!
 -- Kodehawa
