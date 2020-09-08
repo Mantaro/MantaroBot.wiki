@@ -64,4 +64,5 @@ This wasn't exactly an easy change, as many servers will be affected by this, bu
 
 
 Love you all, and thanks for using Mantaro!
+
 -- Kodehawa
