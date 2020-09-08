@@ -41,8 +41,9 @@ The first issue was fairly issue to tackle by just retrieving the user, as not t
 The second issue was big: we *can't* create a guildMap by retrieving all members: this would create 40 million requests to discord in a minute! That's silly big!
 
 In short:
-1. We no longer store all members of all guilds in memory (which was what the cache did)
-2. Even if we know which users have a birthday today, we have no clue in *what server* they're in without making a request to discord.
+1. BirthdayTask is a global task.
+2. We no longer store all members of all guilds in memory (which was what the cache did)
+3. Even if we know which users have a birthday today, we have no clue in *what server* they're in without making a request to discord.
 
 
 ## **The solution?**
