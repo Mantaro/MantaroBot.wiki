@@ -63,6 +63,8 @@ This tackles the issue above, because now the ids are associated with the server
 But you're seeing this because nobody got announced and this page was on the warning message, right?
 Yeah. That is because you need to make your users aware they now have to run `~>birthday server allow` to allow the server they're running the command on to announce their birthday as set on the profile.
 
+## **Quirks**
+If a user leaves the server their entry will be deleted from allowedBirthdays, making the need for them to allow the server again.
 
 ## **Conclusion**
 
