@@ -40,12 +40,18 @@ There were two issues with this change:
 The first issue was fairly issue to tackle by just retrieving the user, as not too many people get muted.
 The second issue was big: we *can't* create a guildMap by retrieving all members: this would create 40 million requests to discord in a minute! That's silly big!
 
+In short:
+1. We no longer store all members of all guilds in memory (which was what the cache did)
+2. Even if we know which users have a birthday today, we have no clue in *what server* they're in without making a request to discord.
+
 
 ## **The solution?**
 
 Eventually we came up with a solution: make the users themselves create the map.
 This involves users themselves "approving" the server to display their birthday, which adds them to a property called allowedBirthdays in GuildData: this all means that the old guildMap is replaced by the user ids on the allowedBirthdays map on GuildData.
 Phew. No useless requests done to Discord! 
+
+This tackles the issue above, because now the ids are associated with the server at the user's request on the GuildData object.
 
 But you're seeing this because nobody got announced and this page was on the warning message, right?
 Yeah. That is because you need to make your users aware they now have to run `~>birthday server allow` to allow the server they're running the command on to announce their birthday as set on the profile.
