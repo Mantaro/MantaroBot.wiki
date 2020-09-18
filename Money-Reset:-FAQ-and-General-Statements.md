@@ -45,7 +45,7 @@ A: Yes. Values will be re-adjusted, though. You can also choose to keep your mon
 
 _Q: Will any command change?_
 
-A: Gamble will have a per-gamble limit of 10,000 coins per-gamble. Other restrictions will be lifted as they're no longer applicable.
+A: Gamble will have a per-gamble limit of 10,000 credits per-gamble. Other restrictions will be lifted as they're no longer applicable.
 
 
 ## What's to come?
