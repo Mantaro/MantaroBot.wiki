@@ -12,7 +12,7 @@ _Q: Will the money badges be readjusted?_
 A: Yes. Probably will create new badges.
 
 
-_Q: Will you also reset thing?_
+_Q: Will you also reset *thing*?_
 
 A: No, only money will be reset.
 
