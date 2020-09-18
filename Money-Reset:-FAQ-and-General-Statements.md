@@ -1,11 +1,11 @@
 Hello!
 If you're reading this is probably because you saw the announcement, or because the money has been reset already.
 
-Reasoning for the money reset:
+## Reasoning for the money reset:
 1. The leaderboard for money has been stale for *3* years, due to a bug that allowed very bad stuff :tm: to happen with money. Therefore it was *impossible* to reach any kind of money lb position, ever.
 2. As such, my motivation to add anything to currency was diminished.
 
-FAQ:
+## FAQ
 _Q: Will the money badges be readjusted?_
 
 A: Yes. Probably will create new badges.
