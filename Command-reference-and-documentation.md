@@ -512,7 +512,13 @@ Do *not* include either of them when executing the command.
 3.12. `~>custom info <name>`: Shows the information about an specific command.
 <br></br>
 <br></br>
-4. `~>time {timezone}`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified.
+3.13. `~>custom lockcommand <name>`: Locks a command so that it cannot be edited by anyone.
+<br></br>
+<br></br>
+3.14. `~>custom unlockcommand <name>`: Unlocks a command so that it can be edited once again.
+<br></br>
+<br></br>
+4. `~>time {timezone} [@user]`: Shows the current time in the timezone set on your profile or the time in the timezone that was specified. If an user is specified it will show the timezone of that user (if they have one set).
 <br></br>
 <br></br>
 5. `~>urban <term>`: Search urban dictionary for something.
