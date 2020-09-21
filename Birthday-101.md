@@ -1,6 +1,6 @@
 # Important Change to Birthday Announcer since September 21, 2020
 Short explanation:<br>
-Users now need to use `~>birthday allowserver` to allow their birthday to be announced on the server.<br>
+**Users now need to use `~>birthday allowserver` to allow their birthday to be announced on the server.<br>**
 
 Long explanation:<br>
 Due to a recent change on Discord's side, we are no longer allowed to cache members, so we dont know what users are in a server. Hence the need for users to allow themselves manually, so we can create that list.<br>
