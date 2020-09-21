@@ -5,7 +5,7 @@
 
 If you're reading this, is probably either because you're curious, no birthdays popped on your servers or you saw the notice on the Mantaro server, in either case, don't fear: you're safe, and nothing broke. 
 
-**To summarize the change: Now users need to allow the announcement of their birthday on a per-server basis, by using the command `~>birthday server allow`**. Just announce this with a ping and you should be fine.
+**To summarize the change: Now users need to allow the announcement of their birthday on a per-server basis, by using the command `~>birthday allowserver`**. Just announce this with a ping and you should be fine.
 
 If you're interested in the technical aspect of this, why it came to be, and why this was needed, you can keep reading, but it's gonna include a ton of technical details that might fly over your head.
 
