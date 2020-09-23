@@ -27,7 +27,7 @@ Short answer: no you cannot.
 Long answer: All of Mantaro's currency related features are on a global scale, allowing you to summon money from no where would tip the scale.
 
 # 8.- What is the Birthday announcer? Why are my birthdays not being announced? Can I set other people's Birthday?
-The Birthday announcer ("announcer") is a feature within Mantaro which allows people who have set their birthday using `~>birthday dd-mm-yyyy` to be announced when it is, well, their birthday. They will receive a role and a message announcing their name will be send. You can set up this announcer using `~>opts birthday enable <name of the channel> <name of the role>` and customize it's message using `~>opts birthday message set <message>` where $(user) would correspond to their name. You can disable it using `~>opts birthday disbale`.
+The Birthday announcer ("announcer") is a feature within Mantaro which allows people who have set their birthday using `~>birthday dd-mm` to be announced when it is, well, their birthday. They will receive a role and a message announcing their name will be send. You can set up this announcer using `~>opts birthday enable <name of the channel> <name of the role>` and customize it's message using `~>opts birthday message set <message>` where $(user) would correspond to their name. You can disable it using `~>opts birthday disbale`.
 
 As for why your birthday's are not announced that can have 2 reasons:
 1) It is not midnight in Central America yet, the time used for posting them.
