@@ -57,7 +57,7 @@ If you are a premium user you can use `~>dailycrate` to get a free crate daily.
 The profile is basically your main point of all your stuff in Mantaro's currency. It holds all your items, your money, just about everything. You can simply view it with `~>profile`, or someone else's with `~>profile <mention/name>`.
 
 You can also customize your profile by choosing your own description `~>profile description set <your text here>`. If you are premium you can even change the order of how and what things are displayed using `~>profile widgets`, just using that will give you instuctions of how to use it.\
-Additionally you can configure a timezone you live in using `~>profile timezone <timezone handle>`. As well as add a birthday using `~>birthday dd/mm/yyyy`. You can even change the badge displaying at the very top but more info about that in the badges section way below.
+Additionally you can configure a timezone you live in using `~>profile timezone <timezone handle>`. As well as add a birthday using `~>birthday dd/mm`. You can even change the badge displaying at the very top but more info about that in the badges section way below.
 
 You can also marry a user when you own 2 Rings. Simply type `~>marry <mention>`, they then have to accept your marriage if they do their discord handle will show up on your profile. And you may write a letter and have bonuses for giving them your daily. To write a letter you have to be the person that propsed and write `~>marry createletter <text>`. This letter will then show on `~>marry status`.\
 You may also end your marriage by typing `~>divorce`.
