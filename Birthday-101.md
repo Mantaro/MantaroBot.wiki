@@ -53,6 +53,7 @@ You can change the default message sent by Mantaro on someone's birthday. The me
 
 *   `$(user)` This will return the name of the user.
 *   `$(usermention)` This will return a mention of the user.
+*   `$(tag)` This will return the user tag. For example Kodehawa#3457.
 
 To use them you just have to type the modifier wherever you want it to be in your message.
 
