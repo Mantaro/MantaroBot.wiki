@@ -48,8 +48,8 @@ For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/
 | Join/Leave Message | `~>opts usermessage leavemessage/joinmessage` or `~>opts leavemessage/joinmessage` | [Like This](https://i.imgur.com/dLo0VAQ.png) |
 | Enable/Disable ignoring bots | `~>opts server ignorebots joinleave toggle` | [Like This](https://i.imgur.com/5ftNF7v.png) |
 | Disabling | `~>opts usermessage resetdata` | [Like This](https://i.imgur.com/VSbjJQx.png) |
-| Reset the Join Message | `~>opts joinmessage reset` | TBD |
-| Reset the Leave Message | `~>opts leavemessage reset` | TBD |
+| Reset the Join Message | `~>opts usermessage resetjoinmessage` | TBD |
+| Reset the Leave Message | `~>opts usermessage resetleavemessage` | TBD |
 | Set a separate channel for join | `~>opts usermessage join channel <channel>` or `~>opts joinchannel <channel>` | [Like This](https://i.imgur.com/CFOZWPh.png) |
 | Set a separate channel for leave | `~>opts usermessage leave channel <channel>` or `~>opts leavechannel <channel>` | [Like This](https://i.imgur.com/6Su2Kf5.png) |
 | Reset the separate channel for join | `~>opts usermessage leave resetchannel` or `~>opts resetleavechannel` | [Like This](https://i.imgur.com/GnkPkAq.png) |
