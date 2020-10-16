@@ -1,7 +1,7 @@
 # Remember that for the most up to date FAQ you want to check the FAQ channel on our [discord server](https://support.mantaro.site/).
 
 ## 1.- How do I change the prefix for this bot?
-You can change the prefix in this bot using `~>opts prefix set <prefix>`, where <prefix> would be replaced with whatever you desire it to be.<br>
+You can change the prefix in this bot using `~>opts prefix set <prefix>`, where `<prefix>` would be replaced with whatever you desire it to be.<br>
 Keep in mind that for technical and convenience reasons the prefixes ~>, -> and Mantaro will always work and cannot be disabled.<br>
 
 ## 2.- What is premium and what is the Patreon bot?
