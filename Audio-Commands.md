@@ -1,5 +1,5 @@
 # Audio Commands
-## Basic knowledge
+## Basic Knowledge
 
 **Parameters:**
 
@@ -31,7 +31,7 @@ This command forces the searched song to be played, even if there is another son
 This command forces the current song to be skipped.
 
 **Requirements:**<br>
-* This command requires **Admin** permissions.
+* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>forceskip`
