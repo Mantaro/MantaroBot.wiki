@@ -18,7 +18,7 @@ Do *not* include either of them when executing the command.
 This command forces the searched song to be played, even if there is another song currently playing.
 
 **Requirements:**<br>
-* This command requires **Admin** permissions.
+* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
 * This command requires you to be connected to a voice channel.
 
 **Example(s):**<br>
@@ -41,7 +41,7 @@ This command forces the current song to be skipped.
 This command will skip the song forward by the time given.
 
 **Requirements:**<br>
-* This command requires either **Admin** or **DJ** permissions.
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>skipahead 1m20s`
