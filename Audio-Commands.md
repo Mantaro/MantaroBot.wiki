@@ -5,7 +5,6 @@
 
 * <> = Required argument.
 * {} = Optional Argument.
-* [] = Subcommand List.
 
 Do *not* include the symbols <> or {} when executing any command.
 
@@ -142,7 +141,7 @@ This command will place the requested song at the top of the queue and play it o
 * `~>playnow Rick Astley - Never Gonna Give You Up`
 * `~>playnow soundcloud Rick Astley - Never Gonna Give You Up`
 
-## `~>queue {page} [clear]`
+## `~>queue {page}`
 **Description:**<br>
 This command displays the current queue or the selected page of the queue.<br>
 
@@ -239,7 +238,7 @@ This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or 
 **Example(s):**<br>
 * `~>stop`
 
-## `~>volume <number> [check]`
+## `~>volume <number>`
 **Description:**<br>
 This command sets the volume to the percentage specified (1-100).<br>
 
