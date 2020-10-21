@@ -158,68 +158,97 @@ This command displays the current queue or the selected page of the queue.<br>
 **Example(s):**<br>
 * `~>queue`
 * `~>q`
-* `~>queue 2`
-* `~>queue clear`
+* `~>queue 2` will show the page 2 of the queue.
+* `~>queue clear` will clear the full queue.
 
 ## `~>removetrack <tracknumber/trackrange/first/next/last>`
-Removes given track(s) from the queue.<br>
-* **Example 1:** `~>removetrack first` will remove the first track in the queue.
-* **Example 2:** `~>removetrack next` will remove the upcoming track from the queue.
-* **Example 3:** `~>removetrack last` will remove the last track from the queue.
-* **Example 4:** `~>removetrack 2` will remove track 2 from the queue.
-* **Example 5:** `~>removetrack 1-10` will remove track 1-10 from the queue.
+**Description:**<br>
+This command removes the given track(s) from the queue.<br>
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
+
+**Example(s):**<br>
+* `~>removetrack first` will remove the first track in the queue.
+* `~>removetrack next` will remove the upcoming track from the queue.
+* `~>removetrack last` will remove the last track from the queue.
+* `~>removetrack 2` will remove track 2 from the queue.
+* `~>removetrack 1-10` will remove track 1-10 from the queue.
 
 ## `~>repeat {queue}`
-Repeats the current track or queue. Example: `~>repeat` will repeat the current song and `~>repeat queue` will repeat the whole queue.<br>
+**Description:**<br>
+This command repeats the current track or queue.<br>
+
+**Requirements:**<br>
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
+
+**Example(s):**<br>
+* `~>repeat` will repeat the current song playing.
+* `~>repeat queue` will repeat the current queue playing.
 
 ## `~>restartsong`
-Will rewind the current song back to the start.<br>
+**Description:**<br>
+This command will rewind the current song back to the start.<br>
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
+
+**Example(s):**<br>
+* `~>restartsong`
 
 ## `~>rewind <time>`
-Will rewind the song back by the time given. (Example `~>rewind 1m20s`).<br>
+**Description:**<br>
+This command will rewind the song back by the time given.<br>
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
+
+**Example(s):**<br>
+* `~>rewind 1m20s`
 
 ## `~>shuffle`
-Shuffles the queue. Duh.<br>
+**Description:**<br>
+This command will shuffle the current queue.<br>
+
+**Requirements:**<br>
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
+
+**Example(s):**<br>
+* `~>shuffle`
 
 ## `~>skip`
-Skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.<br>
+**Description:**<br>
+This command skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) to skip immediately.
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
+
+**Example(s):**<br>
+* `~>skip`
 
 ## `~>stop`
-Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.<br>
+**Description:**<br>
+This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.<br>
 
-## `~>volume <check/percentage>`
-**Mantaro premium feature** (MAKE HYPERLINK HERE). Sets the volume to the percentage specified (1-100). Using check instead of a number will show the current volume.<br>
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) to stop immediately.
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
 
+**Example(s):**<br>
+* `~>stop`
 
+## `~>volume <number> [check]`
+**Description:**<br>
+This command sets the volume to the percentage specified (1-100).<br>
 
+**Subcommand(s):**<br>
+* `check`: If this subcommand is used then it will show the current volume.
 
+**Requirements:**<br>
+* [**This is a Mantaro premium only feature**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Example(s):**<br>
+* `~>volume 10`
+* `~>volume check`
