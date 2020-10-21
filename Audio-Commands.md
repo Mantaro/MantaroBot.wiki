@@ -6,12 +6,12 @@
 * <> = Required argument.
 * {} = Optional Argument.
 
-Do *not* include either of them when executing the command.
+Do *not* include the symbols <> or {} when executing any command.
 
 **Permissions:**
 
-* **DJ**: Anyone with the role "DJ" or the one who requested the Song.
-* **Admin**: Anyone with the Role "Bot Commander" or the role Permission "Manage Server"
+* **DJ**: Anyone with the role called "DJ" or the one who requested the Song.
+* **Admin**: Anyone with the role called "Bot Commander" or the role Permission "Manage Server"
 
 ## `~>forceplay {soundcloud} <search term>`
 **Description:**<br>
