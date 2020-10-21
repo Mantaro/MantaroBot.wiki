@@ -5,12 +5,13 @@
 
 * <> = Required argument.
 * {} = Optional Argument.
+* [] = Subcommand List.
 
 Do *not* include the symbols <> or {} when executing any command.
 
 **Permissions:**
 
-* **DJ**: Anyone with the role called "DJ" or the one who requested the Song.
+* **DJ**: Anyone with the role called "DJ", your stablished DJ role for the server or the one who requested the Song.
 * **Admin**: Anyone with the role called "Bot Commander" or the role Permission "Manage Server"
 
 ## `~>forceplay {soundcloud} <search term>`
@@ -19,7 +20,7 @@ This command forces the searched song to be played, even if there is another son
 
 **Requirements:**<br>
 * This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-* This command requires you to be connected to a voice channel.
+* This command requires you to be connected to a Voice-Chat.
 
 **Example(s):**<br>
 * `~>forceplay https://youtu.be/dQw4w9WgXcQ`
@@ -33,8 +34,12 @@ This command forces the current song to be skipped.
 **Requirements:**<br>
 * This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
 
+**Alias(es):**<br>
+* `fs`
+
 **Example(s):**<br>
 * `~>forceskip`
+* `~>fs`
 
 ## `~>forward <time>`
 **Description:**<br>
@@ -43,39 +48,118 @@ This command will skip the song forward by the time given.
 **Requirements:**<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
 
+**Alias(es):**<br>
+* `skipahead`
+
 **Example(s):**<br>
+* `~>forward 2m`
 * `~>skipahead 1m20s`
 
-
 ## `~>lyrics {current/search term}`
-Will show you the lyrics for the current song you are playing or for the song you want to search.<br>	
+**Description:**<br>
+This command will show you the lyrics for the current song you are playing or for the song you want to search. If no parameter is given then it will search for the lyrics of the current song.<br>
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Example(s):**<br>
+* `~>lyrics`
+* `~>lyrics current`
+* `~>lyrics Rick Astley - Never Gonna Give You Up`
 
 ## `~>move {vc}`
-Will move Mantaro to the Voice-Chat you specified. For example `~>move Music 1`. If no Voice-Chat was specified it will move Mantaro to the channel you are currently in.<br>
+**Description:**<br>
+This command will move Mantaro to the Voice-Chat you specified. If a channel isn't specified it will move Mantaro to the channel you are currently connected to.<br>
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Example(s):**<br>
+* `~>move Music 1`
 
 ## `~>np`
-Displays the song that is currently playing with timestamps.<br>
+**Description:**<br>
+This command will displays the song that is currently playing with timestamps.<br>
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Example(s):**<br>
+* `~>np`
 
 ## `~>ns`
-Will show you the song that will play next.<br>
+**Description:**<br>
+This command will show you the song that will play next.<br>
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Alias(es):**<br>
+* `nextsong`
+
+**Example(s):**<br>
+* `~>np`
+* `~>nextsong`
 
 ## `~>pause`
-Pauses the music Player or unpause the player if already paused.<br>
+**Description:**<br>
+This command will pause the music Player or unpause the Player if already paused.<br>
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Alias(es):**<br>
+* `resume`
+* `unpause`
+
+**Example(s):**<br>
+* `~>pause`
+* `~>resume`
+* `~>unpause`
 
 ## `~>play {soundcloud} <url/search term>`
-Automatically connects Mantaro to your current Voice-Chat and plays the song you specified.<br>
-* **Example 1:** `~>play https://www.youtube.com/watch?v=videoIDhere` will automatically play the given youtube video.
-* **Example 2:** `~>play Eden - Drowning.` will search "Eden - Drowning." on youtube and give 4 options to choose from. Typing 1, 2, 3, 4 or 5 will then play the selected song.
-* **Example 3:** `~>play https://soundcloud.com/interpret/songname` will automatically play the given soundcloud song.
-* **Example 4:** `~>play soundcloud Eden - Drowning.` will search "Eden - Drowning." on soundcloud and give 4 options to choose from. Typing 1, 2, 3,4 or 5 will then play the selected song.
+**Description:**<br>
+This command automatically connects Mantaro to your current Voice-Chat and plays the song you specified. When using a search term Mantaro will give you a list of options, you will need to type the number corresponding to the song you wish to play.<br>
 
-## `~>playnow <song url/query>`
-Will but the requested song to the top of the queue and play it.<br>
+**Requirements:**<br>
+* This command requires you to be connected to a Voice-Chat.
 
-## `~>queue {clear}`
-Displays the current queue or clears the full queue. (Use the reactions to jump between pages.)<br>
-* **Example 1:** `~>queue` will return current song queue using the arrow reactions will change pages if multiple.
-* **Example 2:** `~>queue clear` will empty the whole queue and disconnect Mantaro from the Voice-Chat. *Requires DJ permissions*
+**Example(s):**<br>
+* `~>play https://youtu.be/dQw4w9WgXcQ`
+* `~>play Rick Astley - Never Gonna Give You Up`
+* `~>play soundcloud Rick Astley - Never Gonna Give You Up`
+
+## `~>playnow {soundcloud} <song url/query>`
+**Description:**<br>
+This command will place the requested song at the top of the queue and play it once the current song ends.<br>
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
+* This command requires you to be connected to a Voice-Chat.
+
+**Example(s):**<br>
+* `~>playnow https://youtu.be/dQw4w9WgXcQ`
+* `~>playnow Rick Astley - Never Gonna Give You Up`
+* `~>playnow soundcloud Rick Astley - Never Gonna Give You Up`
+
+## `~>queue {page} [clear]`
+**Description:**<br>
+This command displays the current queue or the selected page of the queue.<br>
+
+**Subcommand(s):**<br>
+* `clear`: If this subcommand is used then it clears the full queue.
+
+**Requirements:**<br>
+* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) for the **clear** subcommand.
+
+**Alias(es):**<br>
+* `q`
+
+**Example(s):**<br>
+* `~>queue`
+* `~>q`
+* `~>queue 2`
+* `~>queue clear`
 
 ## `~>removetrack <tracknumber/trackrange/first/next/last>`
 Removes given track(s) from the queue.<br>
@@ -104,7 +188,7 @@ Skips the current song if 50% or more of the people in the Voice-Chat vote for i
 Makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.<br>
 
 ## `~>volume <check/percentage>`
-**Mantaro premium feature**. Sets the volume to the percentage specified (1-100). Using check instead of a number will show the current volume.<br>
+**Mantaro premium feature** (MAKE HYPERLINK HERE). Sets the volume to the percentage specified (1-100). Using check instead of a number will show the current volume.<br>
 
 
 
