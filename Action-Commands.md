@@ -11,7 +11,7 @@ Do *not* include the symbols <> or {} when executing any command.
 **Permissions:**
 
 * **Embed**: Mantaro requires the "Embed links" Discord permission.
-* **Files**: Mantaro requires de "Attach Files" Discord permission.
+* **Files**: Mantaro requires the "Attach Files" Discord permission.
 
 ## `~>bite <@mention>`
 **Description:**<br>
