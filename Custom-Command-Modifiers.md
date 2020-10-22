@@ -81,7 +81,7 @@ In order to use any of these you will have to type *exactly* what you see under 
 * **$(event.author.username)**:
     * This will return the username of the command user.
 * **$(event.author.name)**:
-    * This will return the nickname of the command user. (Username if none)
+    * This will return the username of the command user.
 * **$(event.author.discriminator)**:
     * This will return the discriminator (#XXXX) of the command user.
 * **$(event.author.tag)**:
@@ -95,7 +95,7 @@ In order to use any of these you will have to type *exactly* what you see under 
 * **$(event.author.avatar)**:
     * This will return the avatar URL of the command user.
 * **$(event.author.nickname)**:
-    * This will return the nickname of the user that is using the command (If the user has no nickname it returns their name).
+    * This will return the nickname of the user that is using the command (If the user has no nickname it returns their username).
 
 ## Message modifiers:
 
