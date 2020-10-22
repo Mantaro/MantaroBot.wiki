@@ -235,21 +235,3 @@ Deny that you are cute ~~like Lars~~.
 
 **Example(s):**<br>
 * `~>tsundere`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
