@@ -169,11 +169,11 @@ This command removes the given track(s) from the queue.<br>
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
 **Example(s):**<br>
-* `~>removetrack first` will remove the first track in the queue.
-* `~>removetrack next` will remove the upcoming track from the queue.
-* `~>removetrack last` will remove the last track from the queue.
-* `~>removetrack 2` will remove track 2 from the queue.
-* `~>removetrack 1-10` will remove track 1-10 from the queue.
+* `~>removetrack first`
+* `~>removetrack next`
+* `~>removetrack last`
+* `~>removetrack 2`
+* `~>removetrack 1-10`
 
 ## `~>repeat {queue}`
 **Description:**<br>
@@ -183,8 +183,8 @@ This command repeats the current track or queue.<br>
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
 **Example(s):**<br>
-* `~>repeat` will repeat the current song playing.
-* `~>repeat queue` will repeat the current queue playing.
+* `~>repeat`
+* `~>repeat queue`
 
 ## `~>restartsong`
 **Description:**<br>
