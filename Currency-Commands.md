@@ -94,7 +94,7 @@ Claim your Daily credits. You can only claim them once every 24 hours. Mentionin
 * `~>dailies`
 * `~>daily @Kodehawa#3457`
 
-## `~>dailycrate {-check}`
+## 💰 `~>dailycrate {-check}`
 **Description:**<br>
 Allows you to receive a random crate once per day. The -check flag allows you to check if you daily crate is ready without claiming it.
 
@@ -324,7 +324,7 @@ Look at your own or the given person's profile.
 * `timezone <timezone>`: If this subcommand is used then it will set your timezone. If you don't know what your timezone is you can search it in Google.
 * `description <desc>`: If this subcommand is used then it will change your current description.
 * `lang {language code}`: If this subcommand is used then it will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
-* `widgets {ls/reset}`: If this subcommand is used then it will change the order in which information is presented on your profile. You can also remove certain things from your profile.
+* 💰 `widgets {ls/reset}`: If this subcommand is used then it will change the order in which information is presented on your profile. You can also remove certain things from your profile.
 * `hidetag`: If this subcommand is used then it will hide the tags (#xxxx) and IDs from your profile and your waifu list.
 * `claimlock {remove}`: If this subcommand is used then it will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
 * `autoequip {disable}`: If this subcommand is used then it will autoequip tools (Axe, Rod and Axe) when they break, assuming you have more of them in your inventory. Use the `disable` option to turn this off.
