@@ -14,7 +14,8 @@ Do *not* include the symbols <> or {} when executing any command.
 * **Emotes**: Mantaro requires the "Use External Emojis" Discord permission.
 * **Reactions**: Mantaro requires the "Add Reactions" Discord permission.
 
-
+**Emotes:**
+* 💰: Commands/subcommands with this emote are a [Premium only feature](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 
 ## `~>badges {@mention/username/user tag}`
 **Description:**<br>
