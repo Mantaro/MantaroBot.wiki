@@ -34,7 +34,7 @@ Starts a guessing game of either Pokemon, anime characters or guessing the numbe
 * `~>game lobby pokemon, trivia, number`
 * `~>game multiple pokemon 10`
 
-2. `~>trivia {mention(s)/role(s)} {easy/medium/hard}`
+## `~>trivia {mention(s)/role(s)} {easy/medium/hard}`
 **Description:**<br>
 Asks for the answer to a random trivia question
 
