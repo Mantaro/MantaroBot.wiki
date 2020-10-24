@@ -12,6 +12,8 @@ Do *not* include the symbols <> or {} when executing any command.
 
 * **Embed**: Mantaro requires the "Embed links" Discord permission.
 
+**Emotes:**
+* 🔧: Commands/subcommands with this emote are mostly technical commands. Its not likely you will have to use these commands as they are mostly for Developers and Helpers on the support server.
 
 
 ## `~>avatar {@mention/username/user tag}`
@@ -52,7 +54,7 @@ Get all commands or, if you specify a command, get more information on the comma
 * `~>help cast`
 * `~>help action`
 
-## `~>info`
+## 🔧 `~>info`
 **Description:**<br>
 Get Mantaro's technical information.
 
@@ -154,7 +156,7 @@ Check some server stats.
 * `~>serverinfo`
 * `~>guildinfo`
 
-## `~>shard`
+## 🔧 `~>shard`
 **Description:**<br>
 Will tell you the current shard instance your guild is on (used for debugging).
 
@@ -164,7 +166,7 @@ Will tell you the current shard instance your guild is on (used for debugging).
 **Example(s):**<br>
 * `~>shard`
 
-## `~>shardinfo`
+## 🔧 `~>shardinfo`
 **Description:**<br>
 Check connectivity of all Mantaro shards (You wont really need this unless you are a Dev or Helper for Mantaro.)
 
@@ -174,7 +176,7 @@ Check connectivity of all Mantaro shards (You wont really need this unless you a
 **Example(s):**<br>
 * `~>shardinfo`
 
-## `~>stats <subcommand>`
+## 🔧 `~>stats <subcommand>`
 **Description:**<br>
 Get some stats about Mantaros VPS, most used commands, join/leave stats for guilds and usages or just general stats for Manataro. You must specify one of the subcommands to get information.
 
