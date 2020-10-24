@@ -130,6 +130,7 @@ The other option is to use the `-amount` field to specify how many times the dic
 * `~>roll -amount 4`
 * `~>roll -amount 1 -size 20`
 * `~>roll 1d20`
+* `~>roll 5d1000`
 
 ## `~>waifu`
 **Description:**<br>
