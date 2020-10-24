@@ -115,11 +115,11 @@ Rate your waifu from 0-100.
 **Example(s):**<br>
 * `~>ratewaifu Kode`
 
-## `~>roll {times} {-amount <amount>} {-size <dice size>}`
+## `~>roll {times} {-amount <amount>} {-size <die size>}`
 **Description:**<br>
-Roll the dice. The `times` field allows you to use Dice Format or to select how many times a normal dice will roll.<br>
-Dice Format is formed like this: `<amount>d<size>` <br>
-The other option is to use the `-amount` field to specify how many times the dice will roll, and the `-size` to specify the size of the dice.
+Roll the die. The `times` field allows you to use Die Format or to select how many times a normal die will roll.<br>
+Die Format is formed like this: `<amount>d<size>` <br>
+The other option is to use the `-amount` field to specify how many times the die will roll, and the `-size` to specify the size of the die.
 
 **Requirements:**<br>
 * This command does not have any specific requirements.
