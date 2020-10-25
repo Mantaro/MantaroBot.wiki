@@ -92,8 +92,14 @@ Returns an image from gelbooru. You may add as many tags as you like. Each new w
 **Description:**<br>
 Returns an image from konachan. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
 
+**Ratings:**
+* `Safe`
+* 🔥 `Questionable`
+* 🔥 `Explicit`
+
 **Requirements:**<br>
 * This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands#basic-knowledge).
+* This command will only work on a NSFW channel.
 
 **Example(s):**<br>
 * `~>konachan Flat safe`
@@ -123,6 +129,11 @@ Returns an image from safebooru. You may add as many tags as you like. Each new 
 ## 🔥 `~>yandere {tag(s)} {rating}`
 **Description:**<br>
 Returns an image from yandere. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
+
+**Ratings:**
+* `Safe`
+* `Questionable`
+* `Explicit`
 
 **Requirements:**<br>
 * This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands#basic-knowledge).
