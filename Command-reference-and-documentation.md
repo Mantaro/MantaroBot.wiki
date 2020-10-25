@@ -33,7 +33,17 @@ Do *not* include the symbols <>, {} or [] when executing any command.
 * 🔥: Commands/Subcommands with this emote are **NSFW features**. They will not work on channels that are not marked as NSFW.
 * 🔧: Commands/subcommands with this emote are mostly technical commands. Its not likely you will have to use these commands as they are mostly for Developers and Helpers on the support server.
 
-
+## Summary
+* [Audio Commands](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands)
+* [Action Commands](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands)
+* [Currency Commands](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands)
+* [Game Commands](https://github.com/Mantaro/MantaroBot/wiki/Game-Commands)
+* [Image Commands](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands)
+* [Fun Commands](https://github.com/Mantaro/MantaroBot/wiki/Fun-Commands)
+* [Moderation Commands](https://github.com/Mantaro/MantaroBot/wiki/Moderation-Commands)
+* [Info Commands](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands)
+* [Utility Commands](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands)
+* [Misc Commands](https://github.com/Mantaro/MantaroBot/wiki/Misc-Commands)
 
 ## Audio Commands
 A full Audio Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands).
