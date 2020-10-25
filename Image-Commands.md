@@ -43,13 +43,18 @@ Returns a cute or naughty anime catgirl image.
 * `~>catgirl`
 * `~>catgirl nsfw`
 
-## 🔥 `~>danbooru {tag(s)} {rating}`
+## `~>danbooru {tag(s)} {rating}`
 **Description:**<br>
 Returns an image from danbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
 
+**Ratings:**
+* `Safe`
+* 🔥 `Questionable`
+* 🔥 `Explicit`
+
 **Requirements:**<br>
 * This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands#basic-knowledge).
-* This command will only work on a NSFW channel.
+* Some ratings will make this command only work on a NSFW channel.
 
 **Example(s):**<br>
 * `~>danbooru Flat safe`
@@ -66,13 +71,18 @@ Returns an image from e621. You may add as many tags as you like. Each new word 
 **Example(s):**<br>
 * `~>e621 Flat`
 
-## 🔥 `~>gelbooru {tag(s)} {rating}`
+## `~>gelbooru {tag(s)} {rating}`
 **Description:**<br>
 Returns an image from gelbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
 
+**Ratings:**
+* `Safe`
+* 🔥 `Questionable`
+* 🔥 `Explicit`
+
 **Requirements:**<br>
 * This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands#basic-knowledge).
-* This command will only work on a NSFW channel.
+* Some ratings will make this command only work on a NSFW channel.
 
 **Example(s):**<br>
 * `~>gelbooru Flat safe`
