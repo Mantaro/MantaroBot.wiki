@@ -76,7 +76,7 @@ Calculate the love between two people. You can either mention one user (matches 
 
 **Example(s):**<br>
 * `~>love @Kodehawa#3457`
-* `~>love @Kodehawa#3457 @Haxiz#4470`
+* `~>love @Kodehawa#3457 @Adam#9261`
 
 ## `~>marry <mention>`
 **Description:**<br>
