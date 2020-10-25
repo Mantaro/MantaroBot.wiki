@@ -13,6 +13,11 @@ Do *not* include the symbols <> or {} when executing any command.
 * **DJ**: Anyone with the role called "DJ", your stablished DJ role for the server or the one who requested the Song.
 * **Admin**: Anyone with the role called "Bot Commander" or the role Permission "Manage Server"
 
+**Emotes:**
+* 💰: Commands/subcommands with this emote are a [Premium only feature](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
+
+
+
 ## `~>forceplay {soundcloud} <search term>`
 **Description:**<br>
 This command forces the searched song to be played, even if there is another song currently playing.
@@ -146,7 +151,7 @@ This command will place the requested song at the top of the queue and play it o
 This command displays the current queue or the selected page of the queue.<br>
 
 **Subcommand(s):**<br>
-* `clear`: If this subcommand is used then it clears the full queue.
+* `clear`: This will clear the full queue.
 
 **Requirements:**<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) for the **clear** subcommand.
@@ -238,12 +243,12 @@ This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or 
 **Example(s):**<br>
 * `~>stop`
 
-## `~>volume <number>`
+## 💰 `~>volume <number>`
 **Description:**<br>
 This command sets the volume to the percentage specified (1-100).<br>
 
 **Subcommand(s):**<br>
-* `check`: If this subcommand is used then it will show the current volume.
+* `check`: This will show the current volume.
 
 **Requirements:**<br>
 * [**This is a Mantaro premium only feature**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
