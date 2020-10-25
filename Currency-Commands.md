@@ -16,13 +16,15 @@ Do *not* include the symbols <> or {} when executing any command.
 
 **Emotes:**
 * 💰: Commands/subcommands with this emote are a [Premium only feature](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
+* 🏆: Commands/subcommands with this emote can be used as Season Commands. Add `-season` or `-s` at the end of the full command to use it for season instead of normal.
+
 
 ## `~>badges {@mention/username/user tag}`
 **Description:**<br>
 Shows a list of your own badges or a list of the badges from the given user. A full list of the badges can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
 
 **Subcommand(s):**<br>
-* `info <name>`: If this subcommand is used then it will show information on the specified badge.
+* `info <name>`: This will show information on the specified badge.
 
 **Requirements:**<br>
 * This command requires [**Embed**, **Emotes** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
@@ -35,7 +37,7 @@ Shows a list of your own badges or a list of the badges from the given user. A f
 * `~>badges @Kodehawa#3457`
 * `~>badges info Miner`
 
-## `~>balance {@mention/username/user tag}`
+## 🏆 `~>balance {@mention/username/user tag}`
 **Description:**<br>
 Returns your current amount of money or the amount of money of the person that was given.
 
@@ -57,7 +59,7 @@ Cast various items. If a wrench isn't specified Mantaro will attempt to cast ite
 Different wrenches have different amounts of items they can cast at the same time. For more in-depth information you can go to our [Currency 101 page](https://github.com/Mantaro/MantaroBot/wiki/Currency-101#casting--dust-level).
 
 **Subcommand(s):**<br>
-* `ls`: If this subcommand is used then it will show a list of all castable items.
+* `ls`: This will show a list of all castable items.
 
 **Requirements:**<br>
 * This command requires you to have the items needed to cast the specified item.
@@ -69,7 +71,7 @@ Different wrenches have different amounts of items they can cast at the same tim
 * `~>cast "diamond pickaxe"`
 * `~>cast "comet gem" "sparkle wrench" 10`
 
-## `~>chop`
+## 🏆 `~>chop`
 **Description:**<br>
 Use one of your axes to chop down trees.
 
@@ -80,7 +82,7 @@ Use one of your axes to chop down trees.
 **Example(s):**<br>
 * `~>chop`
 
-## `~>daily {@mention/-check}`
+## 🏆 `~>daily {@mention/-check}`
 **Description:**<br>
 Claim your Daily credits. You can only claim them once every 24 hours. Mentioning someone will give your daily credits to them instead. The -check flag allows you to check if you daily is ready without claiming it.
 
@@ -106,7 +108,7 @@ Allows you to receive a random crate once per day. The -check flag allows you to
 * `~>dailycrate`
 * `~>dailycrate -check`
 
-## `~>equip <item>`
+## 🏆 `~>equip <item>`
 **Description:**<br>
 Allows you to equip an item (Picks, Rods or Axes).
 
@@ -117,7 +119,7 @@ Allows you to equip an item (Picks, Rods or Axes).
 * `~>equip pick`
 * `~>equip "diamond pickaxe"`
 
-## `~>fish`
+## 🏆 `~>fish`
 **Description:**<br>
 Catch fish using one of your fishing rods.
 
@@ -128,9 +130,9 @@ Catch fish using one of your fishing rods.
 **Example(s):**<br>
 * `~>fish`
 
-## `~>gamble <all/half/quarter/amount/percentage>`
+## 🏆 `~>gamble <all/half/quarter/amount/percentage>`
 **Description:**<br>
-Gamble your credits for possible profit.
+Gamble your credits for possible profit. The current max of credits you can gamble at once is 10000 (update 5.7).
 
 **Requirements:**<br>
 * This command requires you to have credits to gamble away.
@@ -142,7 +144,7 @@ Gamble your credits for possible profit.
 * `~>gamble 30`
 * `~>gamble 30%`
 
-## `~>inventory {@mention/username/tag/nickname} {-info/-calculate}`
+## 🏆 `~>inventory {@mention/username/tag/nickname} {-info/-calculate}`
 **Description:**<br>
 Shows your current inventory and item stats. Mentioning someone or typing someone's name/nickname/tag will show their inventory. 
 Using -info will give you a longer more detailed response and using -calculate will show your your items worth.
@@ -185,20 +187,20 @@ Transfer one of your items to someone else.
 **Example(s):**<br>
 * `~>itemtransfer @Kodehawa#3457 "diamond pickaxe" 5`
 
-## `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}`
+## 🏆 `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}`
 **Description:**<br>
 Returns the Top 10 for various statistics in Mantaro.
 
 **Subcommand(s):**<br>
-* `lvl`: If this subcommand is used then it will show the leaderboard for level.
-* `money`: If this subcommand is used then it will show the leaderboard for money.
-* `games`: If this subcommand is used then it will show the leaderboard for games.
-* `rep`: If this subcommand is used then it will show the leaderboard for rep.
-* `claim`: If this subcommand is used then it will show the leaderboard for claim.
-* `waifuvalue`: If this subcommand is used then it will show the leaderboard for waifu value.
-* `streak`: If this subcommand is used then it will show the leaderboard for daily streak.
-* `slots`: If this subcommand is used then it will show the leaderboard for slots.
-* `gamble`: If this subcommand is used then it will show the leaderboard for gamble.
+* `lvl`: This will show the leaderboard for level.
+* `money`: This will show the leaderboard for money.
+* `games`: This will show the leaderboard for games.
+* `rep`: This will show the leaderboard for rep.
+* `claim`: This will show the leaderboard for claim.
+* `waifuvalue`: This will show the leaderboard for waifu value.
+* `streak`: This will show the leaderboard for daily streak.
+* `slots`: This will show the leaderboard for slots.
+* `gamble`: This will show the leaderboard for gamble.
 
 **Requirements:**<br>
 * This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
@@ -224,7 +226,7 @@ Allows you to check your level or the level of someone else.
 * `~>level`
 * `~>level @Kodehawa#3457`
 
-## `~>loot`
+## 🏆 `~>loot`
 **Description:**<br>
 Loot the chat for possible credits and items. Some items are only obtained via loot. Very rarely you will also be able to find a Loot Crate.
 
@@ -234,21 +236,21 @@ Loot the chat for possible credits and items. Some items are only obtained via l
 **Example(s):**<br>
 * `~>loot`
 
-## `~>market {sell/buy/dump} {amount/all/quarter/half} {item name/emoji}`
+## 🏆 `~>market {sell/buy/dump} {amount/all/quarter/half} {item name/emoji}`
 **Description:**<br>
 Browse the Market. When used alone Mantaro will show you a list of all the items on the Market.
 
 **Subcommand(s):**<br>
-* `dump {amount} <item>`: If this subcommand is used then it will dump an item from your inventory.
-* `common`: If this subcommand is used then it will filter the market to only show Common items.
-* `tools`: If this subcommand is used then it will filter the market to only show Tool items.
-* `potions`: If this subcommand is used then it will filter the market to only show Potion items.
-* `buyable`: If this subcommand is used then it will filter the market to only show Buyable items.
-* `pet`: If this subcommand is used then it will filter the market to only show Pet items.
-* `sellable`: If this subcommand is used then it will filter the market to only show Sellable items.
-* `price <item>`: If this subcommand is used then it will show the price of the specified item.
-* `buy {amount/all/quarter/half} <item>`: If this subcommand is used then you will be able to buy an item from the Market.
-* `sell {all/allof} <item>`: If this subcommand is used then you will be able to sell an item in the Market. If you use `all` you will **sell all your items**. If you use `allof` you will sell all your items of the specified item.
+* `dump {amount} <item>`: This will dump an item from your inventory.
+* `common`: This will filter the market to only show **Common items**.
+* `tools`: This will filter the market to only show **Tool items**.
+* `potions`: This will filter the market to only show **Potion items**.
+* `buyable`: This will filter the market to only show **Buyable items**.
+* `pet`: This will filter the market to only show **Pet items**.
+* `sellable`: This will filter the market to only show **Sellable items**.
+* `price <item>`: This will show the price of the specified item.
+* `buy {amount/all/quarter/half} <item>`: This allows you to buy an item from the Market.
+* `sell {all/allof} <item>`: This allows you to sell an item in the Market. If you use `all` you will **sell all your items**. If you use `allof` you will sell all your items of the specified item.
 
 **Requirements:**<br>
 * This command requires [**Embed**, **Emotes** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
@@ -267,7 +269,7 @@ Browse the Market. When used alone Mantaro will show you a list of all the items
 * `~>market sell all`
 * `~>market buy all Diamond`
 
-## `~>mine`
+## 🏆 `~>mine`
 **Description:**<br>
 Use one of your pickaxes to mine minerals.
 
@@ -278,7 +280,7 @@ Use one of your pickaxes to mine minerals.
 **Example(s):**<br>
 * `~>mine`
 
-## `~>opencrate {crate name}`
+## 🏆 `~>opencrate {crate name}`
 **Description:**<br>
 Open one of your Lootboxes.
 
@@ -296,15 +298,15 @@ Open one of your Lootboxes.
 Allows you to buy a pet so you can take care of it. A pet will also help you out with other commands and give you several bonuses.
 
 **Subcommand(s):**<br>
-* `info <type>`: If this subcommand is used then it will show you more information on the specified pet type.
-* `hydrate`: If this subcommand is used then it will hydrate your pet.
-* `list`: If this subcommand is used then it will show you a list of the currently available pets and their abilities.
-* `status`: If this subcommand is used then it will show you the current status of your pet.
-* `pet`: If this subcommand is used then you will pet your pet.
-* `rename <name>`: If this subcommand is used then it will rename your pet with the given name.
-* `feed <food> {amount}`: If this subcommand is used then it will feed your pet the specified food.
-* `remove`: If this subcommand is used then it will remove your pet and reset all your pet stats.
-* `buy <name> <type>`: If this subcommand is used then it will buy and name your pet with the specified information.
+* `info <type>`: This will show you more information on the specified pet type.
+* `hydrate`: This will hydrate your pet.
+* `list`: This will show you a list of the currently available pets and their abilities.
+* `status`: This will show you the current status of your pet.
+* `pet`: This will pet your pet.
+* `rename <name>`: This will rename your pet with the given name.
+* `feed <food> {amount}`: This will feed your pet the specified food.
+* `remove`: This will remove your pet and reset all your pet stats.
+* `buy <name> <type>`: This will buy and name your pet with the specified information.
 
 **Requirements:**<br>
 * Currently pets can only be bought if you are married, and you both have bought a house using the `marry` command. Pets will be expanded upon in later updates.
@@ -316,20 +318,20 @@ Allows you to buy a pet so you can take care of it. A pet will also help you out
 * `~>pet buy Doggo dog`
 * `~>pet status`
 
-## `~>profile {mention/username/tag/nickname}`
+## 🏆 `~>profile {mention/username/tag/nickname}`
 **Description:**<br>
 Look at your own or the given person's profile. 
 
 **Subcommand(s):**<br>
-* `stats`: If this subcommand is used then it will show all sorts of statistics about your usage of Mantaro's currency.
-* `timezone <timezone>`: If this subcommand is used then it will set your timezone. If you don't know what your timezone is you can search it in Google.
-* `description <desc>`: If this subcommand is used then it will change your current description.
-* `lang {language code}`: If this subcommand is used then it will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
-* 💰 `widgets {ls/reset}`: If this subcommand is used then it will change the order in which information is presented on your profile. You can also remove certain things from your profile.
-* `hidetag`: If this subcommand is used then it will hide the tags (#xxxx) and IDs from your profile and your waifu list.
-* `claimlock {remove}`: If this subcommand is used then it will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
-* `autoequip {disable}`: If this subcommand is used then it will autoequip tools (Axe, Rod and Axe) when they break, assuming you have more of them in your inventory. Use the `disable` option to turn this off.
-* `displaybadge <badge/reset/none>`: If this subcommand is used then it will change the current badge on display for your profile. Use the `reset` option to reset your badge. Use the `none` option to have no badge show up.
+* `stats`: This will show all sorts of statistics about your usage of Mantaro's currency.
+* `timezone <timezone>`: This will set your timezone. If you don't know what your timezone is you can search it in Google.
+* `description <desc>`: This will change your current description.
+* `lang {language code}`: This will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
+* 💰 `widgets {ls/reset}`: This will change the order in which information is presented on your profile. You can also remove certain things from your profile.
+* `hidetag`: This will hide the tags (#xxxx) and IDs from your profile and your waifu list.
+* `claimlock {remove}`: This will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
+* `autoequip {disable}`: This will autoequip tools (Axe, Rod and Axe) when they break, assuming you have more of them in your inventory. Use the `disable` option to turn this off.
+* `displaybadge <badge/reset/none>`: This will change the current badge on display for your profile. Use the `reset` option to reset your badge. Use the `none` option to have no badge show up.
 
 **Requirements:**<br>
 * This command requires [**Embed** and **Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
@@ -343,7 +345,7 @@ Look at your own or the given person's profile.
 * `~>profile lang es_ES`
 * `~>profile widgets header, credits, reputation, birthday, marriage, badges`
 
-## `~>rep <mention/username/user tag>`
+## 🏆 `~>rep <mention/username/user tag>`
 **Description:**<br>
 Give someone Reputation.
 
@@ -363,7 +365,7 @@ Give someone Reputation.
 Allows you to repair broken items. If a wrench isn't specified Mantaro will attempt to cast item with any available wrenches in your inventory. For more in-depth information you can go to our [Currency 101 page](https://github.com/Mantaro/MantaroBot/wiki/Currency-101#repairing-items).
 
 **Subcommand(s):**<br>
-* `ls`: If this subcommand is used then it will show a list of all repairable items.
+* `ls`: This will show a list of all repairable items.
 
 **Requirements:**<br>
 * This command requires you to have the items needed to repair the specified item.
@@ -379,7 +381,7 @@ Allows you to repair broken items. If a wrench isn't specified Mantaro will atte
 Allows you to salvage broken items. If a wrench isn't specified Mantaro will attempt to cast item with any available wrenches in your inventory.
 
 **Subcommand(s):**<br>
-* `ls`: If this subcommand is used then it will show a list of all salvageable items.
+* `ls`: This will show a list of all salvageable items.
 
 **Requirements:**<br>
 * This command requires you to have the broken item you specified.
@@ -393,7 +395,7 @@ Allows you to salvage broken items. If a wrench isn't specified Mantaro will att
 
 ## `~>slots {amount|-useticket {-amount <amount>}}`
 **Description:**<br>
-Uses the amount of credits specified to roll the slot machine (Minimum 50 and maximum 175000000). You can also buy a "Slot-Ticket" and use that instead.
+Uses the amount of credits specified to roll the slot machine. You can also buy a "Slot-Ticket" and use that instead. The current credit max you can use at once is 50000, for tickets you can use a max of 50 at once (update 5.7).
 
 **Requirements:**<br>
 * This command requires you to have credits to gamble away.
@@ -415,7 +417,7 @@ Transfer someone money.
 **Example(s):**<br>
 * `~>transfer @Kodehawa#3457 420`
 
-## `~>unequip <pick/rod/axe>`
+## 🏆 `~>unequip <pick/rod/axe>`
 **Description:**<br>
 Allows you to unequip previously equipped items. Depending on how damaged the item is, you may get a broken version of the item.
 
@@ -427,12 +429,12 @@ Allows you to unequip previously equipped items. Depending on how damaged the it
 * `~>unequip rod`
 * `~>unequip axe`
 
-## `~>useitem <item> {-amount <amount>}`
+## 🏆 `~>useitem <item> {-amount <amount>}`
 **Description:**<br>
 Allows you to use certain items. Specifying -amount X will use X items instead of just one. For more in-depth information you can go to our [Currency 101 page](https://github.com/Mantaro/MantaroBot/wiki/Currency-101#items-and-their-uses).
 
 **Subcommand(s):**<br>
-* `ls`: If this subcommand is used then it will show a list of all useable items.
+* `ls`: This will show a list of all useable items.
 
 **Requirements:**<br>
 * This command requires you to have the item you specified to be used.
