@@ -16,6 +16,8 @@ Do *not* include the symbols <> or {} when executing any command.
 **Emotes:**
 * 🔥: Commands/Subcommands with this emote are **NSFW features**. They will not work on channels that are not marked as NSFW.
 
+
+
 ## `~>cat`
 **Description:**<br>
 Returns a cute cat image.
