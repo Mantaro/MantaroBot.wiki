@@ -131,9 +131,9 @@ A full Image Commands documentation can be found [here](https://github.com/Manta
 **List of Commands:**
 * `~>cat`
 * `~>catgirl`
-* 🔥 `~>danbooru {tag(s)} {rating}`
+* `~>danbooru {tag(s)} {rating}`
 * 🔥 `~>e621 {tag(s)}`
-* 🔥 `~>gelbooru {tag(s)} {rating}`
+* `~>gelbooru {tag(s)} {rating}`
 * `~>konachan {tag(s)} {rating}`
 * 🔥 `~>rule34 {tag(s)}`
 * `~>safebooru {tag(s)}`
