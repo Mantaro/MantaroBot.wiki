@@ -45,7 +45,7 @@ Returns a cute or naughty anime catgirl image.
 
 ## `~>danbooru {tag(s)} {rating}`
 **Description:**<br>
-Returns an image from danbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
+Returns an image from danbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags. Unless a different rating is specified, the `Safe` rating will be used.
 
 **Ratings:**
 * `Safe`
@@ -73,7 +73,7 @@ Returns an image from e621. You may add as many tags as you like. Each new word 
 
 ## `~>gelbooru {tag(s)} {rating}`
 **Description:**<br>
-Returns an image from gelbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
+Returns an image from gelbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags. Unless a different rating is specified, the `Safe` rating will be used.
 
 **Ratings:**
 * `Safe`
@@ -90,7 +90,7 @@ Returns an image from gelbooru. You may add as many tags as you like. Each new w
 
 ## `~>konachan {tag(s)} {rating}`
 **Description:**<br>
-Returns an image from konachan. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
+Returns an image from konachan. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags. Unless a different rating is specified, the `Safe` rating will be used.
 
 **Ratings:**
 * `Safe`
@@ -128,7 +128,7 @@ Returns an image from safebooru. You may add as many tags as you like. Each new 
 
 ## 🔥 `~>yandere {tag(s)} {rating}`
 **Description:**<br>
-Returns an image from yandere. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.
+Returns an image from yandere. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags.  Unless a different rating is specified, the `Safe` rating will be used.
 
 **Ratings:**
 * `Safe`
