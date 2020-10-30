@@ -1,254 +1,91 @@
-# Audio Commands
-## Basic Knowledge
-
-**Parameters:**
-
-* <> = Required argument.
-* {} = Optional Argument.
-* [] = Subcommand List.
-
-Do *not* include the symbols <>, {} or [] when executing any command.
-
-**Permissions:**
-
-* **DJ**: Anyone with the role called "DJ", your stablished DJ role for the server or the one who requested the Song.
-* **Admin**: Anyone with the role called "Bot Commander" or the role Permission "Manage Server"
-
-## `~>forceplay {soundcloud} <search term>`
-**Description:**<br>
-This command forces the searched song to be played, even if there is another song currently playing.
-
-**Requirements:**<br>
-* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-* This command requires you to be connected to a Voice-Chat.
-
-**Example(s):**<br>
-* `~>forceplay https://youtu.be/dQw4w9WgXcQ`
-* `~>forceplay Rick Astley - Never Gonna Give You Up`
-* `~>forceplay soundcloud Rick Astley - Never Gonna Give You Up`
-
-## `~>forceskip`
-**Description:**<br>
-This command forces the current song to be skipped.
-
-**Requirements:**<br>
-* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-
-**Alias(es):**<br>
-* `fs`
-
-**Example(s):**<br>
-* `~>forceskip`
-* `~>fs`
-
-## `~>forward <time>`
-**Description:**<br>
-This command will skip the song forward by the time given.
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-
-**Alias(es):**<br>
-* `skipahead`
-
-**Example(s):**<br>
-* `~>forward 2m`
-* `~>skipahead 1m20s`
-
-## `~>lyrics {current/search term}`
-**Description:**<br>
-This command will show you the lyrics for the current song you are playing or for the song you want to search. If no parameter is given then it will search for the lyrics of the current song.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>lyrics`
-* `~>lyrics current`
-* `~>lyrics Rick Astley - Never Gonna Give You Up`
-
-## `~>move {vc}`
-**Description:**<br>
-This command will move Mantaro to the Voice-Chat you specified. If a channel isn't specified it will move Mantaro to the channel you are currently connected to.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>move Music 1`
-
-## `~>np`
-**Description:**<br>
-This command will displays the song that is currently playing with timestamps.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>np`
-
-## `~>ns`
-**Description:**<br>
-This command will show you the song that will play next.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Alias(es):**<br>
-* `nextsong`
-
-**Example(s):**<br>
-* `~>np`
-* `~>nextsong`
-
-## `~>pause`
-**Description:**<br>
-This command will pause the music Player or unpause the Player if already paused.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Alias(es):**<br>
-* `resume`
-* `unpause`
-
-**Example(s):**<br>
-* `~>pause`
-* `~>resume`
-* `~>unpause`
-
-## `~>play {soundcloud} <url/search term>`
-**Description:**<br>
-This command automatically connects Mantaro to your current Voice-Chat and plays the song you specified. When using a search term Mantaro will give you a list of options, you will need to type the number corresponding to the song you wish to play.<br>
-
-**Requirements:**<br>
-* This command requires you to be connected to a Voice-Chat.
-
-**Example(s):**<br>
-* `~>play https://youtu.be/dQw4w9WgXcQ`
-* `~>play Rick Astley - Never Gonna Give You Up`
-* `~>play soundcloud Rick Astley - Never Gonna Give You Up`
-
-## `~>playnow {soundcloud} <song url/query>`
-**Description:**<br>
-This command will place the requested song at the top of the queue and play it once the current song ends.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-* This command requires you to be connected to a Voice-Chat.
-
-**Example(s):**<br>
-* `~>playnow https://youtu.be/dQw4w9WgXcQ`
-* `~>playnow Rick Astley - Never Gonna Give You Up`
-* `~>playnow soundcloud Rick Astley - Never Gonna Give You Up`
-
-## `~>queue {page} [clear]`
-**Description:**<br>
-This command displays the current queue or the selected page of the queue.<br>
-
-**Subcommand(s):**<br>
-* `clear`: If this subcommand is used then it clears the full queue.
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) for the **clear** subcommand.
-
-**Alias(es):**<br>
-* `q`
-
-**Example(s):**<br>
-* `~>queue`
-* `~>q`
-* `~>queue 2` will show the page 2 of the queue.
-* `~>queue clear` will clear the full queue.
-
-## `~>removetrack <tracknumber/trackrange/first/next/last>`
-**Description:**<br>
-This command removes the given track(s) from the queue.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Example(s):**<br>
-* `~>removetrack first` will remove the first track in the queue.
-* `~>removetrack next` will remove the upcoming track from the queue.
-* `~>removetrack last` will remove the last track from the queue.
-* `~>removetrack 2` will remove track 2 from the queue.
-* `~>removetrack 1-10` will remove track 1-10 from the queue.
-
-## `~>repeat {queue}`
-**Description:**<br>
-This command repeats the current track or queue.<br>
-
-**Requirements:**<br>
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Example(s):**<br>
-* `~>repeat` will repeat the current song playing.
-* `~>repeat queue` will repeat the current queue playing.
-
-## `~>restartsong`
-**Description:**<br>
-This command will rewind the current song back to the start.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-
-**Example(s):**<br>
-* `~>restartsong`
-
-## `~>rewind <time>`
-**Description:**<br>
-This command will rewind the song back by the time given.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge).
-
-**Example(s):**<br>
-* `~>rewind 1m20s`
-
-## `~>shuffle`
-**Description:**<br>
-This command will shuffle the current queue.<br>
-
-**Requirements:**<br>
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Example(s):**<br>
-* `~>shuffle`
-
-## `~>skip`
-**Description:**<br>
-This command skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) to skip immediately.
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Example(s):**<br>
-* `~>skip`
-
-## `~>stop`
-**Description:**<br>
-This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can stop immediately*.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) to stop immediately.
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Example(s):**<br>
-* `~>stop`
-
-## `~>volume <number> [check]`
-**Description:**<br>
-This command sets the volume to the percentage specified (1-100).<br>
-
-**Subcommand(s):**<br>
-* `check`: If this subcommand is used then it will show the current volume.
-
-**Requirements:**<br>
-* [**This is a Mantaro premium only feature**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
-
-**Example(s):**<br>
-* `~>volume 10`
-* `~>volume check`
+**We appreciate everyone who pledges and/or donates to Mantaro, love you all :heart:**
+
+# Premium Perks
+
+### User perks:
+* The feel of being amazing.
+* Up to two times money from ~>loot.
+* The ability to use ~>dailycrate
+* No Music length limit.
+* Volume command.
+* The ability to queue Youtube & Twitch streams.
+* No queue limit, queue as many songs as you may like.
+* Access to premium crate drops from mine and fish.
+* Ability to customize your User Profile.
+* A Donator badge for your Profile.
+
+### Guild Perks
+* No Music length limit for everyone.
+* No queue limit for everyone, queue as many songs as you may like.
+* The ability to queue Youtube & Twitch streams for everyone.
+* Volume command for everyone.
+* The ability to have more than 100 custom commands.
+
+# What you get for Donating via PayPal
+* 6 USD: 6-months key. (User key)
+* 12 USD: 1-year key. (User or Guild key)
+* 50 USD: Patreon bot for one server.
+
+Note: If you donate, let's say, $24USD, you can get either 2 1-year keys, or one 1-year key and 2 6-month keys, etc. Your choice!<br>
+Note 2: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key!<br>
+Please contact Kodehawa#3457 if you send a donation using this way, so I can deliver your key <3
+
+# What you get for Donating via Patreon
+#### To claim these you will have to have your Discord linked to patreon. Unsure how to do this? View [this](https://patreon.zendesk.com/hc/en-us/articles/212052266-How-do-I-receive-my-Discord-role) Wiki article.
+
+### 2$. - Friend!
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 1 premium key that you can either apply to a Guild, yourself or another user.
+
+### 4$. - Patreon Bot
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 2 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+
+### 8$ - Milestoner
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 4 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+* A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+
+### 14$. - Server Supporter
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 7 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+* A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+
+### 50$. - Awooosome
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 24 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+* A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+
+### 70$. - Funder
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 34 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+* A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+
+### 100$. - B-But why?!
+* 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
+* 50 premium keys that you can either apply to a Guild, yourself or another user.
+* Access to the Patreon Bot which has lag free music and beta features.
+* A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
+* We will add any feature you request as long as its possible and not unethical.
+
+(Note this perk is highly to change as we dont expect anyone to actually do this much. If you do thank you very very much.)
+
+# Claiming and Using your Perks
+
+### How do I claim my rewards.
+Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server.
+To get additional keys (if you pledged more than 1$) just poke us and we will create them for you.
+To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a guild premium just do `~>activatekey <key>` with a guild key in that guild.
+If you donated via paypal simply poke us and we will create the proper amount of keys for you.
+
+### Donation methods
+* Patreon: http://patreon.com/mantaro
+* Paypal: https://www.paypal.me/kodemantaro
+
+### Note
+To allow the patreon bot to join a guild we will need that guilds ID (unique identifier). You don't know how to get those? Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the `~>serverinfo` command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
