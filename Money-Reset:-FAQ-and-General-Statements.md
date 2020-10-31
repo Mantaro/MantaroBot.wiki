@@ -68,7 +68,7 @@ New stuff that's to come in the update following the money reset:
 1. Reduced and improved some ratelimits.
 1. Improved the looks of some commands.
 1. Add ~>market sell allof
-1. Pet system, check !!pet
+1. Pet system
 1. Add a way to use a custom DJ role.
 1. Allow a married couple to buy and name a car and a house.
 1. Allow a married couple to set a shared timezone.
@@ -77,3 +77,5 @@ New stuff that's to come in the update following the money reset:
 1. Big revamp to the appearance of some commands.
 1. Fish gives now twice as much money.
 1. **A lot more!**
+
+Full changelog will be available on the support server.
