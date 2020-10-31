@@ -1,5 +1,9 @@
 Hello!
-If you're reading this is probably because you saw the announcement, or because the money has been reset already.
+If you're reading this is probably b
+
+Because you saw the announcement, or because the money has been reset already. **Your inventory was kept, use it to get some head-start money!**. You might NOT want to sell it all, see `~>cast ls` for details.
+
+This is final, and complaining on the support server won't get you anywhere. Please, *please* read the reasons stated below.
 
 This doesn't apply to the premium instance, as it's money isn't inflated by the reasons said below.
 
@@ -7,6 +11,9 @@ This doesn't apply to the premium instance, as it's money isn't inflated by the 
 1. The leaderboard for money has been stale for *3* years, due to a bug that allowed very bad stuff :tm: to happen with money. Therefore it was *impossible* to reach any kind of money lb position, ever.
 2. As such, my motivation to add anything to currency was diminished.
 3. We ran two polls whether the community wanted this change, spaced out almost by a year: both of them ended in the community agreeing that it is needed.
+4. The old lb players were mostly there bc of bugs and before bot detection was implemented.
+
+Should we have wiped this sooner? Probably. But we (as, mostly, me) feared the backslash. After 6.0 release though, I feel like it's necessary to keep the game afloat.
 
 ## FAQ
 _Q: Will the money badges be readjusted?_
@@ -50,9 +57,25 @@ A: Gamble will have a per-gamble limit of 10,000 credits per-gamble. Other restr
 
 ## What's to come?
 New stuff that's to come in the update following the money reset:
-1. Salvage command.
-2. Command daily quests (opt-in).
-3. Chop command.
-4. Two new different kinds of tools and challenges.
-5. Official usages for (almost) all market items.
-6. A ton of new other small improvements :)
+1. Gamble max amount (per-gamble) is now 10000.
+1. Gamble is now unlocked.
+1. Slots max amount (per run) is now 50000.
+1. You can use a maximum of 50 slot tickets at a time on the slots machine.
+1. Some item values are changed around.
+1. Hellfire and Moon Rune tools.
+1. Chop command, and new items coming with it.
+1. Add rock to the mine drops.
+1. Casting tools now requires wood.
+1. Add a way to salvage broken tools.
+1. Reduced and improved some ratelimits.
+1. Improved the looks of some commands.
+1. Add ~>market sell allof
+1. Pet system, check !!pet
+1. Add a way to use a custom DJ role.
+1. Allow a married couple to buy and name a car and a house.
+1. Allow a married couple to set a shared timezone.
+1. Add d20 format to roll.
+1. Made limits lower, made useitem stack size max. 15 instead of 9.
+1. Big revamp to the appearance of some commands.
+1. Fish gives now twice as much money.
+1. **A lot more!**
