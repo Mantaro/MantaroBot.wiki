@@ -1,7 +1,5 @@
 Hello!
-If you're reading this is probably b
-
-Because you saw the announcement, or because the money has been reset already. **Your inventory was kept, use it to get some head-start money!**. _You might not want to sell it all_, see `~>cast ls` for details.
+If you're reading this is probably because you saw the announcement, or because the money has been reset already. **Your inventory was kept, use it to get some head-start money!**. _You might not want to sell it all_, see `~>cast ls` for details.
 
 This is final, and complaining on the support server won't get you anywhere. Please, *please* read the reasons stated below.
 
