@@ -1,1 +1,1 @@
-Copyright 2017-2020 David Rubio Escares / Kodehawa. Wiki maintained by Haxiz#4470, majority written by MrLar#1810.
+Copyright 2016-2020 David Rubio Escares / Kodehawa. Wiki maintained by Haxiz#4470, majority written by MrLar#1810.
