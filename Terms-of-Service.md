@@ -51,6 +51,8 @@ The information is highly confidential and won't be sold or used by any other pu
 
 3.2.- *Usage and cheating/botting*: Cheating and/or botting (using selfbots/userbots/macros on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
 
+3.2.1.- Keyboard macros are disallowed if they perform more than one command per keypress. If you have a macro to do "~>chop" and then you have to press enter then that's OK, but if you do one that does "chop -> enter -> mine -> enter -> loot" then that's NOT okay and it's considered botting. I get bored of typing `~>mine` too sometimes, but don't run multiple commands with a single key press! That'll just get you flagged. 
+
 3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated**, its data deleted without prior warning and the end user will be blocked from using the bot.
 
 3.4.- *Appeals*: It's possible to file a full appeal with the reasons on *why* you want to be unblocked from using the bot by sending an apology letter regarding the following points:
