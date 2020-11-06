@@ -51,7 +51,7 @@ The information is highly confidential and won't be sold or used by any other pu
 
 3.2.- *Usage and cheating/botting*: Cheating and/or botting (using selfbots/userbots/macros on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
 
-3.2.1.- Keyboard macros are disallowed if they perform more than one command per keypress. If you have a macro to do "~>chop" and then you have to press enter then that's OK, but if you do one that does "chop -> enter -> mine -> enter -> loot" then that's NOT okay and it's considered botting. I get bored of typing `~>mine` too sometimes, but don't run multiple commands with a single key press! That'll just get you flagged. 
+3.2.1.- Keyboard macros are disallowed if they perform more than one command per keypress. If you have a macro to do `~>chop` and then you have to press enter then that's ok, but if you do one that does "chop -> enter -> mine -> enter -> loot" then that's NOT okay and it's considered botting. I get bored of typing `~>mine` too sometimes, but don't run multiple commands with a single key press! That'll just get you flagged. 
 
 3.3.- *Re-incidences*: If the end user continues to cheat on the games/currency commands, the account will be **terminated**, its data deleted without prior warning and the end user will be blocked from using the bot.
 
@@ -75,7 +75,7 @@ This _includes_ Discord Nitro trades, as some people just tend to send the money
 
 4.1.- All premium features of the bot are active only for the time you, either bought it (by an one-time donation) or **until you stop pledging**
 
-4.2.- No premium feature shall give the end user a unfair advantage over other users on the currency commands, with the exception of reduced ratelimits. 
+4.2.- No premium feature shall give the end user a clearly unfair advantage over other users on the currency commands, with the exception of reduced ratelimits. 
 
 4.3.- *Patreon Bot*: The Patreon Bot is an instance of Mantaro which runs on a separate server, with way more resources avaliable and overall reduced latency. By all means, the usage of the patreon bot is also entitled to the agreement of this licence, and the licence can be enforced over the use of it.
 
