@@ -5,7 +5,7 @@
 ### User perks:
 * The feel of being amazing.
 * Up to two times money from ~>loot.
-* Up to twice the money from ~>chop, ~>mine and ~>fish (Can be anywhere from 1.1x to 2x)
+* Up to twice the money from ~>chop, ~>mine and ~>fish (Can be anywhere from 1.1x to 2x per run)
 * The ability to use ~>dailycrate
 * Double money on ~>daily
 * No Music length limit.
