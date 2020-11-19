@@ -1,13 +1,3 @@
-# Important Change to Birthday Announcer since September 21, 2020
-Short explanation:<br>
-**Users now need to use `~>birthday allowserver` to allow their birthday to be announced on the server.<br>**
-
-Long explanation:<br>
-Due to a recent change on Discord's side, we are no longer allowed to cache members, so we dont know what users are in a server. Hence the need for users to allow themselves manually, so we can create that list.<br>
-
-Even longer explanation:<br>
-Please read [this](https://github.com/Mantaro/MantaroBot/wiki/Changes-to-the-birthday-announcement-system).
-
 # What is the Birthday Announcer?
 The Birthday Announcer is a function in Mantaro that allows her to send a birthday message to celebrate someone's birthday. Mantaro will send a message in the specified channel for each user and will provide them with the specified birthday role for that day.
 
