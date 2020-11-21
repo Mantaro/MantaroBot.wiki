@@ -11,7 +11,6 @@ Do *not* include the symbols <> or {} when executing any command.
 **Permissions:**
 
 * **Embed**: Mantaro requires the "Embed links" Discord permission.
-* **Files**: Mantaro requires the "Attach Files" Discord permission.
 
 
 
@@ -35,6 +34,16 @@ Suck someone's blood on the server.
 **Example(s):**<br>
 * `~>bloodsuck @Kodehawa#3457`
 
+## `~>blush <@mention>`
+**Description:**<br>
+Blushes at someone on the server.
+
+**Requirement(s):**<br>
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
+
+**Example(s):**<br>
+* `~>blush @Kodehawa#3457`
+
 ## `~>cuddle <@mention>`
 **Description:**<br>
 Cuddle someone on the server 
@@ -50,7 +59,7 @@ Cuddle someone on the server
 Smash your head on a desk i guess?
 
 **Requirement(s):**<br>
-* This command requires [**Files** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>facedesk`
@@ -100,7 +109,7 @@ Kiss someone on the server.
 Call something or someone lewd.
 
 **Requirement(s):**<br>
-* This command requires [**Files** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>lewd`
@@ -121,7 +130,7 @@ Lick someone ~~kinky~~.
 Meow at something or someone. 
 
 **Requirement(s):**<br>
-* This command requires [**Files** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>meow`
@@ -132,7 +141,7 @@ Meow at something or someone.
 Nom someone or something.
 
 **Requirement(s):**<br>
-* This command requires [**Files** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands#basic-knowledge).
 
 **Example(s):**<br>
 * `~>nom`
