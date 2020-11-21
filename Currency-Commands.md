@@ -302,7 +302,7 @@ Allows you to buy a pet so you can take care of it. A pet will also help you out
 * `hydrate`: This will hydrate your pet.
 * `list`: This will show you a list of the currently available pets and their abilities.
 * `status`: This will show you the current status of your pet.
-* `pet`: This will pet your pet.
+* `pet {@mention}`: This will pet your pet. If you mention someone you will instead pet that person's pet.
 * `rename <name>`: This will rename your pet with the given name.
 * `feed <food> {amount}`: This will feed your pet the specified food.
 * `remove`: This will remove your pet and reset all your pet stats.
@@ -316,6 +316,7 @@ Allows you to buy a pet so you can take care of it. A pet will also help you out
 * `~>pet info dog`
 * `~>pet list`
 * `~>pet buy Doggo dog`
+* `~>pet pet @Kodehawa#3457`
 * `~>pet status`
 
 ## 🏆 `~>profile {mention/username/tag/nickname}`
@@ -331,6 +332,7 @@ Look at your own or the given person's profile.
 * `hidetag`: This will hide the tags (#xxxx) and IDs from your profile and your waifu list.
 * `claimlock {remove}`: This will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
 * `autoequip {disable}`: This will autoequip tools (Axe, Rod and Axe) when they break, assuming you have more of them in your inventory. Use the `disable` option to turn this off.
+* `inventorysort <type>`: This will sort your inventory based on the type of sort you specify. You can sort by VALUE, VALUE_TOTAL, AMOUNT, TYPE or RANDOM.
 * `displaybadge <badge/reset/none>`: This will change the current badge on display for your profile. Use the `reset` option to reset your badge. Use the `none` option to have no badge show up.
 
 **Requirements:**<br>
@@ -344,6 +346,7 @@ Look at your own or the given person's profile.
 * `~>profile timezone GMT+2`
 * `~>profile lang es_ES`
 * `~>profile widgets header, credits, reputation, birthday, marriage, badges`
+* `~>profile inventorysort RANDOM`
 
 ## 🏆 `~>rep <mention/username/user tag>`
 **Description:**<br>
@@ -409,7 +412,7 @@ Uses the amount of credits specified to roll the slot machine. You can also buy 
 
 ## `~>transfer <mention> <amount>`
 **Description:**<br>
-Transfer someone money.
+Transfer someone money. You can transfer a max of 500,000 credits, and you cannot transfer to/from a new Discord account (update 6.0.5).
 
 **Requirements:**<br>
 * This command requires you to have credits to transfer.
