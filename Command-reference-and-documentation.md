@@ -75,6 +75,7 @@ A full Action Commands documentation can be found [here](https://github.com/Mant
 **List of Commands:**
 * `~>bite <@mention>`
 * `~>bloodsuck <@mention>`
+* `~>blush <@mention>`
 * `~>cuddle <@mention>`
 * `~>facedesk`
 * `~>highfive <@mention>`
