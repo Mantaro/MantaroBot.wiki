@@ -138,7 +138,7 @@ Manage your waifus. Using the command on its own (no subcommands) will show you 
 
 **Subcommand(s):**<br>
 * `stats`: This shows you your current waifu status and values.
-* `buyslot`: This lets you buy one more waifu slot. You can have a max of 20 slots.
+* `buyslot`: This lets you buy one more waifu slot. You can have a max of 30 slots.
 * `claim <mention/id>`: This lets you claim an user as your waifu.
 * `optout`: This will opt you out **completely** from the waifu command. **YOU CANNOT UNDO THIS**. You will become unclaimable and you wont be able to claim people either.
 * `unclaim <mention/id>`: This lets you unclaim an user. You can also use User ID's to unclaim people you do not share servers with. Check our FAQ on unclaiming ["Unknown Users"](https://github.com/Mantaro/MantaroBot/wiki/FAQ#10--can-i-unclaim-people-who-i-no-longer-share-a-server-with-or-that-show-as-unknown-user-waifu-command) for more help.
