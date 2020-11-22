@@ -18,7 +18,7 @@ Hope you have a good day!
 **[Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)**
 
 ## Custom Commands
-**[Custom commands "v3"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-%22v3%22)**\
+**[Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)**\
 **[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**\
 **[Custom commands Deprecated "v2"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)**
 
