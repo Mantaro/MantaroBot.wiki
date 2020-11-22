@@ -18,9 +18,9 @@ Hope you have a good day!
 **[Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)**
 
 ## Custom Commands
-**[Custom Commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)**\
-**[Custom Commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**\
-**[Custom Commands Deprecated "v2"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)**
+**[Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)**\
+**[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**\
+**[Custom commands Deprecated "v2"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)**
 
 ## Currency
 **[101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)**\
