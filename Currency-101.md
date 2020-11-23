@@ -1,31 +1,59 @@
 # Basics
 ## Items and their uses
 Please note that every item **not** listed here does not have any use and is merely for collecting.\
-All of these items (if not outlined otherwise) can be used with `~>useitem <item name>` where item name is either the emote they use in discord, part of the name or the full name **in quotes**. Additionally potions and fishing bait can be stacked with `~>useitem <item name> -amount X` 
 
-| Icon | Name | Use/Description
-|:-----------:|:-----------:|:-----------:|
-| <img src="https://canary.discordapp.com/assets/771f1b2ac96411a6c12b14ed3d0279ba.svg" width="64"/> | Haste Potion | Can be bought. Allows you to collect more stuff from commands like loot for 2 sessions*. |
-| <img src="https://canary.discordapp.com/assets/2113c50fce3233fa9f9095bae3d314b4.svg" width="64"/> | Milky Potion | Can be bought. Used to clear **all** active potion effects. |
-| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/> | Energy Beverage | Can be bought. Gives less durability loss when mining or fishing. Lasts only 3 sessions*. |
-| <img src="https://canary.discordapp.com/assets/deb1db01d54ee99ef50ceccc9aa79bfd.svg" width="64"/> | Mop | Can be bought. Used to clear your current dust level. More details after the casting section. |
-| <img src="https://canary.discordapp.com/assets/4829c20f23f41db51bc88122046d9759.svg" width="64"/> | Waifu Pill | Can be bought. Gives you a significant advantage on mine and fish if one of your waifus (additional info in another section) is valued at over 10 million. Lasts 5 sessions*. |
-| <img src="https://canary.discordapp.com/assets/d9142d48843740db6d3f3f5d2900a1da.svg" width="64"/> | Fishing Bait | Can be bought. Gives you a higher chance of catching fish. |
-| <img src="https://canary.discordapp.com/assets/5d1c4702f5cfaccd74882f2598c4ba0e.svg" width="64"/> | Fishing Rod**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the fish command. |
-| <img src="https://canary.discordapp.com/assets/4d61ad14c090b4d6a2d1c989d78bc273.svg" width="64"/> | Pickaxe**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the mine command. |
-| <img src="https://canary.discordapp.com/assets/8fcc8d0ef94613a8b00f6caa0c615037.svg" width="64"/> | Slot Ticket** | Can be bought. Used with the slot command in place of credits further info in the credit gaining section. |
-| <img src="https://canary.discordapp.com/assets/7247ff3d7a609104aa79cf391ea269b6.svg" width="64"/> | Wrench**<sub>a</sub> | Regular one can be bought, better ones can be casted. Allows you to use the cast command. More info below. |
-| <img src="https://canary.discordapp.com/assets/2ae5d700ad126cd09e9ebe000f795c3d.svg" width="64"/> | Love Letter** | Given after marrying. Can be used to write a marry letter, more info in profile section. |
-| <img src="https://canary.discordapp.com/assets/1af980baa9905025f174dace30ac031b.svg" width="64"/> | Ring** | Can be bought. Two of these are needed to propose a marriage, more info in profile section. |
-| <img src="https://cdn.discordapp.com/emojis/556992254749966346.png" width="64"/> | Loot Crate | Dropped with 1% chance from loot. Contains various items and can be used with `~>opencrate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/556992254623875073.png" width="64"/> | Gem Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem crate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/556992254472880129.png" width="64"/> | Gem Premium Crate | Dropped with 2% chance from mine. Contains various items and can be used with `~>opencrate gem premium crate` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/556992254770937876.png" width="64"/> | Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate treasure` along side a bought crate key. More details below. |
-| <img src="https://cdn.discordapp.com/emojis/556992254724538417.png" width="64"/> | Premium Fish Treasure | Dropped with 5% chance from fish. Contains various items and can be used with `~>opencrate premium treasure` along side a bought crate key. More details below. |
+### Potions/Usable
+All of these items can be used with `~>useitem <item name>` where item name is either the emote they use in discord, part of the name or the full name **in quotes**. Additionally potions and fishing bait can be stacked with `~>useitem <item name> -amount <amount>` 
+
+| Icon                                                                                                 | Name                             | Use/Description                                                                                                                                                                          | How to use?                           |
+|:----------------------------------------------------------------------------------------------------:|:--------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------:|
+| <img src="https://canary.discordapp.com/assets/771f1b2ac96411a6c12b14ed3d0279ba.svg" width="64"/>    | Haste Potion                     | Can be bought. Allows you to collect more stuff from commands like loot for 2 sessions*.                                                                                                 | `~>useitem "Haste Potion"`            |
+| <img src="https://canary.discordapp.com/assets/2113c50fce3233fa9f9095bae3d314b4.svg" width="64"/>    | Milky Potion                     | Can be bought. Used to clear **all** active potion effects.                                                                                                                              | `~>useitem "Milky Potion"`            |
+| <img src="https://canary.discordapp.com/assets/de1a2435b75d7424d1b2b907114ae688.svg" width="64"/>    | Energy Beverage                  | Can be bought. Gives less durability loss when mining or fishing. Lasts only 3 sessions*.                                                                                                | `~>useitem "Energy Beverage"`         |
+| <img src="https://discordapp.com/assets/ba5be176ff3630e7bd154623ebac6522.svg" width="64"/>           | Mop                              | Can be bought. Used to clear your current dust level. More details after the casting section.                                                                                            | `~>useitem Mop`                       |
+| <img src="https://canary.discordapp.com/assets/4829c20f23f41db51bc88122046d9759.svg" width="64"/>    | Waifu Pill                       | Can be bought. Gives you a significant advantage on mine and fish if one of your waifus (additional info in another section) is valued at over 10 million. Lasts 3 sessions*.            | `~>useitem "Waifu Pill"`              |
+| <img src="https://canary.discordapp.com/assets/d9142d48843740db6d3f3f5d2900a1da.svg" width="64"/>    | Fishing Bait                     | Can be bought. Gives you a higher chance of catching fish.                                                                                                                               |` ~>useitem "Fishing Bait"`            |
 
 \* A sessions lasts as long as you do not find any items/credits or until you are told it ended. Beverage sessions last exactly one use of the command each.\
-\*\* Does nothing when used with ~>useitem.\
-<sub>a</sub> All variations of this item included. 
+
+### Crates
+All of these items are crates you can randomly encounter while using other commands.
+
+| Icon                                                                                                 | Name                             | Use/Description                                                                                                                                                                          | How to use?                           |
+|:----------------------------------------------------------------------------------------------------:|:--------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------:|
+| <img src="https://cdn.discordapp.com/emojis/556992254749966346.png" width="64"/>                     | Loot Crate                       | Dropped with 1% chance from loot. Requires you to buy a crate key from the market to open. More details below.                                                                           | `~>opencrate`                         |
+| <img src="https://cdn.discordapp.com/emojis/556992254623875073.png" width="64"/>                     | Gem Crate                        | Dropped with 2% chance from mine. Requires you to buy a crate key from the market to open. More details below.                                                                           | `~>opencrate gem crate`               |
+| <img src="https://cdn.discordapp.com/emojis/556992254472880129.png" width="64"/>                     | Gem Premium Crate                | Dropped with 2% chance from mine. Requires you to buy a crate key from the market to open. More details below.                                                                           | `~>opencrate gem premium crate`       |
+| <img src="https://cdn.discordapp.com/emojis/556992254770937876.png" width="64"/>                     | Fish Treasure                    | Dropped with 5% chance from fish. Requires you to buy a crate key from the market to open. More details below.                                                                           | `~>opencrate treasure`                |
+| <img src="https://cdn.discordapp.com/emojis/556992254724538417.png" width="64"/>                     | Premium Fish Treasure            | Dropped with 5% chance from fish. Requires you to buy a crate key from the market to open. More details below.                                                                           | `~>opencrate premium treasure`        |
+
+### Tools
+All of these are the different tools you use on different commands. These commands won't work unless you have equipped (or in the case of cast specified) the tool you own.
+
+| Icon                                                                                                 | Name                             | Use/Description                                                                                                                                                                          | How to use?                           |
+|:----------------------------------------------------------------------------------------------------:|:--------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------:|
+| <img src="https://canary.discordapp.com/assets/5d1c4702f5cfaccd74882f2598c4ba0e.svg" width="64"/>    | Fishing Rod*                     | Regular one can be bought, better ones can be casted. Allows you to use the fish command.                                                                                                | `~>fish`                              |
+| <img src="https://canary.discordapp.com/assets/4d61ad14c090b4d6a2d1c989d78bc273.svg" width="64"/>    | Pickaxe*                         | Regular one can be bought, better ones can be casted. Allows you to use the mine command.                                                                                                | `~>mine`                              |
+| <img src="https://discordapp.com/assets/76e6d179559520cd50c0f603ca15c517.svg" width="64"/>           | Axe*                             | Regular one can be bought, better ones can be casted. Allows you to use the chop command.                                                                                                | `~>chop`                              |
+| <img src="https://canary.discordapp.com/assets/7247ff3d7a609104aa79cf391ea269b6.svg" width="64"/>    | Wrench*                          | Regular one can be bought, better ones can be casted. Allows you to use the cast command. More info below.                                                                               | `~>cast`                              |
+
+\* All variations of this item included.
+
+### Misc
+All of these are items used in many other different commands not mentioned before.
+
+| Icon                                                                                                 | Name                             | Use/Description                                                                                                                                                                          | How to use?                           |
+|:----------------------------------------------------------------------------------------------------:|:--------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------:|
+| <img src="https://canary.discordapp.com/assets/8fcc8d0ef94613a8b00f6caa0c615037.svg" width="64"/>    | Slot Ticket                      | Can be bought. Used with the slot command in place of credits further info in the credit gaining section.                                                                                | `~>slots -useticket <amount>`         |
+| <img src="https://canary.discordapp.com/assets/2ae5d700ad126cd09e9ebe000f795c3d.svg" width="64"/>    | Love Letter                      | Given after marrying. Can be used to write a marry letter, more info in profile section.                                                                                                 | `~>marry createletter <content>`      |
+| <img src="https://canary.discordapp.com/assets/1af980baa9905025f174dace30ac031b.svg" width="64"/>    | Ring                             | Can be bought. Two of these are needed to propose a marriage, more info in profile section.                                                                                              | `~>marry <@mention>`                  |
+| <img src="https://discordapp.com/assets/deea117ff9db07e31d8658a505394d01.svg" width="64"/>           | House                            | Can be bought. Once you are married you can set a House as your Marriage House.                                                                                                          | `~>marry buyhouse <name>`             |
+| <img src="https://discordapp.com/assets/53b7f069eafe8fd4fd29b1242eeb82e3.svg" width="64"/>           | Car                              | Can be bought. Once you are married you can set a House as your Marriage Car.                                                                                                            | `~>marry buycar <name>`               |
+| <img src="https://cdn.discordapp.com/emojis/762425894857605150.png" width="64"/>                     | Pet House                        | Can be bought. You need at least one Pet House to buy a pet.                                                                                                                             | `~>marry buycar <name>`               |
+
+
+
+
 ## Market
 The market is rather simple to use. You can use just `~>market` to show a list of all items and `~>market buy <amount> <item>` and `~>market sell <amount> <item>` to buy and sell. (Using all as
 
