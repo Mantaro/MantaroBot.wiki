@@ -1,6 +1,5 @@
-# Item Documentation
 
-## Intro
+# Intro
 Mantaro has had many items across the years, some currently obtainable, some that have been removed.
 This page looks to document all the items that have been part of Mantaro and give a brief description of them.
 
