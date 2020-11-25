@@ -13,12 +13,16 @@ It is in no way the "correct", the "best" or the "only" way of using Mantaro. It
 
 # Concepts
 
-### Credits
-The currency used in Mantaro is called Credits. The main purpose of the currency system is to collect Credits.
-
 ### Global Currency
 Mantaro's currency system is global. What this means is that your progress/items/credits/etc are the same across all servers.
 This means that something like spawning credits or items with a command is not possible, as it would throw the currency system into complete chaos. 
+
+### Credits
+The currency used in Mantaro is called Credits. The main purpose of the currency system is to collect Credits. Credits are necessary for many of the purchases in the currency system.
+
+### Items
+Mantaro counts with over 100 items for users to collect and use. Some items are only meant to be collected, other items can bring bonuses to the user and other items can enable certain commands.\
+A full Item Documentation page can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation). It is not necessary to know all items or to look into this page, but know that it can be a good resource in the future.
 
 # Disclaimers
 ### Regarding External Software, Macros, etc. (Cheating)
