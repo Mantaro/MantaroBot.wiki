@@ -25,4 +25,4 @@ Hope you have a good day!
 ## Currency
 **[101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)**\
 **[Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)**\
-**[Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)**
+**[Full Item Documentation](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation)**

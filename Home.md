@@ -25,6 +25,6 @@ Use the links below to navigate to the section you would like to know more of.
 ## Currency
 #### [101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
 #### [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
-#### [Collectable Items](https://github.com/Mantaro/MantaroBot/wiki/Collectable-Items)
+#### [Full Item Documentation](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation)
 
 See you!
