@@ -4,16 +4,16 @@
 
 ### User perks:
 * The feel of being amazing.
-* Up to two times money from ~>loot.
-* Up to twice the money from ~>chop, ~>mine and ~>fish (Can be anywhere from 1.1x to 2x per run)
-* The ability to use ~>dailycrate
-* Double money on ~>daily
+* Up to two times money from `~>loot`.
+* Up to twice the money from `~>chop`, `~>mine` and `~>fish` (Can be anywhere from 1.1x to 2x per run)
+* The ability to use `~>dailycrate`.
+* Double money on `~>daily`.
 * No Music length limit.
 * Volume command.
 * The ability to queue Youtube & Twitch streams (lofi radio anyone?).
 * No queue limit, queue as many songs as you may like.
 * Access to premium crate drops from mine and fish.
-* Ability to customize your User Profile (~>profile widgets).
+* Ability to customize your User Profile (`~>profile widgets`).
 * A Donator badge for your Profile.
 
 ### Guild Perks
