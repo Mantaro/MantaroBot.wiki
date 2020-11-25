@@ -47,4 +47,4 @@ Offering such trades is a **permanent** blacklistable offense.
 <br>
 <br>
 
-Next -> [Currency 102](https://github.com/Mantaro/MantaroBot/wiki/Currency-102): Basic knowledge
+### Next -> [Currency 102: Basic knowledge](https://github.com/Mantaro/MantaroBot/wiki/Currency-102)
