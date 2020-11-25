@@ -1,3 +1,6 @@
+# Mantaro's custom command guide.
+**The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
+
 # What is v3?
 v3 is the future of custom commands. It features a far more customizable and cleaner experience compared to the original custom commands. The name v3 originates from the fact that it is the third instance of custom command handling.
 
