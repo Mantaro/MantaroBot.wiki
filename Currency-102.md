@@ -94,7 +94,7 @@ For that, the next thing to learn is about tools. There are many tools available
 | Fishing Rod    | <img src="https://discordapp.com/assets/2d827842d29f3408d9eb56fcdd96e589.svg" width="64"/> |
 | Axe            | <img src="https://discordapp.com/assets/76e6d179559520cd50c0f603ca15c517.svg" width="64"/> |
 
-These 3 basic tools are always available for you to buy at the market.
+These 3 basic tools are always available for you to buy at the market. As you progress you will be able to create better tools.
 
 ## Durability
 Most tools at your disposal have a durability value. As you use your tools, this value will continue to drop until your tool breaks. Durability changes across each type of tool and its different tiers, meaning better tools have more durability.\ 
