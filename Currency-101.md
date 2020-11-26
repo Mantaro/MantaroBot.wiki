@@ -12,7 +12,6 @@ It is in no way the "correct", the "best" or the "only" way of using Mantaro. It
 * [Currency 104](https://github.com/Mantaro/MantaroBot/wiki/Currency-104): Advanced knowledge
 
 # Concepts
-
 ### Global Currency
 Mantaro's currency system is global. What this means is that your progress/items/credits/etc are the same across all servers.
 This means that something like spawning credits or items with a command is not possible, as it would throw the currency system into complete chaos. 
@@ -24,6 +23,14 @@ The currency used in Mantaro is called Credits. The main purpose of the currency
 Mantaro counts with over 100 items for users to collect and use. Some items are only meant to be collected, other items can bring bonuses to the user and other items can enable certain commands.\
 A full Item Documentation page can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation). It is not necessary to know all items or to look into this page, but know that it can be a good resource in the future.
 
+### Dust
+Sometimes a few of the currency commands will "fail" and won't give you credits or items. A lot of those times you will gather dust instead. A few commands gather dust when successfully used.
+When starting out, dust shouldn't be one of your main concerns until later on. If your dust levels are high enough then you will not be able to cast new items until you clean your dust, but more on that later. 
+
+### Help Command
+This one is very important. If you ever feel lost or don't remember how a command works, you can check that command's help to get the information without having to open this wiki.
+To get a commands help you can use `~>help <name of command>`. Additionally, the command `~>help` will show you the full list of commands. You can also check our Command Documentation page [here](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation).
+
 # Disclaimers
 ### Regarding External Software, Macros, etc. (Cheating)
 If you have been caught using any external software, Macros (yes Macros are cheating) or similar you are breaking our [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service) and [Discord's Terms of Service](https://discordapp.com/terms). \
@@ -34,7 +41,6 @@ In minor cases you will be blacklisted from the bot and you may send a **polite*
 
 In very rare cases you may be blacklisted from the bot for being a huge d*ck to Developers or Staff.\
 In even rarer cases you may be blacklisted from the bot when you have been blacklisted on other bots.
-
 
 ### Regarding Exploiting bugs
 If you are caught exploiting major bugs in Mantaro to gain an advantage we will reset your profile entirely.\
