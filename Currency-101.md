@@ -32,7 +32,7 @@ This one is very important. If you ever feel lost or don't remember how a comman
 To get a commands help you can use `~>help <name of command>`. Additionally, the command `~>help` will show you the full list of commands. You can also check our Command Documentation page [here](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation).
 
 # Disclaimers
-### Regarding External Software, Macros, etc. (Cheating)
+## Regarding External Software, Macros, etc. (Cheating)
 If you have been caught using any external software, Macros (yes Macros are cheating) or similar you are breaking our [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service) and [Discord's Terms of Service](https://discordapp.com/terms). \
 Very notable is that automating your user account in any way using Discord API wrappers is a very bannable offense by discord. ([Context](https://support.discordapp.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots-))
 
@@ -42,13 +42,13 @@ In minor cases you will be blacklisted from the bot and you may send a **polite*
 In very rare cases you may be blacklisted from the bot for being a huge d*ck to Developers or Staff.\
 In even rarer cases you may be blacklisted from the bot when you have been blacklisted on other bots.
 
-### Regarding Exploiting bugs
+## Regarding Exploiting bugs
 If you are caught exploiting major bugs in Mantaro to gain an advantage we will reset your profile entirely.\
 Depending on the situation you may even be blacklisted.\
 Not reporting a major bug after having found it may cause us to misinterpret things. Your best bet is to simply report them.\
 If you have reported the bug and accidentally used it multiple times, you are fine. However, intentionally using it multiple times is still a no-go despite reporting it.
 
-### Regarding selling/buying stuff for real money
+## Regarding selling/buying stuff for real money
 Under **no** circumstances are you are allowed to sell/buy **anything** related to Mantaro for real money (this includes crypto currency of any kind). This is to prevent scams. If you are being offered a trade like this report them immediately and do not trade with them.\
 Falling for a scam like this will be faced with no support. You have been warned.
 
