@@ -133,4 +133,4 @@ Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroB
 <br>
 
 ### Back <- [Currency 101: Introduction](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
-### Next -> [Currency 103: Basic knowledge](https://github.com/Mantaro/MantaroBot/wiki/Currency-103)
+### Next -> [Currency 103: Intermediate knowledge](https://github.com/Mantaro/MantaroBot/wiki/Currency-103)
