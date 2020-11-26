@@ -5,7 +5,7 @@ In this page we seek to cover the most basic commands to get you started with th
 There are many ways of getting credits in Mantaro. However, we believe that the following commands are good places for you to get started.
 
 ## Daily
-The command that's most likely to be your first currency command is `~>daily`, which you can run every 24 hours for a base of 150$. However, if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$ as well as a random crate every multiple of 20.\
+The command that's most likely to be your first currency command is `~>daily`, which you can run every 24 hours for a base of 150$. However, if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$ as well as a random crate every multiple of 20 and a Magical Watch every multiple of 50.\
 Failing to collect your daily for 48 hours results in your streak getting reset to 0.\
 You can also give the money to someone else (will not affect your streak) yielding them ever so slightly more. To do so simply mention them while running the command.
 
