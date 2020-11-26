@@ -1,1 +1,167 @@
-Being worked on
+# Basic knowledge
+In this page we seek to cover the most basic commands to get you started with the currency system.
+
+# Credits - Where to start
+There are many ways of getting credits in Mantaro. However, we believe that the following commands are good places for you to get started.
+
+### Daily
+The command that's most likely to be your first currency command is `~>daily`, which you can run every 24 hours for a base of 150$. However, if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$ as well as a random crate every multiple of 20.\
+Failing to collect your daily for 48 hours results in your streak getting reset to 0.\
+You can also give the money to someone else (will not affect your streak) yielding them ever so slightly more. To do so simply mention them while running the command.
+
+<p align="center">
+  <img src="https://i.imgur.com/shjAPTz.png">
+</p>
+
+### Loot
+Loot is another command which can be used to gain easy credits. You can run it using `~>loot` every ~5 minutes which can yield credits and/or items (more credits than normal when a user is premium).\
+In certain conditions you can even find unique items.\
+Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
+
+<p align="center">
+  <img src="https://i.imgur.com/qL5URi8.png">
+</p>
+
+### Market
+The market is the place to go for buying or selling your items.\
+For starters, you can use `~>market` to bring up all the items available. You can use the arrow reactions to navigate through the different pages.
+
+<p align="center">
+  <img src="https://i.imgur.com/YYzvgxr.png">
+</p>
+
+To buy items you use `~>market buy <amount> <item>`. To sell items you use `~>market sell <amount> <item>`.
+
+<p align="center">
+  <img src="https://i.imgur.com/FhqJ43o.png">
+</p>
+<p align="center">
+  <img src="https://i.imgur.com/PfeyZr9.png">
+</p>
+
+Additionally, you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completely (for instance if they can't be sold) with `~>market dump <amount> <item>`.
+
+### Profile
+Your profile is your main point in the currency system. It will display your top items, your balance and a bunch more. To view your profile simply use `~>profile`, or to check someone else's profile use `~>profile <mention/name>`. 
+
+<p align="center">
+  <img src="https://i.imgur.com/a2bOfRn.png">
+</p>
+
+Your profile has many things you can customize. Here's a few of them:
+* Description: To change your description around you can use `~>profile description <your description here>`.
+* Display Badge: To change your display badge you can use `~>profile displaybadge <name of the badge>`. Of course, you need to have the badge you want to display, but we'll get into that later.
+* Timezone: To change your timezone you can use `~>profile timezone <timezone>`.
+* Widgets: This option is [**Premium only**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks). With this you can change around the order of how things show up on your profile, or keep them from showing up at all. Use `~>profile widgets` to get the instructions on how to use it.
+* Birthday: To change your birthday you can use `~>birthday dd/mm`.
+
+You can also marry a user when you own 2 Rings. Simply type `~>marry <mention>`. After that, the user you are marrying has to accept your marriage.\
+You may also end your marriage by typing `~>divorce`.
+
+<p align="center">
+  <img src="https://i.imgur.com/xy6PGAC.png">
+</p>
+<p align="center">
+  <img src="https://i.imgur.com/Or5K0bY.png">
+</p>
+
+You can also view all sorts of stats involving your activity in Currency using `~>profile stats`.\
+Finally, you can change the language in which Mantaro answers you using `~>profile lang <lang handle>`. Use `~>lang` for more information.
+
+### Balance
+Here is where you can check out your current balance. While your balance also shows up in your profile, sometimes you just want to check without all the other information showing up.\
+To check how many credits you have on your balance use `~>balance` or `~>bal` for short.
+
+<p align="center">
+  <img src="https://i.imgur.com/Q7ReRVW.png">
+</p>
+
+### Inventory
+Here is where you can check out all your items. Your profile will only show your top items, so here is the place to check all those items you have.\
+To check your item list use `~>inventory` or `~>inv` for short. If you want a more detailed version you can also use `~>inv -info`.
+
+<p align="center">
+  <img src="https://i.imgur.com/DWz7k77.png">
+</p>
+
+# Tools - Where to start
+The commands you just learned will help you get started out. However, they won't be enough for what's to come.
+For that, the next thing to learn is about tools. There are many tools available, each with different tiers, but for now we will focus on the 3 most basic tools: pickaxe, fishing rod and axe.
+
+| Name           | Icon                                                                                       |
+|:--------------:|:------------------------------------------------------------------------------------------:|
+| Brom's Pickaxe | <img src="https://discordapp.com/assets/6ed16a164f91fc0843c06088529e3a27.svg" width="64"/> |
+| Fishing Rod    | <img src="https://discordapp.com/assets/2d827842d29f3408d9eb56fcdd96e589.svg" width="64"/> |
+| Axe            | <img src="https://discordapp.com/assets/76e6d179559520cd50c0f603ca15c517.svg" width="64"/> |
+
+These 3 basic tools are always available for you to buy at the market.
+
+### Durability
+Most tools at your disposal have a durability value. As you use your tools, this value will continue to drop until your tool breaks. Durability changes across each type of tool and its different tiers, meaning better tools have more durability.\ 
+When your tool does break it will disappear. However, if the tool that broke has a broken item version, then you have ~80% chance of getting the broken version back.
+Not all tools have a broken version.
+
+After equipping your tools (see next section), you can check their durability by using `~>profile stats`.
+
+<p align="center">
+  <img src="https://i.imgur.com/n8OdRl1.png">
+</p>
+
+
+### Equip and Unequip
+To keep going forward first off you will need to equip your new tools. To equip one of your tools you can use `~>equip <tool name>`.
+
+<p align="center">
+  <img src="https://i.imgur.com/bO0vPk7.png">
+</p>
+
+If you want to unequip one of your tools you can use `~>unequip <tool type>`. Do bear in mind that the durability of the item you are unequipping comes into play here as well.
+If your item has not been used (has 100% durability) you will recover your item when unequipped. However, if you have used the item then two things can happen:
+1) If the tool you are unequipping has a broken version, then you will get the broken version back.
+2) If the tool you are unequipping doesn't have a broken version, then the tool will be lost, and you will get back some credits instead.
+
+<p align="center">
+  <img src="https://i.imgur.com/AdD7GPF.png">
+</p>
+
+### Mine
+Required Tool: Any Pickaxe.
+
+When you use `~>mine` you will go mining to get credits and/or items.
+The better the pickaxe you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
+Each time you mine you will get anywhere from 3 to 5 Mining XP.\
+Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
+
+<p align="center">
+  <img src="https://i.imgur.com/bwmSGau.png">
+</p>
+
+### Fish
+Required Tool: Any Fishing rod.
+
+When you use `~>fish` you will go fishing to get credits and/or items.
+The better the fishing rod you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
+Each time you mine you will get anywhere from 3 to 5 Fishing XP.\
+Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
+
+<p align="center">
+  <img src="https://i.imgur.com/eeGBGaN.png">
+</p>
+
+### Chop
+Required Tool: Any Axe.
+
+When you use `~>chop` you will go chopping trees to get credits and/or items.
+The better the axe you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
+Each time you mine you will get anywhere from 3 to 5 Chopping XP.\
+Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
+
+<p align="center">
+  <img src="https://i.imgur.com/FgxXOss.png">
+</p>
+
+<br>
+<br>
+
+### Back <- [Currency 101: Introduction](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
+### Next -> [Currency 103: Basic knowledge](https://github.com/Mantaro/MantaroBot/wiki/Currency-103)
