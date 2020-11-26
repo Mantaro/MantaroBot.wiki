@@ -12,22 +12,22 @@ It is in no way the "correct", the "best" or the "only" way of using Mantaro. It
 * [Currency 104](https://github.com/Mantaro/MantaroBot/wiki/Currency-104): Advanced knowledge
 
 # Concepts
-### Global Currency
+## Global Currency
 Mantaro's currency system is global. What this means is that your progress/items/credits/etc are the same across all servers.
 This means that something like spawning credits or items with a command is not possible, as it would throw the currency system into complete chaos. 
 
-### Credits
+## Credits
 The currency used in Mantaro is called Credits. The main purpose of the currency system is to collect Credits. Credits are necessary for many of the purchases in the currency system.
 
-### Items
+## Items
 Mantaro counts with over 100 items for users to collect and use. Some items are only meant to be collected, other items can bring bonuses to the user and other items can enable certain commands.\
 A full Item Documentation page can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation). It is not necessary to know all items or to look into this page, but know that it can be a good resource in the future.
 
-### Dust
+## Dust
 Sometimes a few of the currency commands will "fail" and won't give you credits or items. A lot of those times you will gather dust instead. A few commands gather dust when successfully used.
 When starting out, dust shouldn't be one of your main concerns until later on. If your dust levels are high enough then you will not be able to cast new items until you clean your dust, but more on that later. 
 
-### Help Command
+## Help Command
 This one is very important. If you ever feel lost or don't remember how a command works, you can check that command's help to get the information without having to open this wiki.
 To get a commands help you can use `~>help <name of command>`. Additionally, the command `~>help` will show you the full list of commands. You can also check our Command Documentation page [here](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation).
 
