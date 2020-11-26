@@ -4,7 +4,7 @@ In this page we seek to cover the most basic commands to get you started with th
 # Credits - Where to start
 There are many ways of getting credits in Mantaro. However, we believe that the following commands are good places for you to get started.
 
-### Daily
+## Daily
 The command that's most likely to be your first currency command is `~>daily`, which you can run every 24 hours for a base of 150$. However, if you run daily consecutively every 24 hours your streak will increase eventually gaining your more money up to a cap of 1000$ as well as a random crate every multiple of 20.\
 Failing to collect your daily for 48 hours results in your streak getting reset to 0.\
 You can also give the money to someone else (will not affect your streak) yielding them ever so slightly more. To do so simply mention them while running the command.
@@ -13,7 +13,7 @@ You can also give the money to someone else (will not affect your streak) yieldi
   <img src="https://i.imgur.com/shjAPTz.png">
 </p>
 
-### Loot
+## Loot
 Loot is another command which can be used to gain easy credits. You can run it using `~>loot` every ~5 minutes which can yield credits and/or items (more credits than normal when a user is premium).\
 In certain conditions you can even find unique items.\
 Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
@@ -22,7 +22,7 @@ Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroB
   <img src="https://i.imgur.com/qL5URi8.png">
 </p>
 
-### Market
+## Market
 The market is the place to go for buying or selling your items.\
 For starters, you can use `~>market` to bring up all the items available. You can use the arrow reactions to navigate through the different pages.
 
@@ -41,7 +41,7 @@ To buy items you use `~>market buy <amount> <item>`. To sell items you use `~>ma
 
 Additionally, you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completely (for instance if they can't be sold) with `~>market dump <amount> <item>`.
 
-### Profile
+## Profile
 Your profile is your main point in the currency system. It will display your top items, your balance and a bunch more. To view your profile simply use `~>profile`, or to check someone else's profile use `~>profile <mention/name>`. 
 
 <p align="center">
@@ -68,7 +68,7 @@ You may also end your marriage by typing `~>divorce`.
 You can also view all sorts of stats involving your activity in Currency using `~>profile stats`.\
 Finally, you can change the language in which Mantaro answers you using `~>profile lang <lang handle>`. Use `~>lang` for more information.
 
-### Balance
+## Balance
 Here is where you can check out your current balance. While your balance also shows up in your profile, sometimes you just want to check without all the other information showing up.\
 To check how many credits you have on your balance use `~>balance` or `~>bal` for short.
 
@@ -76,7 +76,7 @@ To check how many credits you have on your balance use `~>balance` or `~>bal` fo
   <img src="https://i.imgur.com/Q7ReRVW.png">
 </p>
 
-### Inventory
+## Inventory
 Here is where you can check out all your items. Your profile will only show your top items, so here is the place to check all those items you have.\
 To check your item list use `~>inventory` or `~>inv` for short. If you want a more detailed version you can also use `~>inv -info`.
 
@@ -96,7 +96,7 @@ For that, the next thing to learn is about tools. There are many tools available
 
 These 3 basic tools are always available for you to buy at the market.
 
-### Durability
+## Durability
 Most tools at your disposal have a durability value. As you use your tools, this value will continue to drop until your tool breaks. Durability changes across each type of tool and its different tiers, meaning better tools have more durability.\ 
 When your tool does break it will disappear. However, if the tool that broke has a broken item version, then you have ~80% chance of getting the broken version back.
 Not all tools have a broken version.
@@ -108,7 +108,7 @@ After equipping your tools (see next section), you can check their durability by
 </p>
 
 
-### Equip and Unequip
+## Equip and Unequip
 To keep going forward first off you will need to equip your new tools. To equip one of your tools you can use `~>equip <tool name>`.
 
 <p align="center">
@@ -124,7 +124,7 @@ If your item has not been used (has 100% durability) you will recover your item 
   <img src="https://i.imgur.com/AdD7GPF.png">
 </p>
 
-### Mine
+## Mine
 Required Tool: Any Pickaxe.
 
 When you use `~>mine` you will go mining to get credits and/or items.
@@ -136,7 +136,7 @@ Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroB
   <img src="https://i.imgur.com/bwmSGau.png">
 </p>
 
-### Fish
+## Fish
 Required Tool: Any Fishing rod.
 
 When you use `~>fish` you will go fishing to get credits and/or items.
@@ -148,7 +148,7 @@ Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroB
   <img src="https://i.imgur.com/eeGBGaN.png">
 </p>
 
-### Chop
+## Chop
 Required Tool: Any Axe.
 
 When you use `~>chop` you will go chopping trees to get credits and/or items.
