@@ -19,7 +19,7 @@ Hope you have a good day!
 
 ## Custom Commands
 **[Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)**\
-**[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**\
+**[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**
 
 ## Currency
 **[101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)**\
