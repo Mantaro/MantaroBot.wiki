@@ -44,13 +44,6 @@ Your profile has many things you can customize. Here's a few of them:
 * Widgets: This option is [**Premium only**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks). With this you can change around the order of how things show up on your profile, or keep them from showing up at all. Use `~>profile widgets` to get the instructions on how to use it.
 * Birthday: To change your birthday you can use `~>birthday dd/mm`.
 
-You can also marry a user when you own 2 Rings. Simply type `~>marry <mention>`. After that, the user you are marrying has to accept your marriage.\
-You may also end your marriage by typing `~>divorce`.
-
-![](https://i.imgur.com/xy6PGAC.png)
-
-![](https://i.imgur.com/Or5K0bY.png)
-
 You can also view all sorts of stats involving your activity in Currency using `~>profile stats`.\
 Finally, you can change the language in which Mantaro answers you using `~>profile lang <lang handle>`. Use `~>lang` for more information.
 
