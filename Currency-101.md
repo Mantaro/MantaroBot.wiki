@@ -31,6 +31,14 @@ When starting out, dust shouldn't be one of your main concerns until later on. I
 This one is very important. If you ever feel lost or don't remember how a command works, you can check that command's help to get the information without having to open this wiki.
 To get a commands help you can use `~>help <name of command>`. Additionally, the command `~>help` will show you the full list of commands. You can also check our Command Documentation page [here](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation).
 
+## Premium influence
+Premium status for users influences the currency in very specific ways, and we will probably mention it a few times in the next pages.
+However, there is more that premium can do. For the sake of not making this wiki any longer you may view what premium does [here](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
+
+## Reaction menus
+In some commands you will be met with a menu. On these commands Mantaro will react with arrow symbols. To navigate these menus you can use the arrow reactions to navigate through the different pages. 
+Know that if the arrow reactions don't show up, it means that Mantaro does not have permissions to react. In those cases you can type `&p >>` or `&p <<` to navigate through the different pages.
+
 # Disclaimers
 ## Regarding External Software, Macros, etc. (Cheating)
 If you have been caught using any external software, Macros (yes Macros are cheating) or similar you are breaking our [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service) and [Discord's Terms of Service](https://discordapp.com/terms). \
