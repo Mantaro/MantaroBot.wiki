@@ -1,10 +1,9 @@
-## Welcome to Mantaro Bot!
+## Welcome to the Mantaro's wiki!
 
-I hope you like your time with it, in this page you'll find quite a lot of information in regards on how to use it.
+I hope you like your time with the bot, in this page you'll find quite a lot of information in regards on how to use Mantaro and her features.
+If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <>)
 
-If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <> :P)
-
-Use the links below to navigate to the section you would like to know more of.
+Use the links below to navigate to the section you would like to know more of. There's also a sidebar with links you can poke around.
 
 ## Basics
 #### [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
@@ -13,18 +12,17 @@ Use the links below to navigate to the section you would like to know more of.
 #### [FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)
 
 ## Configuration
-#### [Server Conf.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
-#### [Welcome/Leave Message Conf.](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
+#### [Server Config](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
+#### [Welcome/Leave Message Config](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
 #### [Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)
 
 ## Custom Commands
 #### [Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)
 #### [Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
-#### [Custom commands Deprecated "v2"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)
 
 ## Currency
-#### [101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
+#### [101 / Documentation](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
 #### [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
 #### [Full Item Documentation](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation)
 
-See you!
+See you and I hope you enjoy Mantaro!

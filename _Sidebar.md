@@ -13,14 +13,13 @@ Hope you have a good day!
 **[FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)**
 
 ## Configuration
-**[Server Conf.](https://github.com/Mantaro/MantaroBot/wiki/Configuration)**\
-**[Welcome/Leave Message Conf.](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)**\
+**[Server Config](https://github.com/Mantaro/MantaroBot/wiki/Configuration)**\
+**[Welcome/Leave Message Config](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)**\
 **[Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)**
 
 ## Custom Commands
 **[Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)**\
-**[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**\
-**[Custom commands Deprecated "v2"](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands)**
+**[Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)**
 
 ## Currency
 **[101](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)**\
