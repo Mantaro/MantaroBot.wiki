@@ -165,9 +165,19 @@ For more information regarding badges you can click [here](https://github.com/Ma
 ## Marry
 The marry command allows you to marry another user. To do so, you will first need to own 2 Rings.
 Then, simply type `~>marry <mention>`. After that, the user you are marrying has to accept your marriage.\
-You may also end your marriage by typing `~>divorce`.
 
 ![](https://i.imgur.com/xy6PGAC.png)
+
+Once you are married, you can set both a Marry House and a Marry Car.
+To set the Marry House you need to have a House on your inventory to set. Then, simply use `~>marry buyhouse <name of your house>`.
+
+![](https://i.imgur.com/4uMUOjM.png)
+
+To set the Marry Car you need to have a Car on your inventory to set. Then, simply use `~>marry buycar <name of your house>`.
+
+![](https://i.imgur.com/GMXVuje.png)
+
+You may also end your marriage by typing `~>divorce`.
 
 ![](https://i.imgur.com/Or5K0bY.png)
 
