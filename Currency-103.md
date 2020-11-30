@@ -148,7 +148,7 @@ This section is to mention a few commands that are part of the currency system, 
 
 ## Reputation
 Reputation is basically just a number that you can be proud of. Every 12 hours you can give someone 1 reputation point using `~>rep <mention/name>`. You cannot give reputation to yourself.\
-Your reputation counter does not affect you in most situations. It can server as bragging rights, or to get you ranked on our leaderboards (which we'll cover later). 
+Your reputation counter does not affect you in most situations. It can serve as bragging rights, or to get you ranked on our leaderboards (which we'll cover later). 
 You can check your reputation on your profile.
 
 ![](https://i.imgur.com/lm0MsQq.png)
