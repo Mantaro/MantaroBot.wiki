@@ -97,7 +97,7 @@ Required Tool: Any Pickaxe.
 
 When you use `~>mine` you will go mining to get credits and/or items.
 The better the pickaxe you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
-Each time you mine you will get anywhere from 3 to 5 Mining XP.\
+Each time you mine you will get anywhere from 1 to 4 Mining EXP.\
 Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
 
 ![](https://i.imgur.com/bwmSGau.png)
@@ -107,7 +107,7 @@ Required Tool: Any Fishing rod.
 
 When you use `~>fish` you will go fishing to get credits and/or items.
 The better the fishing rod you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
-Each time you mine you will get anywhere from 3 to 5 Fishing XP.\
+Each time you mine you will get anywhere from 1 to 4 Fishing EXP.\
 Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
 
 ![](https://i.imgur.com/eeGBGaN.png)
@@ -117,7 +117,7 @@ Required Tool: Any Axe.
 
 When you use `~>chop` you will go chopping trees to get credits and/or items.
 The better the axe you use the more credits you will get, and the better chances you will have of finding items. Some items can only be found depending on the quality of your tool.
-Each time you mine you will get anywhere from 3 to 5 Chopping XP.\
+Each time you mine you will get anywhere from 1 to 4 Chopping EXP.\
 Take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out what exact drops you can get.
 
 ![](https://i.imgur.com/FgxXOss.png)
