@@ -21,7 +21,7 @@ Use the links below to navigate to the section you would like to know more of. T
 #### [Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
 
 ## Currency
-#### [101 / Documentation](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
+#### [101 / Documentation / Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
 #### [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
 #### [Full Item Documentation](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation)
 
