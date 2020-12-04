@@ -43,7 +43,6 @@ Do *not* include the symbols <>, {} or [] when executing any command.
 * [Moderation Commands](https://github.com/Mantaro/MantaroBot/wiki/Moderation-Commands)
 * [Info Commands](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands)
 * [Utility Commands](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands)
-* [Misc Commands](https://github.com/Mantaro/MantaroBot/wiki/Misc-Commands)
 
 ## Audio Commands
 A full Audio Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands).
@@ -107,6 +106,7 @@ A full Currency Commands documentation can be found [here](https://github.com/Ma
 * 🏆 `~>chop`
 * 🏆 `~>daily {@mention/-check}`
 * 💰 `~>dailycrate {-check}`
+* `~>divorce`
 * 🏆 `~>equip <item>`
 * 🏆 `~>fish`
 * 🏆 `~>gamble <all/half/quarter/amount/percentage>`
@@ -117,6 +117,7 @@ A full Currency Commands documentation can be found [here](https://github.com/Ma
 * `~>level {@mention}`
 * 🏆 `~>loot`
 * 🏆 `~>market {sell/buy/dump} {amount/all/quarter/half} {item name/emoji}`
+* `~>marry <mention>`
 * 🏆 `~>mine`
 * 🏆 `~>opencrate {crate name}`
 * `~>pet`
@@ -128,6 +129,7 @@ A full Currency Commands documentation can be found [here](https://github.com/Ma
 * `~>transfer <mention> <amount>`
 * 🏆 `~>unequip <pick/rod/axe>`
 * 🏆 `~>useitem <item> {-amount <amount>}`
+* `~>waifu`
 
 ## Game Commands
 A full Game Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Game-Commands).
@@ -144,6 +146,7 @@ A full Image Commands documentation can be found [here](https://github.com/Manta
 * `~>catgirl`
 * `~>danbooru {tag(s)} {rating}`
 * 🔥 `~>e621 {tag(s)}`
+* 🔥 `~>e926 {tag(s)}`
 * `~>gelbooru {tag(s)} {rating}`
 * `~>konachan {tag(s)} {rating}`
 * 🔥 `~>rule34 {tag(s)}`
@@ -154,15 +157,13 @@ A full Image Commands documentation can be found [here](https://github.com/Manta
 A full Fun Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Fun-Commands).
 
 **List of Commands:**
+* `~>8ball <question>`
 * `~>anime <name>`
 * `~>character <name>`
 * `~>coinflip <times>`
-* `~>divorce`
 * `~>love <@mention> {@mention}`
-* `~>marry <mention>`
 * `~>ratewaifu <text>`
 * `~>roll {times} {-amount <amount>} {-size <die size>}`
-* `~>waifu`
 
 ## Moderation Commands
 A full Moderation Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Moderation-Commands).
@@ -206,18 +207,12 @@ A full Utility Commands documentation can be found [here](https://github.com/Man
 * `~>activatekey <key>`
 * `~>birthday <date>`
 * `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`
+* `~>createpoll <-options <options1>,<option2>,..> <-time <time>> <-name <name>> {-image <url>}`
 * `~>custom <subcommand>`
+* `~>iam <name>`
+* `~>iamnot`
+* `~>randomfact`
 * `~>remindme <reminder> -time <time>`
 * `~>time <timezone> {mention}`
 * 🔥 `~>urban <term>->{number}`
 * `~>wiki`
-
-## Misc Commands
-A full Misc Commands documentation can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Misc-Commands).
-
-**List of Commands:**
-* `~>8ball <question>`
-* `~>createpoll <-options <options1>,<option2>,..> <-time <time>> <-name <name>> {-image <url>}`
-* `~>iam <name>`
-* `~>iamnot`
-* `~>randomfact`

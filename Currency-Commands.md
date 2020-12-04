@@ -108,6 +108,16 @@ Allows you to receive a random crate once per day. The -check flag allows you to
 * `~>dailycrate`
 * `~>dailycrate -check`
 
+## `~>divorce`
+**Description:**<br>
+Attend the single life again.
+
+**Requirements:**<br>
+* This command requires you to be married beforehand.
+
+**Example(s):**<br>
+* `~>divorce`
+
 ## 🏆 `~>equip <item>`
 **Description:**<br>
 Allows you to equip an item (Picks, Rods or Axes).
@@ -269,6 +279,30 @@ Browse the Market. When used alone Mantaro will show you a list of all the items
 * `~>market sell all`
 * `~>market buy all Diamond`
 
+## `~>marry <mention>`
+**Description:**<br>
+Marry someone. The person you marry also appears on your profile.
+
+**Subcommand(s):**<br>
+* `status`: This will show you the status of your marriage.
+* `timezone <timezone>`: This will set the shared timezone for your marriage.
+* `createletter <content>`: This will create your love letter for your partner.
+* `buyhouse <name>`: This will buy a shared house for your marriage.
+* `buycar <name>`: This will buy a shared car for your marriage.
+
+**Requirements:**<br>
+* This command requires 2 rings to be in your inventory to marry someone.
+* The `status` subcommand requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Fun-Commands#basic-knowledge).
+
+**Alias(es):**<br>
+* `marriage`
+
+**Example(s):**<br>
+* `~>marry @Kodehawa#3457`
+* `~>marry createletter This is my letter!`
+* `~>marry status`
+* `~>marry buyhouse Our House`
+
 ## 🏆 `~>mine`
 **Description:**<br>
 Use one of your pickaxes to mine minerals.
@@ -295,17 +329,17 @@ Open one of your Lootboxes.
 
 ## `~>pet`
 **Description:**<br>
-Allows you to buy a pet so you can take care of it. A pet will also help you out with other commands and give you several bonuses.
+Allows you to buy a pet so that you can take care of it. A pet will also help you out with other commands and give you several bonuses.
 
 **Subcommand(s):**<br>
 * `info <type>`: This will show you more information on the specified pet type.
-* `hydrate`: This will hydrate your pet.
+* `hydrate {amount/all}`: This will hydrate your pet. Typing all will max out your pet's thirst bar.
 * `list`: This will show you a list of the currently available pets and their abilities.
 * `status`: This will show you the current status of your pet.
 * `pet {@mention}`: This will pet your pet. If you mention someone you will instead pet that person's pet.
 * `rename <name>`: This will rename your pet with the given name.
-* `feed <food> {amount}`: This will feed your pet the specified food.
-* `remove`: This will remove your pet and reset all your pet stats.
+* `feed <food> {amount/all}`: This will feed your pet the specified food. Typing all will max out your pet's hunger bar.
+* `sell`: This will sell your pet and reset all your pet stats.
 * `buy <name> <type>`: This will buy and name your pet with the specified information.
 
 **Requirements:**<br>
@@ -318,6 +352,8 @@ Allows you to buy a pet so you can take care of it. A pet will also help you out
 * `~>pet buy Doggo dog`
 * `~>pet pet @Kodehawa#3457`
 * `~>pet status`
+* `~>pet hydrate all`
+* `~>pet sell`
 
 ## 🏆 `~>profile {mention/username/tag/nickname}`
 **Description:**<br>
@@ -326,8 +362,9 @@ Look at your own or the given person's profile.
 **Subcommand(s):**<br>
 * `stats`: This will show all sorts of statistics about your usage of Mantaro's currency.
 * `timezone <timezone>`: This will set your timezone. If you don't know what your timezone is you can search it in Google.
+* `togglelegacy`: This will show or hide your legacy credits.
 * `description <desc>`: This will change your current description.
-* `lang {language code}`: This will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
+* `language {language code}`: This will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
 * 💰 `widgets {ls/reset}`: This will change the order in which information is presented on your profile. You can also remove certain things from your profile.
 * `hidetag`: This will hide the tags (#xxxx) and IDs from your profile and your waifu list.
 * `claimlock {remove}`: This will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
@@ -344,6 +381,7 @@ Look at your own or the given person's profile.
 * `~>profile`
 * `~>profile @Kodehawa#3457`
 * `~>profile timezone GMT+2`
+* `~>profile togglelegacy`
 * `~>profile lang es_ES`
 * `~>profile widgets header, credits, reputation, birthday, marriage, badges`
 * `~>profile inventorysort RANDOM`
@@ -447,3 +485,31 @@ Allows you to use certain items. Specifying -amount X will use X items instead o
 **Example(s):**<br>
 * `~>useitem "Energy Beverage"`
 * `~>useitem "Haste Potion` -amount 5`
+
+## `~>waifu`
+**Description:**<br>
+Manage your waifus. Using the command on its own (no subcommands) will show you a list of your own waifus.
+
+**Subcommand(s):**<br>
+* `stats`: This shows you your current waifu status and values.
+* `buyslot`: This lets you buy one more waifu slot. You can have a max of 30 slots.
+* `claim <mention/id>`: This lets you claim an user as your waifu.
+* `optout`: This will opt you out **completely** from the waifu command. **YOU CANNOT UNDO THIS**. You will become unclaimable and you wont be able to claim people either.
+* `unclaim <mention/id>`: This lets you unclaim an user. You can also use User ID's to unclaim people you do not share servers with. Check our FAQ on unclaiming ["Unknown Users"](https://github.com/Mantaro/MantaroBot/wiki/FAQ#10--can-i-unclaim-people-who-i-no-longer-share-a-server-with-or-that-show-as-unknown-user-waifu-command) for more help.
+
+**Requirements:**<br>
+* This command requires [**Embed** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Fun-Commands#basic-knowledge).
+* The `buyslot` subcommand requires you to have enough credits to buy more slots.
+* The `claim` subcommand requires that the user you are trying to claim is not claim locked.
+* The `unclaim` subcommand requires you to have enough credits to unclaim the user.
+
+**Alias(es):**<br>
+* `waifus`
+
+**Example(s):**<br>
+* `~>waifu`
+* `~>waifu stats`
+* `~>waifu buyslot`
+* `~>waifu claim @Kodehawa#3457`
+* `~>waifu unclaim @Kodehawa#3457`
+* `~>waifu optout`

@@ -71,6 +71,17 @@ Returns an image from e621. You may add as many tags as you like. Each new word 
 **Example(s):**<br>
 * `~>e621 Flat`
 
+## 🔥 `~>e926 {tag(s)}`
+**Description:**<br>
+Returns an image from e926. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag
+
+**Requirements:**<br>
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands#basic-knowledge).
+* This command will only work on a NSFW channel.
+
+**Example(s):**<br>
+* `~>e926 Flat`
+
 ## `~>gelbooru {tag(s)} {rating}`
 **Description:**<br>
 Returns an image from gelbooru. You may add as many tags as you like. Each new word (separated by space) is considered a new Tag. Any additional tag. You may also entirely drop the rating when using multiple tags. Unless a different rating is specified, the `Safe` rating will be used.
