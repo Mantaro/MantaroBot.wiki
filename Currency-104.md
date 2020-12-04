@@ -1,1 +1,114 @@
-Being worked on
+# Advanced knowledge
+In this page we seek to cover the more advanced commands in Mantaro's currency system.
+These commands require an understanding of the previously taught commands, or have a certain complexity to them.
+
+# Pets
+Pets are useful companions you can get to help you out.
+They help you gain more money, loot more, find random stuff on the mine, chop down trees, and even catch fish. The higher the level of your pet, the higher the rewards. Each pet has its own abilities. Check the section bellow to see what each ability does and what pet has which ability. Be sure to check it out before choosing your pet.\
+To begin, you first need to be married. Currently, you can only get a pet if you are married. Once you are married, you need to have set both a Marry House and a Marry Car. We explained in the previous page how to set those two.\
+The next requirement is for you to have a Pet House. You can buy one from the market.
+To buy your pet you can use `~>pet buy <name for your pet> <type of pet>`.
+
+![](https://i.imgur.com/2u6xCoL.png)
+
+You can use `~>pet status` to check the current status of your pet.
+
+![](https://i.imgur.com/VmlZmYC.png)
+
+| Icon                                                                                          | Stat             | Description | How to gain? |
+|:---------------------------------------------------------------------------------------------:|:----------------:|:------------:|:---:|
+| <img src="https://discordapp.com/assets/bcca43b1c7aa91d47f62962ce2422ae1.svg" width="64"/>    | Level            | Your pet's level establishes how many credits/items your pet can get for you. | Your pet gets EXP everytime they help you out. |
+| <img src="https://discordapp.com/assets/e37c985edda06b7d5f4559bc838c1bde.svg" width="64"/>    | Pats             | Be nice to your pet and pat it from time to time. | Use `~>pet pet`. |
+| <img src="https://discordapp.com/assets/0483f2b648dcc986d01385062052ae1c.svg" width="64"/>    | Health           | Your pet's health is symbolic right now (meaning it does nothing). Still, take care of your pet and don't let it drop. No, pets can't die. | Health is recovered whenever you feed and hydrate your pet. |
+| <img src="https://discordapp.com/assets/ff99a5cc7fa936b757396e6c1b51f589.svg" width="64"/>    | Stamina          | Your pet's stamina is symbolic right now (meaning it does nothing). | N/A |
+| <img src="https://discordapp.com/assets/0631de3cded7d03f57c5ea29aae77168.svg" width="64"/>    | Thirst           | Your pet's thirst establishes if your pet can help you or not. Either way, take care of it ok? | Use `~>pet hydrate` |
+| <img src="https://discordapp.com/assets/a7ea7115b408d7dfa2eb701ef0a3b67d.svg" width="64"/>    | Hunger           | Your pet's hunger establishes if your pet can help you or not. Either way, take care of it ok? | Use `~>pet feed <name of food>` |
+
+
+You have to take care of your new friend. You need to make sure they are well-fed and hydrated.
+To feed your pet you need to have its corresponding food in your inventory, which you can get from market (see below to know what type of food each pet eats). You can use `~>pet feed <name of food> {amount}`.
+
+![](https://i.imgur.com/vmRirbw.png)
+
+To hydrate your pet you need to have Water Bottles in your inventory, which you can get from market. You can use `~>pet hydrate {amount}`.
+
+![](https://i.imgur.com/2EbbQPx.png)
+
+## Pet Types
+
+| Icon                                                                                          | Name              | Value                     | Abilities                          | Food |
+|:---------------------------------------------------------------------------------------------:|:-----------------:|:-------------------------:|:----------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| <img src="https://discordapp.com/assets/3f668b2c0d30e081d55f33b810f5cf96.svg" width="64"/>    | Rock              | 1,000 credits             | Cheer                              | <img align="center" src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="32"/> Steak                                                                                                                                                                                                                                                                                                                                                                                                             |
+| <img src="https://discordapp.com/assets/fc50a173b1afcfb37d141e4bee11e479.svg" width="64"/>    | Hamster           | 30,000 credits            | Chop, Cheer                        | <img align="center" src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="32"/> Steak <br> <img align="center" src="https://discordapp.com/assets/38002403475def186f4b7ac64cc9d04f.svg" width="32"/> Hamster Food                                                                                                                                                                                                                                                                                 |
+| <img src="https://discordapp.com/assets/a582f38ca1d7c72abd5b2565033bc810.svg" width="64"/>    | Cat               | 35,000 credits            | Fish, Cheer                        | <img align="center" src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="32"/> Steak <br> <img align="center" src="https://discordapp.com/assets/468644ef0a79a3d8163f7778164b756d.svg" width="32"/> Chicken <br> <img align="center" src="https://discordapp.com/assets/c7b9a045336a335d4b87fae6b75b73ce.svg" width="32"/> Milk Bottle <br> <img align="center" src="https://discordapp.com/assets/2396da35337ea36298e29e868ea4407b.svg" width="32"/> Cat Food                                   |
+| <img src="https://discordapp.com/assets/2eb6ca0fe3f48e16b1fe240735710094.svg" width="64"/>    | Dog               | 40,000 credits            | Catch, Cheer                       | <img align="center" src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="32"/> Steak <br> <img align="center" src="https://discordapp.com/assets/f7ab12b60a61adab8654e0a9dc2e63af.svg" width="32"/> Dog Food                                                                                                                                                                                                                                                                                     |
+| <img src="https://discordapp.com/assets/54b027c5a0fdb9c92545820e12544ab4.svg" width="64"/>    | Kodehawa          | 3,000,000 credits         | Cheer, Fish, Catch, Chop           | <img align="center" src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="32"/> Steak                                                                                                                                                                                                                                                                                                                                                                                                             |
+
+## Pet Abilities
+
+| Name        | Description                                                  | 
+|:-----------:|:------------------------------------------------------------:|
+| Fish        | Your pet will help you out when you use `~>fish`.            |
+| Catch       | Your pet will help you out when you use `~>mine`.            |
+| Chop        | Your pet will help you out when you use `~>chop`.            |
+| Cheer       | Gives you a nice morale boost.                               |
+
+# Leaderboards
+Mantaro offers a variety of leaderboard you can compete on. The available leaderboards include things like:
+
+* Level (`lvl`)
+* Money (`money`)
+* Amount of games won (`games`)
+* Reputation (`rep`)
+* Amount of times claimed as waifu (`claim`)
+* Value as a waifu (`waifuvalue`)
+* Daily streak (`streak`)
+* Amount of wins in slots (`slots`)
+* Amount of wins in gamble (`gamble`)
+* Old currency leaderboard (`oldmoney`)
+
+To view any of the leaderboards simply use `~>leaderboard <name>`, where <name> is what is in () above. For instance `~>leaderboard gamble`.
+
+# Waifus
+The waifu system of Mantaro basically allows you to "claim" (please note that this does not imply any relationships or real life events) users for whatever they are worth. Why would you care? Well, the only real reason to care is either the Waifu Pill item mentioned before, or to show off how expensive the people you "own" are.
+It is however noteworthy that you cannot sell waifus, and unclaiming them actually requires you to pay money. They are also are not unique to you, one user can claim a user you already claimed.
+
+### How do you claim a user?
+This is actually rather easy you simply type `~>waifu claim <mention>`. You will then spend the money that user is worth to claim them. This will occupy a slot. By default, you have 3 slots. You can buy up to 20 slots using `~>waifu buyslot`.
+
+You can list the waifus you have claimed at any time using `~>waifu` or `~>waifu list`.
+
+### How do you unclaim a user?
+It is almost as easy as claiming a user if you still share a server with said person. You simply have to type `~>waifu unclaim <mention>`.
+
+In the event that you do not share a server with a user you claimed anymore you will have to obtain their unique identifier (ID) which is **not** the numbers after the # in their user handle.
+To find out their ID use `~>waifu -id`. This will show you your usual waifu list, but it will also include the ID of each waifu.
+After that simply use `~>waifu unclaim <id>`.
+
+In the unlikely event that Mantaro itself does not share a server with the user anymore they will show up as Unknown User in your waifu list. To unclaim Unknown users follow the steps before to get their ID, then use `~>waifu unclaim <id> -unknown`.
+
+### How do I check someone else's waifu value and how do I raise my own?
+To check your own or someone else's waifu value you can simply type `~>waifu stats` for your own or `~>waifu stats <mention/name>` for someone else.
+
+In this menu you will see so called "weight values", and a reputation multiplier along your total performance points and your total value.\
+Your performance and value can be raised by increasing any of the weight values and or gaining more reputation (please note that a reputation multiplier below 1 gets treated as 1).\
+For instance to raise your badge weight you would have to gain more badges. To raise your claim weight you would have to have yourself get waifu claimed and so on.\
+This also means your total value can drop if any of these values decrease (the only ones that actually can decrease is money and claim).
+
+# Seasons
+A season is the span of time, of usually 6 months, where players compete for the top 10 slots on the money or reputation leaderboard. The winners will get badges and prizes based on their seasonal performance.
+This is to allow a more competitive frame (before, money was pretty much stale) and to make the game a bit more fun.
+
+Commands like `daily`, `games`, `trivia`, `loot` and `rep` will apply automatically to your global and your seasonal profile.
+
+Other commands will require you do append `-season` to them (or `-s` for short).
+Meaning using `~>profile -s` will show your seasonal profile and using `~>slots X -s` will bet X credits in the seasonal slots.
+
+You can check out our [Command Reference](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#currency-commands) page to check exactly which commands can be used on seasons, and which ones can't.
+
+You may at any time read information about the current season using `~>season`
+
+<br>
+<br>
+
+### Back <- [Currency 103: Intermediate knowledge](https://github.com/Mantaro/MantaroBot/wiki/Currency-103)
