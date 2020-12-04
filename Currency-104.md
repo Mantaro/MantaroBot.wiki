@@ -34,6 +34,8 @@ To hydrate your pet you need to have Water Bottles in your inventory, which you 
 
 ![](https://i.imgur.com/2EbbQPx.png)
 
+Pets bonuses stack with the other bonuses you can get. For example, if you have an Energy Beverage running, and your pet helps you, the bonus you get will be increased by a lot.
+
 ## Pet Types
 
 | Icon                                                                                          | Name              | Value                     | Abilities                          | Food |
