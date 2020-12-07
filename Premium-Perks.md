@@ -16,7 +16,7 @@
 * Ability to customize your User Profile (`~>profile widgets`).
 * A Donator badge for your Profile.
 
-### Guild Perks
+### Guild (Server) Perks
 * No Music length limit for everyone.
 * No queue limit for everyone, queue as many songs as you may like.
 * The ability to queue Youtube & Twitch streams for everyone.
@@ -37,40 +37,40 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 
 ### 2$. - Friend!
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 1 premium key that you can either apply to a Guild, yourself or another user.
+* 1 premium key that you can either apply to a server, yourself or another user.
 
 ### 4$. - Patreon Bot
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 2 premium keys that you can either apply to a Guild, yourself or another user.
+* 2 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 
 ### 8$ - Milestoner
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 4 premium keys that you can either apply to a Guild, yourself or another user.
+* 4 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 * A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 14$. - Server Supporter
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 7 premium keys that you can either apply to a Guild, yourself or another user.
+* 7 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 * A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 50$. - Awooosome
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 24 premium keys that you can either apply to a Guild, yourself or another user.
+* 24 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 * A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 70$. - Funder
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 34 premium keys that you can either apply to a Guild, yourself or another user.
+* 34 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 * A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 
 ### 100$. - B-But why?!
 * 1 premium key that you apply to yourself, which will be automatically delivered to you if you link Discord to Patreon.
-* 50 premium keys that you can either apply to a Guild, yourself or another user.
+* 50 premium keys that you can either apply to a server, yourself or another user.
 * Access to the Patreon Bot which has lag free music and beta features.
 * A custom role that display seperately from all other users in the [support server](https://discordapp.com/invite/vCccEcy).
 * We will add any feature you request as long as its possible and not unethical.
@@ -82,7 +82,7 @@ Please contact Kodehawa#3457 if you send a donation using this way, so I can del
 ### How do I claim my rewards.
 Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server.
 To get additional keys (if you pledged more than 1$) just poke us and we will create them for you.
-To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a guild premium just do `~>activatekey <key>` with a guild key in that guild.
+To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a server premium just do `~>activatekey <key>` with a guild key in that server.
 If you donated via paypal simply poke us and we will create the proper amount of keys for you.
 
 ### Donation methods
@@ -90,4 +90,4 @@ If you donated via paypal simply poke us and we will create the proper amount of
 * Paypal: https://www.paypal.me/kodemantaro
 
 ### Note
-To allow the patreon bot to join a guild we will need that guilds ID (unique identifier). You don't know how to get those? Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the `~>serverinfo` command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the guild icon and click "Copy ID".
+To allow the patreon bot to join a server we will need that guilds ID (unique identifier). You don't know how to get those? Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the `~>serverinfo` command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the server icon and click "Copy ID".
