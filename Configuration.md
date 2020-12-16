@@ -157,13 +157,3 @@ Configure the basic moderation and setup an auto-mod for discord invites and spa
 | Add someone to the LocalBlacklist                                       | `~>opts localblacklist add @mention`        | [Like This](https://i.imgur.com/jZnKgVy.png)    |
 | Remove someone from the LocalBlacklist                                  | `~>opts localblacklist remove @mention`     | [Like This](https://i.imgur.com/C6gvrFt.png)    |
 | Stuck poll or game?                                                     | `~>opts lobby reset`                        | N/A                                             |
-
-
-## Levelup Messages
-
-| Type                                                                    | Command                                                 | Preview                                         |
-|:-----------------------------------------------------------------------:|:-------------------------------------------------------:|:-----------------------------------------------:|
-| Enable/Disable                                                          | `~>opts levelupmessages toggle`                         | [Like this](https://i.imgur.com/xmruKh0.jpg)    |
-| Set a message                                                           | `~>opts levelupmessages message set <text>`             | [Like This](https://i.imgur.com/BLXTwzU.png)    |
-| Reset the message                                                       | `~>opts levelupmessages message clear`                  | [Like this](https://i.imgur.com/0iWn07k.jpg)    |
-| Set the channel lvl up messages are send to                             | `~>opts levelupmessages channel set <channel>`          | [Like this](https://i.imgur.com/2t5oTaV.jpg)    |
