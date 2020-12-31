@@ -1,9 +1,10 @@
 ## Welcome to the Mantaro's wiki!
 
 I hope you like your time with the bot, in this page you'll find quite a lot of information in regards on how to use Mantaro and her features.
-If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <>)
-
+If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <>) \
 Use the links below to navigate to the section you would like to know more of. There's also a sidebar with links you can poke around.
+
+If you need any further help, you can join https://support.mantaro.site and ask in the #support server (on Discord).
 
 ## Basics
 #### [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
