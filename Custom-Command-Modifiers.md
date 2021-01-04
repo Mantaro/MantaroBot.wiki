@@ -101,10 +101,6 @@ In order to use any of these you will have to type *exactly* what you see under 
 
 * **$(event.message)**:
     * This will return the raw content of the message. (Does not include prefix and command name)
-* **$(event.message.raw)**:
-    * This will return the raw content of the message. (Does not include prefix and command name)
-* **$(event.message.stripped)**:
-    * This will return the stripped (no mentions) content of the message. (Does not include prefix and command name)
 * **$(event.message.mentionnames)**:
     * This will return the names of everyone mentioned on the command.
 
