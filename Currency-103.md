@@ -15,7 +15,12 @@ First things first, the different tool tiers. Not all tools have every single ti
 6) Sparkle tools 
 7) Hellfire tools
 
-Each tier requires different materials to be created. The better the tool, the rarer the material.
+Each tier requires different materials to be created. The better the tool, the rarer the material.\
+Some tools allow you as well to get items you were not able to get before. As well, the better the tool you use, the better the drop rate for items.
+* Sparkle Fragments (<img src="https://discordapp.com/assets/e820a306c732b90515989dada9995a97.svg" width="16"/>) can only drop if you use a **Star tool or better**.
+* Shells (<img src="https://discordapp.com/assets/3ef216c0db84ff0dbeebd9409104b32f.svg" width="16"/>) can only drop if you use a **Comet tool or better**.
+* Sharks (<img src="https://discordapp.com/assets/7141e059d1cd75465ac7cdfa2101da72.svg" width="16"/>) can only drop if you use a **Sparkle tool or better**.
+
 
 ## Casting
 Before you start casting items you will need a new tool, a wrench. As with the previous tools, wrenches have different tiers. Different tiers are needed to cast different items, so you will need them eventually.\
@@ -73,6 +78,8 @@ All the items we'll list here are used with `~>useitem <name of item>`. You can 
 | Mop                        | <img src="https://discordapp.com/assets/ba5be176ff3630e7bd154623ebac6522.svg" width="64"/>        |  A delightful way to clean all the dust you have around. I bet there's a lot of it.                                                     |
 | Waifu Pill                 | <img src="https://discordapp.com/assets/d84e76e52edde463aa106a30db7d4908.svg" width="64"/>        |  Gives you a significant advantage on mine and fish if one of your waifus is valued at over 20,000. Lasts 3 sessions.                   |
 | Fishing Bait               | <img src="https://discordapp.com/assets/370f5af37229902609dec50690ec5f99.svg" width="64"/>        |  Gives you a higher chance of catching fish.                                                                                            |
+
+*For potions that affect drop rates: These will affect the drop rate of all items minus Sparkle Fragments. 
 
 ## Crates
 If you were lucky (or if you have [Premium](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks) and used `~>dailycrate`) then you might have already found a Crate.

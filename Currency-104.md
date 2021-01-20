@@ -15,14 +15,14 @@ You can use `~>pet status` to check the current status of your pet.
 
 ![](https://i.imgur.com/VmlZmYC.png)
 
-| Icon                                                                                          | Stat             | Description | How to gain? |
-|:---------------------------------------------------------------------------------------------:|:----------------:|:------------:|:---:|
-| <img src="https://discordapp.com/assets/bcca43b1c7aa91d47f62962ce2422ae1.svg" width="64"/>    | Level            | Your pet's level establishes how many credits/items your pet can get for you. | Your pet gets EXP everytime they help you out. |
-| <img src="https://discordapp.com/assets/e37c985edda06b7d5f4559bc838c1bde.svg" width="64"/>    | Pats             | Be nice to your pet and pat it from time to time. | Use `~>pet pet`. |
-| <img src="https://discordapp.com/assets/0483f2b648dcc986d01385062052ae1c.svg" width="64"/>    | Health           | Your pet's health is symbolic right now (meaning it does nothing). Still, take care of your pet and don't let it drop. No, pets can't die. | Health is recovered whenever you feed and hydrate your pet. |
-| <img src="https://discordapp.com/assets/ff99a5cc7fa936b757396e6c1b51f589.svg" width="64"/>    | Stamina          | Your pet's stamina is symbolic right now (meaning it does nothing). | Stamina is recovered whenever you feed and hydrate your pet. |
-| <img src="https://discordapp.com/assets/0631de3cded7d03f57c5ea29aae77168.svg" width="64"/>    | Thirst           | Your pet's thirst establishes if your pet can help you or not. Either way, take care of it ok? | Use `~>pet hydrate` |
-| <img src="https://discordapp.com/assets/a7ea7115b408d7dfa2eb701ef0a3b67d.svg" width="64"/>    | Hunger           | Your pet's hunger establishes if your pet can help you or not. Either way, take care of it ok? | Use `~>pet feed <name of food>` |
+| Icon                                                                                          | Stat             | Description                                                                                                                                                    | How to gain?                                                                 |
+|:---------------------------------------------------------------------------------------------:|:----------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------:|
+| <img src="https://discordapp.com/assets/bcca43b1c7aa91d47f62962ce2422ae1.svg" width="64"/>    | Level            | Your pet's level establishes how many credits/items your pet can get for you.                                                                                  | Your pet gets EXP everytime they help you out.                               |
+| <img src="https://discordapp.com/assets/e37c985edda06b7d5f4559bc838c1bde.svg" width="64"/>    | Pats             | Be nice to your pet and pat it from time to time.                                                                                                              | Use `~>pet pet`.                                                             |
+| <img src="https://discordapp.com/assets/0483f2b648dcc986d01385062052ae1c.svg" width="64"/>    | Health           | Your pet's health is symbolic right now (meaning it does nothing). Still, take care of your pet and don't let it drop. No, pets can't die.                     | Health is recovered whenever you feed and hydrate your pet.                  |
+| <img src="https://discordapp.com/assets/ff99a5cc7fa936b757396e6c1b51f589.svg" width="64"/>    | Stamina          | Your pet's stamina is symbolic right now (meaning it does nothing).                                                                                            | Stamina is recovered whenever you feed and hydrate your pet.                 |
+| <img src="https://discordapp.com/assets/0631de3cded7d03f57c5ea29aae77168.svg" width="64"/>    | Thirst           | Your pet's thirst establishes if your pet can help you or not. Either way, take care of it ok?                                                                 | Use `~>pet hydrate`                                                          |
+| <img src="https://discordapp.com/assets/a7ea7115b408d7dfa2eb701ef0a3b67d.svg" width="64"/>    | Hunger           | Your pet's hunger establishes if your pet can help you or not. Either way, take care of it ok?                                                                 | Use `~>pet feed <name of food>`                                              |
 
 
 You have to take care of your new friend. You need to make sure they are well-fed and hydrated.
@@ -54,6 +54,10 @@ Pets bonuses stack with the other bonuses you can get. For example, if you have 
 | Catch       | Your pet will help you out when you use `~>mine`.            |
 | Chop        | Your pet will help you out when you use `~>chop`.            |
 | Cheer       | Gives you a nice morale boost.                               |
+
+*Note on the Catch ability:
+Instead of providing an item buildup like the Fish and Chop abilities, the Catch ability provides an increased drop rate for items.
+It increases the drop rate for gems, Diamonds and Sparkle Fragments (for Sparkle Fragments only if you are using a **Sparkle tool or better**). 
 
 # Leaderboards
 Mantaro offers a variety of leaderboard you can compete on. The available leaderboards include things like:
