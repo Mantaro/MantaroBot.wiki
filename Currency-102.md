@@ -24,11 +24,11 @@ For starters, you can use `~>market` to bring up all the items available. You ca
 
 ![](https://i.imgur.com/YYzvgxr.png)
 
-To buy items you use `~>market buy <amount> <item>`. To sell items you use `~>market sell <amount> <item>`.
+To buy items you use `~>buy <amount> <item>`. To sell items you use `~>sell <amount> <item>`.
 
-![](https://i.imgur.com/FhqJ43o.png)
+![](https://i.imgur.com/NxrkDA2.png)
 
-![](https://i.imgur.com/PfeyZr9.png)
+![](https://i.imgur.com/8549gts.png)
 
 Additionally, you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completely (for instance if they can't be sold) with `~>market dump <amount> <item>`.
 

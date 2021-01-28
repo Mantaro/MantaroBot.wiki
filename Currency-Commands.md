@@ -53,6 +53,18 @@ Returns your current amount of money or the amount of money of the person that w
 * `~>bal`
 * `~>bal @Kodehawa#3457`
 
+## 🏆 `~>buy {amount/all/quarter/half} <item>`
+**Description**<br>
+Allows you to buy items from the market.
+
+**Requirements:**<br>
+* This command requires [**Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
+* This command requires you to have the credits needed to buy the item.
+
+**Example(s):**<br>
+* `~>buy 2 Diamond`
+* `~>buy House`
+
 ## `~>cast <item> {wrench} {-amount <amount>}`
 **Description:**<br>
 Cast various items. If a wrench isn't specified Mantaro will attempt to cast item with any available wrenches in your inventory.
@@ -326,7 +338,6 @@ Open one of your Lootboxes.
 * `~>opencrate`
 * `~>opencrate "gem crate"`
 
-
 ## `~>pet`
 **Description:**<br>
 Allows you to buy a pet so that you can take care of it. A pet will also help you out with other commands and give you several bonuses.
@@ -338,6 +349,7 @@ Allows you to buy a pet so that you can take care of it. A pet will also help yo
 * `status`: This will show you the current status of your pet.
 * `pet {@mention}`: This will pet your pet. If you mention someone you will instead pet that person's pet.
 * `rename <name>`: This will rename your pet with the given name.
+* `level`: This will show the level and experience of your current pet.
 * `feed <food> {amount/all}`: This will feed your pet the specified food. Typing all will max out your pet's hunger bar.
 * `sell`: This will sell your pet and reset all your pet stats.
 * `buy <name> <type>`: This will buy and name your pet with the specified information.
@@ -365,6 +377,7 @@ Look at your own or the given person's profile.
 * `togglelegacy`: This will show or hide your legacy credits.
 * `description <desc>`: This will change your current description.
 * `language {language code}`: This will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
+* `toggleaction`: This will disallow or allow action commands to be done on you.
 * 💰 `widgets {ls/reset}`: This will change the order in which information is presented on your profile. You can also remove certain things from your profile.
 * `hidetag`: This will hide the tags (#xxxx) and IDs from your profile and your waifu list.
 * `claimlock {remove}`: This will lock you from being a waifu, meaning you can't be claimed anymore. You need to buy a claim key from the market to use this command. Use the `remove` option to become claimable once again.
@@ -385,6 +398,7 @@ Look at your own or the given person's profile.
 * `~>profile lang es_ES`
 * `~>profile widgets header, credits, reputation, birthday, marriage, badges`
 * `~>profile inventorysort RANDOM`
+* `~>profile toggleaction`
 
 ## 🏆 `~>rep <mention/username/user tag>`
 **Description:**<br>
@@ -433,6 +447,17 @@ Allows you to salvage broken items. If a wrench isn't specified Mantaro will att
 * `~>salvage "broken sparkle pickaxe"
 * `~>repair "broken sparkle pickaxe" "sparkle wrench"`
 
+## 🏆 `~>sell {amount/all/allof} <item>`
+**Description:**<br>
+Allows you to sell an item in the Market. If you use `all` you will **sell all your items**. If you use `allof` you will sell all your items of the specified item.
+
+**Requirements:**<br>
+* This command requires you to have the specified item on your inventory.
+
+**Example(s):**<br>
+* `~>sell 5 Diamonds`
+* `~>sell House`
+* `~>sell all`
 
 ## `~>slots {amount|-useticket {-amount <amount>}}`
 **Description:**<br>
