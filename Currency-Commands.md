@@ -24,6 +24,7 @@ Do *not* include the symbols <> or {} when executing any command.
 Shows a list of your own badges or a list of the badges from the given user. A full list of the badges can be found [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
 
 **Subcommand(s):**<br>
+* `list`: This will show you a list of all badges.
 * `info <name>`: This will show information on the specified badge.
 
 **Requirements:**<br>
@@ -78,6 +79,9 @@ Different wrenches have different amounts of items they can cast at the same tim
 * This command requires [**Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
 * The `ls` subcommand requires [**Embed**, **Emotes** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
 
+**Alias(es):**<br>
+* `craft`
+
 **Example(s):**<br>
 * `~>cast ls`
 * `~>cast "diamond pickaxe"`
@@ -129,6 +133,19 @@ Attend the single life again.
 
 **Example(s):**<br>
 * `~>divorce`
+
+## 🏆 `~>dump {amount/allof} <item>`
+**Description:**<br>
+Allows you to dump an item from your inventory. Using `allof` will dump all the items you have of the specified item.
+
+**Requirements:**<br>
+* This command requires [**Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
+* This command requires you to have the specified item on your inventory.
+
+**Example(s):**<br>
+* `~>dump Milk`
+* `~>dump 5 Diamond`
+* `~>dump allof House`
 
 ## 🏆 `~>equip <item>`
 **Description:**<br>
@@ -230,6 +247,7 @@ Returns the Top 10 for various statistics in Mantaro.
 **Alias(es):**<br>
 * `richest`
 * `lb`
+* `top`
 
 **Example(s):**<br>
 * `~>leaderboard`
@@ -243,6 +261,9 @@ Allows you to check your level or the level of someone else.
 
 **Requirements:**<br>
 * This command does not have any specific requirements.
+
+**Alias(es):**<br>
+* `rank`
 
 **Example(s):**<br>
 * `~>level`
@@ -480,6 +501,9 @@ Transfer someone money. You can transfer a max of 500,000 credits, and you canno
 **Requirements:**<br>
 * This command requires you to have credits to transfer.
 
+**Alias(es):**<br>
+* `give`
+
 **Example(s):**<br>
 * `~>transfer @Kodehawa#3457 420`
 
@@ -506,6 +530,9 @@ Allows you to use certain items. Specifying -amount X will use X items instead o
 * This command requires you to have the item you specified to be used.
 * This command requires [**Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
 * The `ls` subcommand requires [**Embed**, **Emotes** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands#basic-knowledge).
+
+**Alias(es):**<br>
+* `use`
 
 **Example(s):**<br>
 * `~>useitem "Energy Beverage"`

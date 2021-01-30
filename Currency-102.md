@@ -30,7 +30,7 @@ To buy items you use `~>buy <amount> <item>`. To sell items you use `~>sell <amo
 
 ![](https://i.imgur.com/8549gts.png)
 
-Additionally, you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completely (for instance if they can't be sold) with `~>market dump <amount> <item>`.
+Additionally, you can use `~>market price <item>` to view a specific item's sell and buy price. You can also get rid of items completely (for instance if they can't be sold) with `~>dump {amount} <item>`.
 
 ## Profile
 Your profile is your main point in the currency system. It will display your top items, your balance and a bunch more. To view your profile simply use `~>profile`, or to check someone else's profile use `~>profile <mention/name>`. 

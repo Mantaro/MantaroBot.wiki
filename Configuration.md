@@ -98,6 +98,8 @@ Custom log messages (editmessage, deletemessage and banmessage) support all of [
 | Reset the format for ban messages                                       | `~>opts logs banmessage reset`                                                     | [Like This](https://i.imgur.com/og05FB7.png)    |
 | Set custom message for unbans                                           | `~>opts logs unbanmessage <message>` or `~>opts unbanmessage <message>`            | [Like This](https://i.imgur.com/XDUTZKH.png)    |
 | Reset the format for unban messages                                     | `~>opts logs unbanmessage reset`                                                   | [Like This](https://i.imgur.com/8hVievx.png)    |
+| Change the timezone displayed in logs                                   | `~>opts logs timezone <timezone>`                                                  | [Like This](https://i.imgur.com/mQHfXVL.png)    |
+| Reset the timezone displayed in logs                                    | `~>opts logs timezonereset`                                                        | [Like This](https://i.imgur.com/JgPZU4r.png)    |
 
 
 ## Disabling Commands & Channels & Categories

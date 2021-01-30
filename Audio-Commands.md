@@ -128,6 +128,9 @@ This command automatically connects Mantaro to your current Voice-Chat and plays
 **Requirements:**<br>
 * This command requires you to be connected to a Voice-Chat.
 
+**Alias(es):**<br>
+* `p`
+
 **Example(s):**<br>
 * `~>play https://youtu.be/dQw4w9WgXcQ`
 * `~>play Rick Astley - Never Gonna Give You Up`
@@ -146,7 +149,7 @@ This command will place the requested song at the top of the queue and play it o
 * `~>playnow Rick Astley - Never Gonna Give You Up`
 * `~>playnow soundcloud Rick Astley - Never Gonna Give You Up`
 
-## `~>queue {page}`
+## `~>queue`
 **Description:**<br>
 This command displays the current queue or the selected page of the queue.<br>
 
@@ -162,7 +165,6 @@ This command displays the current queue or the selected page of the queue.<br>
 **Example(s):**<br>
 * `~>queue`
 * `~>q`
-* `~>queue 2` will show the page 2 of the queue.
 * `~>queue clear` will clear the full queue.
 
 ## `~>removetrack <tracknumber/trackrange/first/next/last>`
@@ -240,6 +242,9 @@ This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or 
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands#basic-knowledge) to stop immediately.
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
+**Alias(es):**<br>
+* `leave`
+
 **Example(s):**<br>
 * `~>stop`
 
@@ -252,6 +257,9 @@ This command sets the volume to the percentage specified (1-100).<br>
 
 **Requirements:**<br>
 * [**This is a Mantaro premium only feature**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
+
+**Alias(es):**<br>
+* `vol`
 
 **Example(s):**<br>
 * `~>volume 10`

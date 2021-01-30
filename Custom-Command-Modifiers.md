@@ -103,6 +103,8 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the raw content of the message. (Does not include prefix and command name)
 * **$(event.message.mentionnames)**:
     * This will return the names of everyone mentioned on the command.
+* **$(event.message.firstmentionid)**:
+    * This will return the ID of the first mention on custom commands.
 
 ## Channel modifiers:
 * **$(event.channel)**:
@@ -113,12 +115,6 @@ In order to use any of these you will have to type *exactly* what you see under 
     * This will return the name of the channel the command was used in.
 * **$(event.channel.id)**:
     * This will return the id (unique identifier) of the channel the command was used in.
-
-# Levelup Message Exclusive Modifier
-
-* **[All of the author modifiers above](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#author-command-executer-modifiers)** (Please note that "author" here means the person that leveled up)
-* **$(level)**:
-    * This will return the current level of that user.
 
 # Modifiers for Log Messages
 ## Shared between edited/deleted messages and user banned/unbanned

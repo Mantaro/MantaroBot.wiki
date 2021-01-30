@@ -102,15 +102,17 @@ A full Currency Commands documentation can be found [here](https://github.com/Ma
 **List of Commands:**
 * `~>badges {@mention/username/user tag}`
 * 🏆 `~>balance {@mention/username/user tag}`
+* 🏆 `~>buy {amount/all/quarter/half} <item>`
 * `~>cast <item> {wrench} {-amount <amount>}`
 * 🏆 `~>chop`
 * 🏆 `~>daily {@mention/-check}`
 * 💰 `~>dailycrate {-check}`
 * `~>divorce`
+* 🏆 `~>dump {amount} <item>`
 * 🏆 `~>equip <item>`
 * 🏆 `~>fish`
 * 🏆 `~>gamble <all/half/quarter/amount/percentage>`
-* 🏆 ~>inventory `{@mention/username/tag/nickname} {-info/-calculate}`
+* 🏆 `~>inventory {@mention/username/tag/nickname} {-info/-calculate}`
 * `~>iteminfo <item>`
 * `~>itemtransfer <@mention> <item> {amount}`
 * 🏆 `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}`
@@ -125,6 +127,7 @@ A full Currency Commands documentation can be found [here](https://github.com/Ma
 * 🏆 `~>rep <mention/username/user tag>`
 * `~>repair <item> {wrench}`
 * `~>salvage <item> {wrench}`
+* 🏆 `~>sell {amount/all/allof} <item>`
 * `~>slots {amount|-useticket {-amount <amount>}}`
 * `~>transfer <mention> <amount>`
 * 🏆 `~>unequip <pick/rod/axe>`

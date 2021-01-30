@@ -90,6 +90,7 @@ Rate your waifu from 0-100.
 
 **Alias(es):**<br>
 * `rw`
+* `rate`
 
 **Example(s):**<br>
 * `~>ratewaifu Kode`
