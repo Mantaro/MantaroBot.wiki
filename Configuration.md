@@ -141,7 +141,6 @@ Some small configuration options for the Music feature.
 | Disable/Enable the Music announcer                                      | `~>opts musicannounce toggle`               | [Like This](https://i.imgur.com/oomQoxO.png)    |
 | Fairqueue (Duplicate Song limit)                                        | `~>opts fairqueue max <number>`             | [Like This](https://i.imgur.com/iXIyOvX.png)    |
 | Toggle vote skipping/stopping                                           | `~>opts music vote toggle`                  | [Like This](https://i.imgur.com/rtSZAIK.png)    |
-| Toggle vote skipping/stopping                                           | `~>opts music vote toggle`                  | [Like This](https://i.imgur.com/rtSZAIK.png)    |
 | Set a custom DJ role                                                    | `~>opts djrole set <role name>`             | [Like This](https://i.imgur.com/oxEWodP.png)    |
 | Reset the custom DJ role                                                | `~>opts djrole reset`                       | [Like This](https://i.imgur.com/Knf7kkb.png)    |
 
