@@ -34,15 +34,15 @@ Do *not* include the symbols <>, {} or [] when executing any command.
 * 🔧: Commands/subcommands with this emote are mostly technical commands. Its not likely you will have to use these commands as they are mostly for Developers and Helpers on the support server.
 
 ## Summary
-* [Audio Commands](https://github.com/Mantaro/MantaroBot/wiki/Audio-Commands)
-* [Action Commands](https://github.com/Mantaro/MantaroBot/wiki/Action-Commands)
-* [Currency Commands](https://github.com/Mantaro/MantaroBot/wiki/Currency-Commands)
-* [Game Commands](https://github.com/Mantaro/MantaroBot/wiki/Game-Commands)
-* [Image Commands](https://github.com/Mantaro/MantaroBot/wiki/Image-Commands)
-* [Fun Commands](https://github.com/Mantaro/MantaroBot/wiki/Fun-Commands)
-* [Moderation Commands](https://github.com/Mantaro/MantaroBot/wiki/Moderation-Commands)
-* [Info Commands](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands)
-* [Utility Commands](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands)
+* [Audio Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-audio-commands)
+* [Action Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-action-commands)
+* [Currency Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-currency-commands)
+* [Game Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#%EF%B8%8F-game-commands)
+* [Image Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#%EF%B8%8F-image-commands)
+* [Fun Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-fun-commands)
+* [Moderation Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-moderation-commands)
+* [Info Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#-info-commands)
+* [Utility Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#%EF%B8%8Futility-commands)
 
 # 🎵 Audio Commands 
 
@@ -2252,7 +2252,7 @@ Unmute the mentioned user if muted
 Grab your own avatar or the given person's avatar.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>avatar`
@@ -2290,7 +2290,7 @@ Shows all of Mantaro's donation methods.
 Get all commands or, if you specify a command, get more information on the command specified or if you specified a category, you will see all commands in that category.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Alias(es):**<br>
 * `commands`
@@ -2335,7 +2335,7 @@ Get Mantaro's technical information.
 Get the invite necessary to add Mantaro to your server, The support server Invite, and the Patreon URL.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>invite`
@@ -2429,7 +2429,7 @@ See information about Mantaro's prefix.
 Shows info about a given role. If no role is given it will give information on your highest role.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>roleinfo`
@@ -2466,7 +2466,7 @@ See information about how to take part in the seasons.
 Check some server stats.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Alias(es):**<br>
 * `guildinfo`
@@ -2531,7 +2531,7 @@ Get some stats about Mantaros VPS, most used commands, join/leave stats for guil
 * `usage`: This will show the bot's (and JVM) hardware usage.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>stats cmds`
@@ -2569,7 +2569,7 @@ Gives you a link to the support server.
 Shows information about your or the given person's roles e.t.c.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>userinfo`
@@ -2591,7 +2591,7 @@ Will show you the remaining time in days of your (or someone else) or the guilds
 * `guild`: Will show you the current guild's premium status.
 
 **Requirements:**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Info-Commands#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Alias(es):**<br>
 * `premium`
@@ -2685,7 +2685,7 @@ Chooses randomly between multiple options.
 Create a poll with options. The person that created the poll can cancel it by typing `&cancelpoll`. If an url is used then it must be a direct link to the image. The maximum poll runtime is 45 minutes.
 
 **Requirements:**<br>
-* This command requires [**Embed** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Misc-Commands#basic-knowledge).
+* This command requires [**Embed** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Alias(es):**<br>
 * `poll`
@@ -2722,8 +2722,8 @@ Creates a custom command. For further info check our [Custom Commands Guide](htt
 * `add <name> <content>`: This will add a new command or a new reponse to an existing custom command.
 
 **Requirements:**<br>
-* If normal users aren't allowed to make custom commands with one of our [opts options](https://github.com/Mantaro/MantaroBot/wiki/Configuration#basic-server-configuration) then this command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands#basic-knowledge).
-* This command requires [**Embed** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands#basic-knowledge).
+* If normal users aren't allowed to make custom commands with one of our [opts options](https://github.com/Mantaro/MantaroBot/wiki/Configuration#basic-server-configuration) then this command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+* This command requires [**Embed** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>custom add test This is a test!`
@@ -2817,7 +2817,7 @@ Reminds you of something after the given time ran out. Mantaro will DM you when 
 * `cancel`: This will show you a list of your reminders and ask you to choose which one to cancel. If you only have one reminder it will not show the list and just cancel it.
 
 **Requirements:**<br>
-* The `cancel` subcommand requires you to have a reminder set. It also requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Utility-Commands#basic-knowledge).
+* The `cancel` subcommand requires you to have a reminder set. It also requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>remindme feed pet -time 30m`
