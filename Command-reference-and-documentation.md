@@ -1434,7 +1434,7 @@ Look at your own or the given person's profile.
 * `stats`: This will show all sorts of statistics about your usage of Mantaro's currency.
 * `timezone <timezone>`: This will set your timezone. If you don't know what your timezone is you can search it in Google.
 * `togglelegacy`: This will show or hide your legacy credits.
-* `description <desc>`: This will change your current description.
+* `description <desc>`: This will change your current description. Use `~>profile description clear` to remove your description.
 * `language {language code}`: This will change the language in which Mantaro responds to you. Use `~>lang` to get a full list of the available language codes.
 * `toggleaction`: This will disallow or allow action commands to be done on you.
 * 💰 `widgets {ls/reset}`: This will change the order in which information is presented on your profile. You can also remove certain things from your profile.
