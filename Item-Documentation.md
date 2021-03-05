@@ -54,7 +54,7 @@ Most of these items are just meant to be collected. A few of the items here are 
 | <img src="https://discordapp.com/assets/e1ec53c5d89c0291001989a36716aa9a.svg" width="64"/>        | My Maths                   | Oh, I forgot my maths. (Appears randomly after using `~>stats usage`)                                                                                         | Loot                                     |
 | <img src="https://discordapp.com/assets/34039c067d82e86f0f1a07ad38e86685.svg" width="64"/>        | Loaded Die                 | Stolen from the `~>roll` command. (Appears randomly after using `~>roll`)                                                                                     | Loot                                     |
 | <img src="https://discordapp.com/assets/b37d783fa2330771124219f7f13f2f31.svg" width="64"/>        | Pencil                     | We have plenty of those! (Appears randomly after creating or editing custom commands)                                                                         | Loot                                     |
-| <img src="https://discordapp.com/assets/141d49436743034a59dec6bd5618675d.svg" width="64"/>        | Consolation Prize          | In the first place, how did you get so much money?                                                                                                            | Somehow overflow a long, Loot Crate      |
+| <img src="https://discordapp.com/assets/141d49436743034a59dec6bd5618675d.svg" width="64"/>        | Consolation Prize          | In the first place, how did you get so much money?                                                                                                            | Somehow overflow a long                  |
 
 
 ## Usable/Consumable Items
@@ -68,19 +68,19 @@ These items have an use attached to them. Some items have a single-time use, mea
 | <img src="https://discordapp.com/assets/deea117ff9db07e31d8658a505394d01.svg" width="64"/>        | House                      | Cozy place to live in.                                                                                                                 | Required to set your Marriage House with `~>marry buyhouse <name>`                    | Market, Loot Crate                                       |
 | <img src="https://discordapp.com/assets/53b7f069eafe8fd4fd29b1242eeb82e3.svg" width="64"/>        | Car                        | To move around.                                                                                                                        | Required to set your Marriage Car with `~>marry buycar <name>`                        | Market, Loot Crate                                       |
 | <img src="https://discordapp.com/assets/bbaf8d037b3f9be9c44f45dd8c6c0156.svg" width="64"/>        | Haste Potion               | Allows you to collect more stuff from currency commands for 3 sessions.                                                                | `~>useitem "Haste Potion"`                                                            | Market                                                   |
-| <img src="https://discordapp.com/assets/70de7399b20bad71f868ca5161d140d3.svg" width="64"/>        | Milky Potion               | Clears all potion effects.                                                                                                             | `~>useitem "Milky Potion"`                                                            | Market                                                   |
+| <img src="https://discord.com/assets/e93446908591e6087dcff8877dce3eb5.svg" width="64"/>           | Milky Potion               | Clears all potion effects.                                                                                                             | `~>useitem "Milky Potion"`                                                            | Market                                                   |
 | <img src="https://discordapp.com/assets/600365a75232f047561f91e816ff1961.svg" width="64"/>        | Energy Beverage            | Makes a tool lose less durability per swing. Lasts 3 sessions.                                                                         | `~>useitem "Energy Beverage"`                                                         | Market                                                   |
 | <img src="https://discordapp.com/assets/ba5be176ff3630e7bd154623ebac6522.svg" width="64"/>        | Mop                        | A delightful way to clean all the dust you have around. I bet there's a lot of it.                                                     | `~>useitem "Mop"`                                                                     | Market                                                   |
 | <img src="https://discordapp.com/assets/e14bea9653868307f4d1e70fa17e2535.svg" width="64"/>        | Claim Key                  | This item makes you un-claimeable (as a waifu).                                                                                        | `~>profile claimlock`                                                                 | Market                                                   |
 | <img src="https://discordapp.com/assets/d84e76e52edde463aa106a30db7d4908.svg" width="64"/>        | Waifu Pill                 | Gives you a significant advantage on mine and fish if one of your waifus is valued at over 20,000. Lasts 3 sessions.                   | `~>useitem "Waifu Pill"`                                                              | Market                                                   |
 | <img src="https://discordapp.com/assets/370f5af37229902609dec50690ec5f99.svg" width="64"/>        | Fishing Bait               | Gives you a higher chance of catching fish.                                                                                            | `~>useitem "Fishing Bait"`                                                            | Market                                                   |
-| <img src="https://discordapp.com/assets/5ca0c0b0ad60ee4b580e7ed918426cdb.svg" width="64"/>        | Incubator Egg              | To Be Done.                                                                                                                            | Has no use currently.                                                                 | Cast                                                     |
+| <img src="https://discordapp.com/assets/5ca0c0b0ad60ee4b580e7ed918426cdb.svg" width="64"/>        | Incubator Egg              | The one catalyst you need to call your personal pet home.                                                                              | Used when getting a Personal pet.                                                     | Cast                                                     |
 | <img src="https://discordapp.com/assets/ff8c49a85b7fbda0110c66353a9db71e.svg" width="64"/>        | Magical Watch              | A magic watch that slows time when you need it.                                                                                        | This will automatically be consumed to save your daily streak for 24 hours!           | Obtain one every 50 consecutive dailies.                 |
 | <img src="https://discordapp.com/assets/42cd19c00c2f5f199da38ec554635cbc.svg" width="64"/>        | Water Bottle               | An item that magically heals your pet's thirst.                                                                                        | `~>pet hydrate`                                                                       | Market                                                   |
 | <img src="https://cdn.discordapp.com/emojis/762425894857605150.png" width="64"/>                  | Pet House                  | A house where your pet lives. Maybe. Sometimes they just like to flop outside.                                                         | Required to buy a pet with `~>pet buy <name> <type>`                                  | Market                                                   |
 | <img src="https://discordapp.com/assets/d35629f6c4293ff75d35f0c96e287c92.svg" width="64"/>        | Steak                      | Very yummy if you're not vegetarian.                                                                                                   | Used to feed your pet with `~>pet feed "Steak"`                                       | Market                                                   |
 | <img src="https://discordapp.com/assets/468644ef0a79a3d8163f7778164b756d.svg" width="64"/>        | Chicken                    | Very yummy if you're not vegetarian, but it comes from a chicken instead.                                                              | Used to feed your pet with `~>pet feed "Chicken"`                                     | Market                                                   |
-| <img src="https://discordapp.com/assets/c7b9a045336a335d4b87fae6b75b73ce.svg" width="64"/>        | Milk Bottle                | Very good food for cats, I've heard.                                                                                                   | Used to feed your pet with `~>pet feed "Milk Bottle"`                                 | Market                                                   |
+| <img src="https://discord.com/assets/70de7399b20bad71f868ca5161d140d3.svg" width="64"/>           | Milk Bottle                | Very good food for cats, I've heard.                                                                                                   | Used to feed your pet with `~>pet feed "Milk Bottle"`                                 | Market                                                   |
 | <img src="https://discordapp.com/assets/f7ab12b60a61adab8654e0a9dc2e63af.svg" width="64"/>        | Dog Food                   | Food your dog might like a lot. Or they might like bread more, like mines.                                                             | Used to feed your pet with `~>pet feed "Dog Food"`                                    | Market                                                   |
 | <img src="https://discordapp.com/assets/2396da35337ea36298e29e868ea4407b.svg" width="64"/>        | Cat Food                   | Food your cat might like a lot.                                                                                                        | Used to feed your pet with `~>pet feed "Cat Food"`                                    | Market                                                   |
 | <img src="https://discordapp.com/assets/38002403475def186f4b7ac64cc9d04f.svg" width="64"/>        | Hamster Food               | Food your hamster might enjoy.                                                                                                         | Used to feed your pet with `~>pet feed "Hamster Food"`                                | Market                                                   |
@@ -89,30 +89,826 @@ These items have an use attached to them. Some items have a single-time use, mea
 ## Tool Items
 These items are ofter required to use another command. The commands they are attached to won't ofter work unless you have equipped/stated the required tool.
 
-| Icon                                                                                              | Name                   | Description                                                                                                     | Broken version                                                                                                                  | Used in                                                | Durability          | Obtained from                                                                                    |
-|:-------------------------------------------------------------------------------------------------:|:----------------------:|:---------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------|:------------------------------------------------------:|:-------------------:|:------------------------------------------------------------------------------------------------:|
-| <img src="https://discordapp.com/assets/eed642a423f5147c48ad395310a3d797.svg" width="64"/>        | Wrench                 | Casting tool. Useful to put stuff together.                                                                     | N/A                                                                                                                             | Cast                                                   | N/A                 | Market                                                                                           |
-| <img src="https://cdn.discordapp.com/emojis/551979816174354443.png" width="64"/>                  | Comet Wrench           | Useful to put stuff together. Less chance of breaking, needed to cast multiple items at once. Tier 2.           | N/A                                                                                                                             | Cast                                                   | N/A                 | Cast                                                                                             |
-| <img src="https://cdn.discordapp.com/emojis/551979816262434819.png" width="64"/>                  | Sparkle Wrench         | Useful to put stuff together. Less chance of breaking. Less cost per cast. Tier 3.                              | N/A                                                                                                                             | Cast                                                   | N/A                 | Cast                                                                                             |
-| <img src="https://discordapp.com/assets/6ed16a164f91fc0843c06088529e3a27.svg" width="64"/>        | Brom's Pickaxe         | A basic pick for your regularly scheduled mining.                                                               | N/A                                                                                                                             | Mine                                                   | 40 durability       | Market, Premium Mine Crates                                                                      |
-| <img src="https://cdn.discordapp.com/emojis/492882142557372458.png" width="64"/>                  | Diamond Pickaxe        | A strong-ish pick.                                                                                              | N/A                                                                                                                             | Mine                                                   | 150 durability      | Cast, Premium Mine Crates                                                                        |
-| <img src="https://cdn.discordapp.com/emojis/492882142788059146.png" width="64"/>                  | Comet Pickaxe          | A stronger pick.                                                                                                | <img align="center" src="https://cdn.discordapp.com/emojis/553769633266532389.png" width="32"/> Broken Comet Pickaxe            | **Regular**: Mine<br>**Broken**: Repair, Salvage       | 180 durability      | **Regular**: Cast, Premium Mine Crates<br>**Broken**: Breaking your tool (~80% chance)           |
-| <img src="https://cdn.discordapp.com/emojis/492882142993580038.png" width="64"/>                  | Star Pickaxe           | A much stronger pick.                                                                                           | <img align="center" src="https://cdn.discordapp.com/emojis/557349870726414347.png" width="32"/> Broken Star Pickaxe             | **Regular**: Mine<br>**Broken**: Repair, Salvage       | 220 durability      | **Regular**: Cast, Premium Mine Crates<br>**Broken**: Breaking your tool (~80% chance)           |
-| <img src="https://cdn.discordapp.com/emojis/762027644697968683.png" width="64"/>                  | Moon Pickaxe           | A very much stronger pick.                                                                                      | <img align="center" src="https://cdn.discordapp.com/emojis/762027644802957365.png" width="32"/> Broken Moon Pickaxe             | **Regular**: Mine<br>**Broken**: Repair, Salvage       | 320 durability      | **Regular**: Cast, Premium Mine Crates<br>**Broken**: Breaking your tool (~80% chance)           |
-| <img src="https://cdn.discordapp.com/emojis/492882143404359690.png" width="64"/>                  | Sparkle Pickaxe        | One of the strongest picks out there.                                                                           | <img align="center" src="https://cdn.discordapp.com/emojis/553769632926924813.png" width="32"/> Broken Sparkle Pickaxe          | **Regular**: Mine<br>**Broken**: Repair, Salvage       | 450 durability      | **Regular**: Cast, Premium Mine Crates<br>**Broken**: Breaking your tool (~80% chance)           |
-| <img src="https://cdn.discordapp.com/emojis/762027645004808202.png" width="64"/>                  | Hellfire Pickaxe       | Way too OP pick.                                                                                                | <img align="center" src="https://cdn.discordapp.com/emojis/787812272708780043.png" width="32"/> Broken Hellfire Pickaxe         | **Regular**: Mine<br>**Broken**: Repair, Salvage       | A lot.              | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://discordapp.com/assets/2d827842d29f3408d9eb56fcdd96e589.svg" width="64"/>        | Fishing Rod            | A basic rod for your fishing activities.                                                                        | N/A                                                                                                                             | Fish                                                   | 40 durability       | Market, Premium Fish Treasure                                                                    |
-| <img src="https://cdn.discordapp.com/emojis/492882142779670528.png" width="64"/>                  | Comet Gem Rod          | A slightly stronger rod.                                                                                        | <img align="center" src="https://cdn.discordapp.com/emojis/560885907004325889.png" width="32"/> Broken Comet Rod                | **Regular**: Fish<br>**Broken**: Repair, Salvage       | 130 durability      | **Regular**: Cast, Premium Fish Treasure<br>**Broken**: Breaking your tool (~80% chance)         |
-| <img src="https://cdn.discordapp.com/emojis/492882143354028064.png" width="64"/>                  | Star Gem Rod           | A stronger rod.                                                                                                 | <img align="center" src="https://cdn.discordapp.com/emojis/560885906857263116.png" width="32"/> Broken Star Rod                 | **Regular**: Fish<br>**Broken**: Repair, Salvage       | 170 durability      | **Regular**: Cast, Premium Fish Treasure<br>**Broken**: Breaking your tool (~80% chance)         |
-| <img src="https://cdn.discordapp.com/emojis/762027644845686795.png" width="64"/>                  | Moon Rod               | A stronger rod.                                                                                                 | <img align="center" src="https://cdn.discordapp.com/emojis/762027645054484510.png" width="32"/> Broken Moon Rod                 | **Regular**: Fish<br>**Broken**: Repair, Salvage       | 200 durability      | **Regular**: Cast, Premium Fish Treasure<br>**Broken**: Breaking your tool (~80% chance)         |
-| <img src="https://cdn.discordapp.com/emojis/492882143505154048.png" width="64"/>                  | Sparkle Rod            | A way stronger rod.                                                                                             | <img align="center" src="https://cdn.discordapp.com/emojis/560885907562037248.png" width="32"/> Broken Sparkle Rod              | **Regular**: Fish<br>**Broken**: Repair, Salvage       | 300 durability      | **Regular**: Cast, Premium Fish Treasure<br>**Broken**: Breaking your tool (~80% chance)         |
-| <img src="https://cdn.discordapp.com/emojis/762027645054615602.png" width="64"/>                  | Hellfire Rod           | Way too OP rod.                                                                                                 | <img align="center" src="https://cdn.discordapp.com/emojis/787812374593536000.png" width="32"/> Broken Hellfire Rod             | **Regular**: Fish<br>**Broken**: Repair, Salvage       | A lot.              | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://discordapp.com/assets/76e6d179559520cd50c0f603ca15c517.svg" width="64"/>        | Axe                    | A normal, middle-of-the-road axe.                                                                               | N/A                                                                                                                             | Chop                                                   | 35 durability       | Market                                                                                           |
-| <img src="https://cdn.discordapp.com/emojis/762027646439129169.png" width="64"/>                  | Comet Axe              | A stronger axe.                                                                                                 | <img align="center" src="https://cdn.discordapp.com/emojis/762027644791291935.png" width="32"/> Broken Comet Axe                | **Regular**: Chop<br>**Broken**: Repair, Salvage       | 170 durability      | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://cdn.discordapp.com/emojis/762027644996157451.png" width="64"/>                  | Star Axe               | A much stronger axe.                                                                                            | <img align="center" src="https://cdn.discordapp.com/emojis/762027644874915845.png" width="32"/> Broken Star Axe                 | **Regular**: Chop<br>**Broken**: Repair, Salvage       | 220 durability      | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://cdn.discordapp.com/emojis/762027644941369345.png" width="64"/>                  | Moon Axe               | A very much stronger axe.                                                                                       | <img align="center" src="https://cdn.discordapp.com/emojis/762027645025386546.png" width="32"/> Broken Moon Axe                 | **Regular**: Chop<br>**Broken**: Repair, Salvage       | 350 durability      | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://cdn.discordapp.com/emojis/762027645155541002.png" width="64"/>                  | Sparkle Axe            | A way stronger axe.                                                                                             | <img align="center" src="https://cdn.discordapp.com/emojis/762027645105864714.png" width="32"/> Broken Sparkle Axe              | **Regular**: Chop<br>**Broken**: Repair, Salvage       | 500 durability      | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
-| <img src="https://cdn.discordapp.com/emojis/762027644971253760.png" width="64"/>                  | Hellfire Axe           | Way too OP axe.                                                                                                 | <img align="center" src="https://cdn.discordapp.com/emojis/787812333690683393.png" width="32"/> Broken Hellfire Axe             | **Regular**: Chop<br>**Broken**: Repair, Salvage       | A lot.              | **Regular**: Cast<br>**Broken**: Breaking your tool (~80% chance)                                |
+### <img src="https://discordapp.com/assets/eed642a423f5147c48ad395310a3d797.svg" width="48"/> Wrench
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 35
+
+**Wrench level:** 1
+
+**Multiplier reduction:** 1.0x
+
+**Can cast multiple items?:** No
+
+**Description:**\
+A run of the mill wrench you can buy from the market. Useful for repairing items.
+
+**Used in:** Cast
+
+**Obtained from:** Market
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/551979816174354443.png" width="48"/> Comet Wrench
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 80
+
+**Wrench level:** 3
+
+**Multiplier reduction:** 0.9x
+
+**Can cast multiple items?:** Yes
+
+**Description:**\
+A Wrench infused with pieces of Comet Gems. Somehow it feels way sturdier.
+
+**Used in:** Cast
+
+**Obtained from:** Cast
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/551979816262434819.png" width="48"/> Sparkle Wrench
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 160
+
+**Wrench level:** 4
+
+**Multiplier reduction:** 0.65x
+
+**Can cast multiple items?:** Yes
+
+**Description:**\
+A Wrench infused with pieces of Sparkle Fragments. Somehow it feels a lot sturdier.
+
+**Used in:** Cast
+
+**Obtained from:** Cast
+
+</p>
+</details>
+
+---
+
+### <img src="https://discord.com/assets/6ed16a164f91fc0843c06088529e3a27.svg" width="48"/> Brom's Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:** None
+
+**Durability:** 40
+
+**Money increase:** 0 - 0 credits
+
+**Diamond increase:** 0 - 2
+
+**Sparkle gem drop rate:** 0.0%
+
+**Gem drop rate:** 12.5%
+
+**Description:**\
+A normal pickaxe you bought on the local market. Seems sturdy enough to mine some stuff.
+
+**Used in:** Mine
+
+**Obtained from:** Market, Mine Crates
+
+**Broken version:** None
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882142557372458.png" width="48"/> Diamond Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 150
+
+**Money increase:** 10 - 40 credits
+
+**Diamond increase:** 0 - 2
+
+**Sparkle gem drop rate:** 0.0%
+
+**Gem drop rate:** 12.5%
+
+**Description:**\
+A diamond pick is definitely stronger than the market-bought iron picks I could get on the market, that's for sure!
+
+**Used in:** Mine
+
+**Obtained from:** Cast, Mine Crates
+
+**Broken version:** None
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882142788059146.png" width="48"/> Comet Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 180
+
+**Money increase:** 25 - 100 credits
+
+**Diamond increase:** 0 - 2
+
+**Sparkle gem drop rate:** 0.0%
+
+**Gem drop rate:** 17.5%
+
+**Description:**\
+You found some Comet Fragments and realized you could make a Comet Gem out of them.\
+What did they do? Were they special?\
+You seemed eager to try it out after being impressed by its glow, so here we are, in your first step towards getting stronger picks.
+
+**Used in:** Mine
+
+**Obtained from:** Cast, Mine Crates
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/553769633266532389.png" width="48"/>      |Broken Comet Pickaxe      |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882142993580038.png" width="48"/> Star Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 220
+
+**Money increase:** 25 - 100 credits
+
+**Diamond increase:** 0 - 3
+
+**Sparkle gem drop rate:** 2.5%
+
+**Gem drop rate:** 20.0%
+
+**Description:**\
+Maybe it was the glow, maybe it was the fact they came from a star far away in the galaxy, but it seemed to make for quite a sturdy pick with special properties.\
+Weird... it seems to attract more gems. Is it the effect of the material, or is it my skill getting better?
+
+**Used in:** Mine
+
+**Obtained from:** Cast, Mine Crates
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/557349870726414347.png" width="48"/>      |Broken Star Pickaxe       |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027644697968683.png" width="48"/> Moon Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 320
+
+**Money increase:** 35 - 140 credits
+
+**Diamond increase:** 0 - 4
+
+**Sparkle gem drop rate:** 3.0%
+
+**Gem drop rate:** 22.5%
+
+**Description:**\
+The moon-like substance mesmerized you.\
+Was it the fact it glowed like a full moon, or was it the fact it seemed to float on its own?\
+Regardless, you tried to fuse this with your current pick, and the result was quite satisfactory.\
+Seems to be a good balance between light and dark, and somehow I mine some gems with it.\
+Is this really a fragment from a far away moon?
+
+**Used in:** Mine
+
+**Obtained from:** Cast, Mine Crates
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027644802957365.png" width="48"/>      |Broken Moon Pickaxe       |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882143404359690.png" width="48"/> Sparkle Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 450
+
+**Money increase:** 75 - 300 credits
+
+**Diamond increase:** 0 - 4
+
+**Sparkle gem drop rate:** 5.5%
+
+**Gem drop rate:** 22.5%
+
+**Description:**\
+Something made you look up into the caverns, and you found a sparkly gem on top. Looking up, some fell onto your pick, and it made the pick shine enough to light up the entire cavern.\
+Quickly, you grab some of the sparkly fragments and get a casting station.\
+The pick glows bright like the sun... and it seems pretty tough too... how did it fuse so well with iron?
+
+**Used in:** Mine
+
+**Obtained from:** Cast, Mine Crates
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/553769632926924813.png" width="48"/>      |Broken Sparkle Pickaxe    |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027645004808202.png" width="48"/> Hellfire Pickaxe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 3000
+
+**Money increase:** 375 - 1500 credits
+
+**Diamond increase:** 0 - 10
+
+**Sparkle gem drop rate:** 8.8%
+
+**Gem drop rate:** 30.0%
+
+**Description:**\
+Reactions between all the elements can be a weird and dangerous process.\
+Regardless of what your friends told you, you decided to research this topic, and came up with an object brighter than anything you've ever seen...\
+It seems to be a mix of all the other elements, but it seems quite reactive... it's also quite tough, not much seems to be able to break it...\
+Have I done good for this world, or have I brought the unknown to life?
+
+**Used in:** Mine
+
+**Obtained from:** Cast
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/787812272708780043.png" width="48"/>      |Broken Hellfire Pickaxe   |Breaking a tool (100%)<br>Unequiping a tool (100%)     |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://discordapp.com/assets/2d827842d29f3408d9eb56fcdd96e589.svg" width="48"/> Fishing Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:** None
+
+**Durability:** 40
+
+**Item buff:** 1 - 9
+
+**Description:**\
+A rod you bought at your local fishing market. Looks sturdy.
+
+**Used in:** Fish
+
+**Obtained from:** Market, Fish Treasure
+
+**Broken version:** None
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882142779670528.png" width="48"/> Comet Gem Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 130
+
+**Item buff:** 1 - 12
+
+**Description:**\
+After testing the Comet Fragments on your axe, you also realized you could use them on your rod. It made the thread stronger, and it seemed to attract more fish to it. All you could wish for.
+
+**Used in:** Fish
+
+**Obtained from:** Cast, Fish Treasure
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/560885907004325889.png" width="48"/>      |Broken Comet Rod          |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882143354028064.png" width="48"/> Star Gem Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 170
+
+**Item buff:** 1 - 15
+
+**Description:**\
+The mesmerizing and shiny glow of this fragment could not be overlooked. You fused it together with the thread of your rod, and the fish came flowing through it! Seems like a bait isn't necessary all the time, but it's still useful.
+
+**Used in:** Fish
+
+**Obtained from:** Cast, Fish Treasure
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/560885906857263116.png" width="48"/>      |Broken Star Rod           |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027644845686795.png" width="48"/> Moon Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 200
+
+**Item buff:** 1 - 18
+
+**Description:**\
+You're still impressed by the way this gem floats on it's own. Regardless, you fuse it with the thread of your rod as best as you can. It seems to be a little stronger than a Star Fragment infused rod, but not by much.\
+Eitherway, you enjoy the glow of it like it's the first day you've ever seen it.
+
+**Used in:** Fish
+
+**Obtained from:** Cast, Fish Treasure
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027645054484510.png" width="48"/>      |Broken Moon Rod           |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/492882143505154048.png" width="48"/> Sparkle Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 300
+
+**Item buff:** 1 - 20
+
+**Description:**\
+A touch of sparkle here, a touch of sparkle there!\
+You pulverized the Sparkle Fragments and coated the thread of your fishing rod with it.\
+You seem confused. How can this attract fish?\
+The world has many mysteries, and this is one of them. Maybe it can help you get more coins. Maybe it can bring you satisfaction.\
+The glow it leaves on the sea is amazing, and you stare at it for hours on end. Maybe you did do the right thing after all.
+
+**Used in:** Fish
+
+**Obtained from:** Cast, Fish Treasure
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/560885907562037248.png" width="48"/>      |Broken Sparkle Rod        |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027645054615602.png" width="48"/> Hellfire Rod
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 2500
+
+**Item buff:** 1 - 30
+
+**Description:**\
+Reactions between all the elements can be a weird and dangerous process.\
+You mastered the elements already, and fusing it with your fishing rod thread now seemed trivial. Maybe it was the glow, maybe it was the fire, but you had to do it.\
+It works wonders. Fish come in shoals to you. Nothing can compare. But you're still left wondering whether you really did the right thing.
+
+**Used in:** Fish
+
+**Obtained from:** Cast
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/787812374593536000.png" width="48"/>      |Broken Hellfire Rod       |Breaking a tool (100%)<br>Unequiping a tool (100%)     |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://discordapp.com/assets/76e6d179559520cd50c0f603ca15c517.svg" width="48"/> Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:** None
+
+**Durability:** 35
+
+**Money Increase:** 0 - 0 credits
+
+**Description:**\
+A normal axe you bought on the local market. Good enough to chop some trees down.
+
+**Used in:** Chop
+
+**Obtained from:** Market, Chop Crate
+
+**Broken version:** None
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027646439129169.png" width="48"/> Comet Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 170
+
+**Money Increase:** 25 - 100 credits
+
+**Description:**\
+After testing the Comet Fragments on your pick, you also realized you could use them on your axe. It made it stronger, and shinier. All you could wish for.
+
+**Used in:** Chop
+
+**Obtained from:** Cast, Chop Crate
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027644791291935.png" width="48"/>      |Broken Comet Axe          |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027644996157451.png" width="48"/> Star Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 220
+
+**Money Increase:** 25 - 100 credits
+
+**Description:**\
+A bright glow from a star far away, but in your hands.\
+Looks like the tree-chopping can continue with this new, shiny axe. You seemed weirded out at first: how can this help me mine more wood?\
+Well, you soon realized why...
+
+**Used in:** Chop
+
+**Obtained from:** Cast, Chop Crate
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027644874915845.png" width="48"/>      |Broken Star Axe           |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027644941369345.png" width="48"/> Moon Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 350
+
+**Money Increase:** 32 - 130 credits
+
+**Description:**\
+Looking at this axe, you look mesmerized by moon-like glow it emits.\
+Was it the fact it glowed like a full moon, or was it the fact it seemed to float on its own?\
+Mesmerized, you cast this substance into your axe and... boom!\
+The results look good. It seems to chop trees faster, too. Why is it so sharp? Is this really a fragment from a far away moon?
+
+**Used in:** Chop
+
+**Obtained from:** Cast, Chop Crate
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027645025386546.png" width="48"/>      |Broken Moon Axe           |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027645155541002.png" width="48"/> Sparkle Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 500
+
+**Money Increase:** 75 - 300 credits
+
+**Description:**\
+A touch of sparkle here, a touch of sparkle there!\
+The axe glows bright like the sun... and it seems pretty tough too... how did it fuse so well with iron?
+
+**Used in:** Chop
+
+**Obtained from:** Cast, Chop Crate
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/762027645105864714.png" width="48"/>      |Broken Sparkle Axe        |Breaking a tool (80%)<br>Unequiping a tool (100%)      |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
+
+### <img src="https://cdn.discordapp.com/emojis/762027644971253760.png" width="48"/> Hellfire Axe
+<details><summary>Click here for more details</summary>
+<p>
+
+**Item Tier:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Wrench tier needed to craft:**
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+<img src="https://discord.com/assets/141d49436743034a59dec6bd5618675d.svg" width="24"/>
+
+**Durability:** 3100
+
+**Money Increase:** 225 - 900 credits
+
+**Description:**\
+Reactions between all the elements can be a weird and dangerous process.\
+You mastered the elements already, and fusing it with your axe now seemed trivial. Maybe it was the glow, maybe it was the fire, but you had to do it.\
+It works wonders. Nothing can compare. But you're still left wondering whether you really did the right thing.
+
+**Used in:** Chop
+
+**Obtained from:** Cast, Chop Crate
+
+**Broken version:**
+
+|Icon                                                                                  |Name                      |Obtained from                                          |Used in               |
+|--------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------|----------------------|
+|<img src="https://cdn.discordapp.com/emojis/787812333690683393.png" width="48"/>      |Broken Hellfire Axe       |Breaking a tool (100%)<br>Unequiping a tool (100%)     |Repair<br>Salvage     |
+
+</p>
+</details>
+
+---
 
 
 ## Crate Items
@@ -126,6 +922,8 @@ These items (minus the Crate Key) are dropped randomly from using other Currency
 | <img src="https://cdn.discordapp.com/emojis/556992254472880129.png" width="64"/>                  | Gem Premium Crate*           | A gem you find while mining. Might have some nice stuff inside.                   | `~>opencrate gem premium crate`    | ~2%        | Mine, Dailycrate*         |
 | <img src="https://cdn.discordapp.com/emojis/556992254770937876.png" width="64"/>                  | Fish Treasure                | A treasure you find while fishing. Might have some nice stuff inside.             | `~>opencrate treasure`             | ~5%        | Fish                      |
 | <img src="https://cdn.discordapp.com/emojis/556992254724538417.png" width="64"/>                  | Fish Premium Treasure*       | A treasure you find while fishing. Might have some nice stuff inside.             | `~>opencrate premium treasure`     | ~5%        | Fish, Dailycrate*         |
+| <img src="https://cdn.discordapp.com/emojis/811059224921767936.png" width="64"/>                  | Chop Crate                   | A treasure you find while chopping. Might have some nice stuff inside.            | `~>opencrate chop crate`           | ~5%        | Fish                      |
+| <img src="https://cdn.discordapp.com/emojis/811272089632768030.png" width="64"/>                  | Chop Premium Crate*          | A treasure you find while chopping. Might have some nice stuff inside.            | `~>opencrate chop premium crate`   | ~5%        | Fish, Dailycrate*         |
 
 \* Dailycrate and Premium Crates are [Premium only](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks). As well, Premium Users will find only Premium Crates and never their normal version.
 

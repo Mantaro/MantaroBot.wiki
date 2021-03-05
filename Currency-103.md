@@ -35,7 +35,7 @@ For now go to market and get yourself a few of the default wrenches.
 You need to equip your wrench with the `~>equip` command, just like you equip your pick, rod or axe.
 
 Casting is the main way in which you will be getting these new tools. You can start by viewing a list of all castable items with `~>cast list`. Check out the items and look at the recipes and prices of each of them.\
-To cast the item you can use `~>cast <item>` (For example, `~>cast comet gem`)
+To cast the item you can use `~>cast <item>`. For example, `~>cast comet gem`.
 
 ![](https://i.imgur.com/HBAvCxH.png)
 

@@ -4,13 +4,13 @@ These commands require an understanding of the previously taught commands, or ha
 
 # Pets
 Pets are useful companions you can get to help you out.
-They help you gain more money, loot more, find random stuff on the mine, chop down trees, and even catch fish. The higher the level of your pet, the higher the rewards. Each pet has its own abilities. Check the section bellow to see what each ability does and what pet has which ability. Be sure to check it out before choosing your pet.\
+They help you gain more money, loot more, find random stuff on the mine, chop down trees, and even catch fish. The higher the level of your pet, the higher the rewards. Each pet has its own abilities. Check the section bellow to see what each ability does and what pet has which ability. Be sure to check it out before choosing your pet.
 
 You have two choices: either buy a marriage pet or a personal pet. You can switch between the two types by using `~>pet choice` (for marriage pet choice, use `~>pet choice marriage`). A personal pet is the default if you don't have a marriage pet already at the time of update 6.2
 
 For marriage pets you need to buy a marriage Car and House (`~>marry buycar` and `~>marry buyhouse`). To do this you need to have a house and a car on your inventory.
 
-The next requirement is for you to have a Pet House. You can buy one from the market. If you're gonna have a personal pet, you need to cast a Incubator Egg.
+The next requirement is for you to have a Pet House. You can buy one from the market. If you're going to have a personal pet, you need to cast an Incubator Egg.
 
 To buy your pet you can use `~>pet buy <name for your pet> <type of pet>`.
 

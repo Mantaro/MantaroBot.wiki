@@ -1395,15 +1395,17 @@ Allows you to buy a pet so that you can take care of it. A pet will also help yo
 
 **Subcommand(s):**<br>
 * `info <type>`: This will show you more information on the specified pet type.
-* `hydrate {amount/all}`: This will hydrate your pet. Typing all will max out your pet's thirst bar.
 * `list`: This will show you a list of the currently available pets and their abilities.
 * `status`: This will show you the current status of your pet.
-* `pet {@mention}`: This will pet your pet. If you mention someone you will instead pet that person's pet.
 * `rename <name>`: This will rename your pet with the given name.
 * `level`: This will show the level and experience of your current pet.
-* `feed <food> {amount/all}`: This will feed your pet the specified food. Typing all will max out your pet's hunger bar.
+* `clean`: This will clean your pet's dust.
+* `choice`: This will let you switch between Personal pet and Marriage pet.
+* `pet {@mention}`: This will pet your pet. If you mention someone you will instead pet that person's pet.
 * `sell`: This will sell your pet and reset all your pet stats.
+* `hydrate {amount/all}`: This will hydrate your pet. Typing all will max out your pet's thirst bar.
 * `buy <name> <type>`: This will buy and name your pet with the specified information.
+* `feed <food> {amount/all}`: This will feed your pet the specified food. Typing all will max out your pet's hunger bar.
 
 **Requirements:**<br>
 * Currently pets can only be bought if you are married, and you both have bought a house using the `marry` command. Pets will be expanded upon in later updates.
@@ -2146,7 +2148,7 @@ Kicks the given Member from the server.
 
 ---
 
-### `~>mute <mention> {reason} <-time <time>>`
+### `~>mute [time ]<mention> {reason}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -2158,7 +2160,7 @@ Remember that Mantaro only assigns the specified Mute role to the user mentioned
 * This command requires either [**Ban** or **Kick** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
-* `~>mute @Adam#9261 good meme -time 30s`
+* `~>mute 30s @Adam#9261 good meme`
 
 </p>
 </details>
@@ -2805,7 +2807,7 @@ Send a random fact.
 
 ---
 
-### `~>remindme <reminder> -time <time>`
+### `~>remindme <time> <reminder>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -2820,7 +2822,7 @@ Reminds you of something after the given time ran out. Mantaro will DM you when 
 * The `cancel` subcommand requires you to have a reminder set. It also requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
-* `~>remindme feed pet -time 30m`
+* `~>remindme 30m feed pet`
 * `~>remindme list`
 * `~>remindme cancel`
 
