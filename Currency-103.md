@@ -32,15 +32,15 @@ Wrenches are different from other tools in that you don't need to equip them. In
 
 For now go to market and get yourself a few of the default wrenches.
 
+You need to equip your wrench with the `~>equip` command, just like you equip your pick, rod or axe.
+
 Casting is the main way in which you will be getting these new tools. You can start by viewing a list of all castable items with `~>cast list`. Check out the items and look at the recipes and prices of each of them.\
-To cast the item you can use `~>cast "<item>"` (Yes with the quotes). Since you didn't specify a wrench, the command will use the default wrench from your inventory (the one you just got from market).
+To cast the item you can use `~>cast <item>` (For example, `~>cast comet gem`)
 
-![](https://i.imgur.com/rc8qQfc.png)
+![](https://i.imgur.com/HBAvCxH.png)
 
-If you have a better wrench than the default one (which you can cast) you can also cast Items for cheaper as well as multiple items at once. 
-Simply use `~>cast "<item>" "<name of the wrench>" {amount}` (Yes again with the quotes).\
+If you have a better wrench than the default one (which you can cast) you can also equip it to cast Items for cheaper as well as multiple items at once. To cast multiple items at once, put the amount before the item name (For example, `~>cast 5 star pickaxe`).
 
-![](https://i.imgur.com/SeYGJly.png)
 
 As we mentioned before, remember that if your dust level is too high you won't be able to cast. We explain how to clean your dust a bit further on the Potions section.
 If you don't know how to get an item then take a look at our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation) if you want to find out where exactly you can find the items you need.
@@ -49,17 +49,14 @@ If you don't know how to get an item then take a look at our [Item Documentation
 Sometimes when your tool breaks you will get a broken version back. With the repair command you can repair your broken tool to use it once again. Just as with cast, you will need a wrench to use this command.
 However, the default wrench from the market won't be enough, so cast yourself a better wrench before repairing.\
 First off, check out the list of repairable items and their recipes with `~>repair list`.
-After you found the recipe to repair your broken tool you can use `~>repair "<name of the broken item>"` (Yes with the quotes). Since you didn't specify a wrench, the command will attempt to use any available wrench that meet the requirements.
-You can also choose to specify a Wrench in case you have more than one `~>repair "<name of the broken item>" "<name of the wrench>"` (Yes with the quotes again).
+You need to equip your wrench with the `~>equip` command, just like you equip your pick, rod or axe. If you have one equipped, you don't need to worry.
 
-![](https://i.imgur.com/4Qaz6C1.png)
+After you found the recipe to repair your broken tool you can use `~>repair <name of the broken item>`
 
 ## Salvaging
 Sometimes you don't want to spend resources repairing a tool, or you simply don't have them. In those cases you might want to consider salvaging your tool.
 When you salvage a tool you randomly get back one of its components. First off, check out the list of salvageable items and their possible drops with `~>salvage list`.\
-To salvage an item you can use `~>salvage <name of broken item>`. You don't need a wrench to salvage items.
-
-![](https://i.imgur.com/JEpGLov.png)
+To salvage an item you can use `~>salvage <name of broken item>`. You can use any wrench tier to salvage items. Remember to have it equipped.
 
 # Usable items - Where to start
 By now you may be wondering if all these items you are collecting have any use at all, and the answer to that is: yes, some of them do.
