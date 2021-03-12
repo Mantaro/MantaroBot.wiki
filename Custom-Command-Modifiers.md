@@ -15,8 +15,6 @@ In order to use any of these you will have to type *exactly* what you see under 
     * Short hand for $(event.user.username)#$(event.user.discriminator).
 * **$(event.user.game)**:
     * This will return the current playing game of the user that joined/left (None if no game).
-* **$(event.user.status)**:
-    * This will return the current status of the user that joined/left.
 * **$(event.user.id)**:
     * This will return the id (unique identifier) of the user that joined/left.
 * **$(event.user.avatar)**:
