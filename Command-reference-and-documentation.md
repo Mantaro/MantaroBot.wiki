@@ -2660,25 +2660,6 @@ Set/Remove your own birthday or show everyone with a birthday this month. The da
 
 ---
 
-### `~>choose <"option 1"> <"option 2"> {"option 3"} {"option 4"}.....`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Chooses randomly between multiple options.
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>choose pizza candy`
-* `~>choose "go out" "stay inside" "do nothing"`
-
-</p>
-</details>
-
----
-
 ### `~>createpoll <-options <options1>,<option2>,..> <-time <time>> <-name <name>> {-image <url>}`
 <details><summary>Click here for more details</summary>
 <p>
@@ -2779,28 +2760,6 @@ Removes a self-assignable role from you.
 
 **Example(s):**<br>
 * `~>iamnot Red`
-
-</p>
-</details>
-
----
-
-### `~>randomfact`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Send a random fact.
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Alias(es):**<br>
-* `rf`
-
-**Example(s):**<br>
-* `~>randomfact`
-* `~>rf`
 
 </p>
 </details>
