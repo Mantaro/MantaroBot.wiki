@@ -1,6 +1,6 @@
 # Mantaro's custom command guide.
 
-# Note: This system is deprecated and subject to be "removed"/"changed" in the future for the new system please visit [this page instead](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-%22v3%22)
+# Note: This system is deprecated and subject to be "removed"/"changed" in the future for the new system please visit [this page instead](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)
 
 **The custom command creation in Mantaro can be as complex or simple as you want. She's pretty flexible about it.**
 

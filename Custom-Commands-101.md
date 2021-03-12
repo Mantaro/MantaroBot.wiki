@@ -195,7 +195,7 @@ You have a handful of operations to choose from, while we already talked about m
 - `@{and;syntax}`: Explained in detail in the asserting section up above
 - `@{or;syntax}`: Explained in detail in the asserting section up above
 - `@{not;syntax}`: Explained in detail in the asserting section up above
-- `@{timestamp;format;zone}`: Used to print a time/date in any format you like from any timezone you like. Format is a bit more complex an example would be: `d MMM uuuu`, for the current date (more info for format on [Java Docs](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html), the time zone can be any of [these](https://atalanta.site/static/timezones.json) (include every character even underlines).
+- `@{timestamp;format;zone}`: Used to print a time/date in any format you like from any timezone you like. Format is a bit more complex an example would be: `d MMM uuuu`, for the current date (more info for format on [Java Docs](https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html), the time zone can be any of [these TZ database names](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) (include every character even underlines).
 - `@{upper;text}`: Used to convert a text to fully uppercase
 - `@{lower;text}`: Same as upper but with lowercase
 - `@{replace;character(s) to replace;replace with;replace in}`: Used for replacing occurrences of characters in a text. Example would be `@{replace;r;test;$(event.message)}` to replace all r's with test in event.message
