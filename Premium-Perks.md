@@ -30,7 +30,7 @@
 
 Note: If you donate, let's say, $24USD, you can get either 2 1-year keys, or one 1-year key and 2 6-month keys, etc. Your choice!<br>
 Note 2: Minimum amount is $12 usd via paypal to give you a 365 days key and $6 to give you a 180 day key!<br>
-Please contact Kodehawa#3457 if you send a donation using this way, so I can deliver your key <3
+Please ping Kodehawa#3457 on the support server if you send a donation using this way, so I can deliver your key <3
 
 # What you get for Donating via Patreon
 #### To claim these you will have to have your Discord linked to patreon. Unsure how to do this? View [this](https://patreon.zendesk.com/hc/en-us/articles/212052266-How-do-I-receive-my-Discord-role) Wiki article.
@@ -82,7 +82,7 @@ The key(s) will last for as long as the pledge is active.
 
 ### How do I claim my rewards.
 Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server.
-To get additional keys (if you pledged more than 1$) just poke us and we will create them for you.
+To get additional keys (if you pledged more than 1$) just poke us on the #donators channel in the support server and we will create them for you.
 To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a server premium just do `~>activatekey <key>` with a guild key in that server.
 If you donated via paypal simply poke us and we will create the proper amount of keys for you.
 
