@@ -49,7 +49,7 @@ This might be changed, prior warning, at any time.
 
 The information is highly confidential and won't be sold or used by any other purpose that's not specific to the functionality of the bot.
 
-3.2.- *Usage and cheating/botting*: Cheating and/or botting (using selfbots/userbots/macros/autoclickers on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning.
+3.2.- *Usage and cheating/botting*: Cheating and/or botting (using selfbots/userbots/macros/autoclickers on your account to gain unfair advantage) are *completely* prohibited. If you're caught botting or cheating on any of the currency commands your profile is on a high risk of being deleted from the database completely without warning. [Keep in mind this could get you banned from Discord aswell as this is also against their ToS](https://discord.com/terms).
 
 3.2.1.- Keyboard macros are disallowed if they perform more than one command per keypress. If you have a macro to do `~>chop` and then you have to press enter then that's ok, but if you do one that does "chop -> enter -> mine -> enter -> loot" then that's NOT okay and it's considered botting. I get bored of typing `~>mine` too sometimes, but don't run multiple commands with a single key press! That'll just get you flagged. 
 
