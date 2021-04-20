@@ -2,7 +2,9 @@
 
 ## 1.- How do I change the prefix for this bot?
 You can change the prefix in this bot using `~>opts prefix set <prefix>`, where `<prefix>` would be replaced with whatever you desire it to be.<br>
-Keep in mind that for technical and convenience reasons the prefixes ~>, -> and Mantaro will always work and cannot be disabled.<br>
+Keep in mind that for technical and convenience reasons the prefixes `~>`, `->` and `mantaro` will always work and cannot be disabled.<br>
+
+You can also mention the bot in replacement for a prefix.
 
 ## 2.- What is premium and what is the Patreon bot?
 Premium is a status that can be applied to both servers and users and provide perks like no music length limit and more. You can obtain premium keys by becoming a Patreon.<br>
