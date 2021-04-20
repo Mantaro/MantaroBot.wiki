@@ -6,6 +6,8 @@ Use the links below to navigate to the section you would like to know more of. T
 
 If you need any further help, you can join https://support.mantaro.site and ask in the #support server (on Discord).
 
+To get to the help command, use `~>help`. Other prefix work by default such as `->`, `mantaro ` and `@Mantaro ` (mentioning the bot)
+
 ## Basics
 #### [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
 #### [Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)
