@@ -19,6 +19,7 @@ The Birthday Announcer is a function in Mantaro that allows her to send a birthd
 *   The list of users to announce each day is cached every 24 hours. Meaning that any changes to ones birthday will not be reflected until after the cache happens.
 *   Since changes are not reflected until after the cache happens, this also means that if a birthday is added before the actual day then it won't be announced. For example, if your birthday was June 6th and you add it on June 5th it will not be announced since it was not cached.
 *   **Users need to use `~>birthday allowserver` if they want their birthday announced. If they don't use the command it will not be announced.**
+*   Birthdays are announced at midnight America/Chicago time. **This is a global setting and cannot be changed.**
 
 # How do I enable the Birthday Announcer?
 Before enabling the birthday announcer you need to check some things first.
