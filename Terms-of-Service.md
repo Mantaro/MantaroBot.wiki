@@ -2,7 +2,7 @@
 
 _This is a short, and *hopefully* comprehensive version of the ToS, directed to the general public_
 
-The Terms of Service of Mantaro Bot ("Agreement") is between David Rubio ("Kodehawa" or "the bot owner") and you ("user" or "the end user").
+The Terms of Service of Mantaro Bot ("Agreement") is between Mantaro (or "the service") and you ("user" or "the end user").
 
 Kodehawa (and the other developers of Mantaro) has developed a Discord(tm) Bot ("the bot" or "Mantaro") in connection with the Discord(tm) API ("the Platform").
 
