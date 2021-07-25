@@ -307,20 +307,43 @@ This command removes the given track(s) from the queue.<br>
 
 ---
 
-### `~>repeat {queue}`
+### `~>repeat`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-This command repeats the current track or queue.<br>
+This command repeats the current track.<br>
 
 **Requirements:**<br>
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
+**Alias(es):**<br>
+* `loop`
+* `rp`
+
 **Example(s):**<br>
 * `~>repeat`
-* `~>repeat queue`
 
+</p>
+</details>
+
+---
+
+### `~>repeatqueue`
+<details><summary>Click here for more details</summary>
+<p>
+
+**Description:**<br>
+This command repeats the current queue.<br>
+
+**Requirements:**<br>
+* This command requires you to be connected to the same Voice-Chat as Mantaro.
+
+**Alias(es):**<br>
+* `loopqueue`
+
+**Example(s):**<br>
+* `~>repeatqueue`
 
 </p>
 </details>
@@ -1197,7 +1220,7 @@ Transfer one of your items to someone else.
 
 ---
 
-### 🏆 `~>leaderboard {money/rep/lvl/streak/claim/waifu/slots/gamble}`
+### 🏆 `~>leaderboard {money/rep/lvl/streak/claim/slots/gamble}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1210,7 +1233,6 @@ Returns the Top 10 for various statistics in Mantaro.
 * `games`: This will show the leaderboard for games.
 * `rep`: This will show the leaderboard for rep.
 * `claim`: This will show the leaderboard for claim.
-* `waifuvalue`: This will show the leaderboard for waifu value.
 * `streak`: This will show the leaderboard for daily streak.
 * `slots`: This will show the leaderboard for slots.
 * `gamble`: This will show the leaderboard for gamble.
@@ -1398,6 +1420,7 @@ Allows you to buy a pet so that you can take care of it. A pet will also help yo
 * `list`: This will show you a list of the currently available pets and their abilities.
 * `status`: This will show you the current status of your pet.
 * `rename <name>`: This will rename your pet with the given name.
+* `check`: This will show you the thirst, hunger and dust levels of your current pet.
 * `level`: This will show the level and experience of your current pet.
 * `clean`: This will clean your pet's dust.
 * `choice`: This will let you switch between Personal pet and Marriage pet.
@@ -1504,6 +1527,9 @@ Allows you to repair broken items. If a wrench isn't specified Mantaro will atte
 * This command requires [**Emotes** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 * The `ls` subcommand requires [**Embed**, **Emotes** and **Reactions** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
+**Alias(es):**<br>
+* `fix`
+
 **Example(s):**<br>
 * `~>repair ls`
 * `~>repair "broken sparkle pickaxe" "sparkle wrench"`
@@ -1573,6 +1599,24 @@ Uses the amount of credits specified to roll the slot machine. You can also buy 
 * `~>slots 420`
 * `~>slots -useticket`
 * `~>slots -useticket -amount 420`
+
+</p>
+</details>
+
+---
+
+### `~>tools`
+<details><summary>Click here for more details</summary>
+<p>
+
+**Description:**<br>
+Check the durability and status of your tools.
+
+**Requirements:**<br>
+* This command does not have any specific requirements.
+
+**Example(s):**<br>
+* `~>tools`
 
 </p>
 </details>
@@ -1746,7 +1790,7 @@ Asks for the answer to a random trivia question
 Returns a cute cat image.
 
 **Requirements:**<br>
-* This command requires [**Files** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
 * `~>cat`
@@ -1798,6 +1842,24 @@ Returns an image from danbooru. You may add as many tags as you like. Each new w
 **Example(s):**<br>
 * `~>danbooru Flat safe`
 * `~>danbooru explicit`
+
+</p>
+</details>
+
+---
+
+### `~>dog`
+<details><summary>Click here for more details</summary>
+<p>
+
+**Description:**<br>
+Returns a cute dog image.
+
+**Requirements:**<br>
+* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+
+**Example(s):**<br>
+* `~>dog`
 
 </p>
 </details>
