@@ -1,1 +1,2 @@
+**This wiki is currently incredibly outdated by about 2 minor (X.2.Y) versions!**. An update will come soon:tm:\
 Copyright 2016-2021 David Rubio Escares / Kodehawa. Wiki maintained by Haxiz#4470, majority written by MrLar 💜#1810.
