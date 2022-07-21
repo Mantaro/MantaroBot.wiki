@@ -1,6 +1,6 @@
 ## Welcome to the Mantaro's wiki!
 
-Currently the wiki pages are up to date with the following Mantaro version: **6.2.9-1**
+Currently the wiki pages are up to date with the following Mantaro version: **6.2.9-1**. Making this wiki outdated by about 2 minor (X.2.Y) versions!. An update will come sometime after the release of 7.0.0.
 
 I hope you like your time with the bot, in this page you'll find quite a lot of information in regards on how to use Mantaro and her features. \
 If you're here to know how to change prefix, you change it with `~>opts prefix set <prefix>` (Don't include the <>) \
