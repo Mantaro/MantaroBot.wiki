@@ -5,7 +5,7 @@ Use the links below to navigate to the section you would like to know more of.
 
 Hope you have a good day!
 
-**This wiki is currently incredibly outdated by about 2 minor (X.2.Y) versions!**. An update will come soon:tm:
+**This wiki is currently incredibly outdated by about 2 minor (X.2.Y) versions!**. An update will come sometime after the release of 7.0.0.
 
 
 ## Basics
