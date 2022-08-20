@@ -4,16 +4,16 @@
 
 ### User perks:
 * The feel of being amazing.
-* Up to two times money from `~>loot`.
-* Up to twice the money from `~>chop`, `~>mine` and `~>fish` (Can be anywhere from 1.1x to 2x per run)
-* The ability to use `~>dailycrate`.
-* Double money on `~>daily`.
+* Up to two times money from `/loot`.
+* Up to twice the money from `/chop`, `/mine` and `/fish` (Can be anywhere from 1.1x to 2x per run)
+* The ability to use `/dailycrate`.
+* Double money on `/daily`.
 * No Music length limit.
 * Volume command.
-* The ability to queue Youtube & Twitch streams (lofi radio anyone?).
+* The ability to queue YouTube & Twitch streams (lofi radio anyone?).
 * No queue limit, queue as many songs as you may like.
 * Access to premium crate drops from mine and fish.
-* Ability to customize your User Profile (`~>profile widgets`).
+* Ability to customize your User Profile (`/profile widgets`).
 * A Donator badge for your Profile.
 
 ### Guild (Server) Perks
@@ -83,7 +83,7 @@ The key(s) will last for as long as the pledge is active.
 ### How do I claim my rewards.
 Mantaro should automatically Direct message you a single Premium key if you Donated via Patreon and joined the Support server.
 To get additional keys (if you pledged more than 1$) just poke us on the #donators channel in the support server and we will create them for you.
-To use a key on yourself simpyly do `~>activatekey <key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a server premium just do `~>activatekey <key>` with a guild key in that server.
+To use a key on yourself simpyly do `/premium activate key:<key>` with a user key (you can give the key to someone else and they can use that command aswell), to make a server premium just do `/premium activate key:<key>` with a guild key in that server.
 If you donated via paypal simply poke us and we will create the proper amount of keys for you.
 
 ### Donation methods
@@ -91,4 +91,4 @@ If you donated via paypal simply poke us and we will create the proper amount of
 * Paypal: https://www.paypal.me/kodemantaro
 
 ### Note
-To allow the patreon bot to join a server we will need that guilds ID (unique identifier). You don't know how to get those? Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the `~>serverinfo` command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the server icon and click "Copy ID".
+To allow the patreon bot to join a server we will need that guilds ID (unique identifier). You don't know how to get those? Easy. Go to the server settings. Browse widget and copy the server ID. Alternatively you can if you have the normal Mantaro already just run the `/info server` command and copy what you see in the footer. If none of that applies: go to your Discord appearance settings and enable Developer Mode then right click the server icon and click "Copy ID".

@@ -6,14 +6,6 @@ Since this is the first page that appears when you look up Mantaro, here it's th
 
 ## Basic knowledge
 
-**Parameters:**
-
-* <> = Required argument.
-* {} = Optional Argument.
-* [] = Subcommand List.
-
-Do *not* include the symbols <>, {} or [] when executing any command.
-
 **Permissions:**
 
 * **DJ**: Anyone with the role called "DJ", your established DJ role for the server, or the one who requested the song.
@@ -29,7 +21,6 @@ Do *not* include the symbols <>, {} or [] when executing any command.
 
 **Emotes:**
 * 💰: Commands/subcommands with this emote are a [Premium only feature](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
-* 🏆: Commands/subcommands with this emote can be used as Season Commands. Add `-season` or `-s` at the end of the full command to use it for season instead of normal.
 * 🔥: Commands/Subcommands with this emote are **NSFW features**. They will not work on channels that are not marked as NSFW.
 * 🔧: Commands/subcommands with this emote are mostly technical commands. Its not likely you will have to use these commands as they are mostly for Developers and Helpers on the support server.
 
@@ -46,51 +37,7 @@ Do *not* include the symbols <>, {} or [] when executing any command.
 
 # 🎵 Audio Commands 
 
-### `~>forceplay {soundcloud} <search term>`
-
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command forces the searched song to be played, even if there is another song currently playing.
-
-**Requirements:**<br>
-* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-* This command requires you to be connected to a Voice-Chat.
-
-**Example(s):**<br>
-* `~>forceplay https://youtu.be/dQw4w9WgXcQ`
-* `~>forceplay Rick Astley - Never Gonna Give You Up`
-* `~>forceplay soundcloud Rick Astley - Never Gonna Give You Up`
-
-</p>
-</details>
-
----
-
-### `~>forceskip`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command forces the current song to be skipped.
-
-**Requirements:**<br>
-* This command requires [**Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Alias(es):**<br>
-* `fs`
-
-**Example(s):**<br>
-* `~>forceskip`
-* `~>fs`
-
-</p>
-</details>
-
----
-
-### `~>forward <time>`
+### `/forward`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -100,121 +47,68 @@ This command will skip the song forward by the time given.
 **Requirements:**<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
-**Alias(es):**<br>
-* `skipahead`
+**Option(s):**<br>
+* `Time`: **Required**. The amount of time to forward. Time is in this format: 1m29s (1 minute and 29s), for example.
 
 **Example(s):**<br>
-* `~>forward 2m`
-* `~>skipahead 1m20s`
+* `/forward time:2m`
+* `/forward time:1m29s`
 
 </p>
 </details>
 
 ---
 
-### `~>lyrics {current/search term}`
+### `/move`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-This command will show you the lyrics for the current song you are playing or for the song you want to search. If no parameter is given then it will search for the lyrics of the current song.<br>
+This command will move Mantaro to the Voice-Chat you specified. If a channel isn't specified it will move Mantaro to the channel you are currently connected to.
 
-**Requirements:**<br>
-* This command does not have any specific requirements.
+**Option(s):**<br>
+* `Channel`: Optional. The voice channel to move to. If empty, it'll use the voice channel you're in.
 
 **Example(s):**<br>
-* `~>lyrics`
-* `~>lyrics current`
-* `~>lyrics Rick Astley - Never Gonna Give You Up`
+* `/move`
+* `/move channel:Music 1`
 
 </p>
 </details>
 
 ---
 
-### `~>move {vc}`
+### `/nowplaying`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-This command will move Mantaro to the Voice-Chat you specified. If a channel isn't specified it will move Mantaro to the channel you are currently connected to.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
+This command will display the song that is currently playing with timestamps.
 
 **Example(s):**<br>
-* `~>move Music 1`
+* `/nowplaying`
 
 </p>
 </details>
 
 ---
 
-### `~>np`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command will displays the song that is currently playing with timestamps.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>np`
-
-</p>
-</details>
-
----
-
-### `~>ns`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command will show you the song that will play next.<br>
-
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Alias(es):**<br>
-* `nextsong`
-
-**Example(s):**<br>
-* `~>np`
-* `~>nextsong`
-
-</p>
-</details>
-
----
-
-### `~>pause`
+### `/pause`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 This command will pause the music Player or unpause the Player if already paused.<br>
 
-**Requirements:**<br>
-* This command does not have any specific requirements.
-
-**Alias(es):**<br>
-* `resume`
-* `unpause`
-
 **Example(s):**<br>
-* `~>pause`
-* `~>resume`
-* `~>unpause`
+* `/pause`
 
 </p>
 </details>
 
 ---
 
-### `~>play {soundcloud} <url/search term>`
+### `/play`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -224,41 +118,23 @@ This command automatically connects Mantaro to your current Voice-Chat and plays
 **Requirements:**<br>
 * This command requires you to be connected to a Voice-Chat.
 
-**Alias(es):**<br>
-* `p`
+**Option(s):**<br>
+* `Song`: **Required**. The song to play. Can be a URL or a search term.
+* `Soundcloud`: Optional. Whether to search in Soundcloud. Only use to search.
+* `Top`: Optional. Puts song at the start of the queue. Requires [**DJ** or **Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+* `First`: Optional. Plays the first search result. Only applies if a search is used.
 
 **Example(s):**<br>
-* `~>play https://youtu.be/dQw4w9WgXcQ`
-* `~>play Rick Astley - Never Gonna Give You Up`
-* `~>play soundcloud Rick Astley - Never Gonna Give You Up`
+* `/play song:https://youtu.be/dQw4w9WgXcQ`
+* `/play song:Rick Astley - Never Gonna Give You Up`
+* `/play song:Rick Astley - Never Gonna Give You Up soundcloud:True`
 
 </p>
 </details>
 
 ---
 
-### `~>playnow {soundcloud} <song url/query>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command will place the requested song at the top of the queue and play it once the current song ends.<br>
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-* This command requires you to be connected to a Voice-Chat.
-
-**Example(s):**<br>
-* `~>playnow https://youtu.be/dQw4w9WgXcQ`
-* `~>playnow Rick Astley - Never Gonna Give You Up`
-* `~>playnow soundcloud Rick Astley - Never Gonna Give You Up`
-
-</p>
-</details>
-
----
-
-### `~>queue {page}`
+### `/queue`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -266,25 +142,19 @@ This command will place the requested song at the top of the queue and play it o
 This command displays the current queue or the selected page of the queue.<br>
 
 **Subcommand(s):**<br>
-* `clear`: This will clear the full queue.
-
-**Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge) for the **clear** subcommand.
-
-**Alias(es):**<br>
-* `q`
+* `show`: Shows the current music queue.
+* `clear`: Clears the current queue. Needs [**DJ** or **Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
-* `~>queue`
-* `~>q`
-* `~>queue clear` will clear the full queue.
+* `/queue show`
+* `/queue clear`
 
 </p>
 </details>
 
 ---
 
-### `~>removetrack <tracknumber/trackrange/first/next/last>`
+### `/removetrack`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -295,62 +165,44 @@ This command removes the given track(s) from the queue.<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
+**Option(s):**<br>
+* `Range`: **Required**. The song to remove, or a range of them (1-10). Can also use first, next or last.
+
 **Example(s):**<br>
-* `~>removetrack first`
-* `~>removetrack next`
-* `~>removetrack last`
-* `~>removetrack 2`
-* `~>removetrack 1-10`
+* `/removetrack range:first`
+* `/removetrack range:next`
+* `/removetrack range:last`
+* `/removetrack range:2`
+* `/removetrack range:1-10`
 
 </p>
 </details>
 
 ---
 
-### `~>repeat`
+### `/repeat`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-This command repeats the current track.<br>
+This command repeats the current song or the queue, or disables it.<br>
 
 **Requirements:**<br>
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
-**Alias(es):**<br>
-* `loop`
-* `rp`
+**Option(s):**<br>
+* `Queue`: Optional. Repeat the entire queue instead of only the current song.
 
 **Example(s):**<br>
-* `~>repeat`
+* `/repeat`
+* `/repeat queue:True`
 
 </p>
 </details>
 
 ---
 
-### `~>repeatqueue`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-This command repeats the current queue.<br>
-
-**Requirements:**<br>
-* This command requires you to be connected to the same Voice-Chat as Mantaro.
-
-**Alias(es):**<br>
-* `loopqueue`
-
-**Example(s):**<br>
-* `~>repeatqueue`
-
-</p>
-</details>
-
----
-
-### `~>restartsong`
+### `/restartsong`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -361,14 +213,14 @@ This command will rewind the current song back to the start.<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
 **Example(s):**<br>
-* `~>restartsong`
+* `/restartsong`
 
 </p>
 </details>
 
 ---
 
-### `~>rewind <time>`
+### `/rewind`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -378,15 +230,18 @@ This command will rewind the song back by the time given.<br>
 **Requirements:**<br>
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
 
+**Option(s):**<br>
+* `Time`: **Required**. The amount of time to rewind. Time is in this format: 1m29s (1 minute and 29s), for example.
+
 **Example(s):**<br>
-* `~>rewind 1m20s`
+* `/rewind time:1m29s`
 
 </p>
 </details>
 
 ---
 
-### `~>shuffle`
+### `/shuffle`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -397,14 +252,14 @@ This command will shuffle the current queue.<br>
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
 **Example(s):**<br>
-* `~>shuffle`
+* `/shuffle`
 
 </p>
 </details>
 
 ---
 
-### `~>skip`
+### `/skip`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -412,18 +267,21 @@ This command will shuffle the current queue.<br>
 This command skips the current song if 50% or more of the people in the Voice-Chat vote for it. *People with DJ permissions can skip immediately*.
 
 **Requirements:**<br>
-* This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge) to skip immediately.
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
+**Option(s):**<br>
+* `Force`: Optional. Whether to skip vote. Requires [**DJ** or **Admin** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+
 **Example(s):**<br>
-* `~>skip`
+* `/skip`
+* `/skip force:True`
 
 </p>
 </details>
 
 ---
 
-### `~>stop`
+### `/stop`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -434,36 +292,30 @@ This command makes Mantaro leave the Voice-Chat and empties the queue if 50% or 
 * This command requires either [**Admin** or **DJ** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge) to stop immediately.
 * This command requires you to be connected to the same Voice-Chat as Mantaro.
 
-**Alias(es):**<br>
-* `leave`
-
 **Example(s):**<br>
-* `~>stop`
+* `/stop`
 
 </p>
 </details>
 
 ---
 
-### 💰 `~>volume <number>`
+### 💰 `/volume`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-This command sets the volume to the percentage specified (1-100).<br>
-
-**Subcommand(s):**<br>
-* `check`: This will show the current volume.
+This command lets you check the current volume, as well as set the volume to the percentage specified (1-100).<br>
 
 **Requirements:**<br>
 * [**This is a Mantaro premium only feature**](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks).
 
-**Alias(es):**<br>
-* `vol`
+**Option(s):**<br>
+* `Volume`: Optional. The volume to use. Values are 4-100. Leave empty to check current volume.
 
 **Example(s):**<br>
-* `~>volume 10`
-* `~>volume check`
+* `/volume`
+* `/volume volume:25`
 
 </p>
 </details>
@@ -473,416 +325,202 @@ This command sets the volume to the percentage specified (1-100).<br>
 
 # 👋 Action Commands
 
-### `~>bite <@mention>`
+### `/action`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-Bite someone on the server.
+A bunch of action commands that didn't fit into a separate command
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Subcommand(s):**<br>
+* `teehee`:  Tease someone on the server.
+* `bite`: Bite someone on the server.
+* `lick`:  Lick someone on the server. ~~kinky~~
+* `nuzzle`: Nuzzle someone on the server.
+* `smile`: Smile at someone on the server.
+* `highfive`: High-five someone on the server.
+* `stare`: Stare at someone on the server.
+* `blush`: Blushes at someone on the server.
+* `nom`: Nom someone or something.
+* `holdhands`: Hold someones hand.
+* `bloodsuck`: Suck someone's blood on the server.
+* `meow`: Meow at something or someone.
+* `facedesk`: Smash your head on a desk I guess?
+* `lewd`: Call something or someone lewd.
 
-**Example(s):**<br>
-* `~>bite @Kodehawa#3457`
-
-</p>
-</details>
-
----
-### `~>bloodsuck <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Suck someone's blood on the server.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>bloodsuck @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>blush <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Blushes at someone on the server.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: Required on some subcommands, optional on others. The user on which you want to perform an action
+* `Extra`: Optional, available only on certain subcommands. Extra users to which you want to perform an action.
 
 **Example(s):**<br>
-* `~>blush @Kodehawa#3457`
+* `/action teehee user:@Kodehawa#3457`
+* `/action bite user:@Kodehawa#3457`
+* `/action nuzzle user:@Kodehawa#3457`
+* `/action holdhands user:@Kodehawa#3457`
+* `/action nom user:@Kodehawa#3457`
+* `/action stare user:@Kodehawa#3457`
+* `/action smile user:@Kodehawa#3457`
+* `/action facedesk`
 
 </p>
 </details>
 
 ---
 
-### `~>cuddle <@mention>`
+### `/cuddle`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
-Cuddle someone on the server
+Cuddle someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to cuddle.
+* `Extra`: Optional. Extra users you wish to cuddle.
 
 **Example(s):**<br>
-* `~>cuddle @Kodehawa#3457`
+* `/cuddle user:@Kodehawa#3457`
+* `/cuddle user:@Kodehawa#3457 extra:@Mantaro Patreon#0569 `
 
 </p>
 </details>
 
 ---
 
-### `~>facedesk`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Smash your head on a desk i guess?
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>facedesk`
-
-</p>
-</details>
-
----
-
-### `~>highfive <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Highfive someone on the server.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>highfive @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>holdhands <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Hold someones hand.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>holdhands @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>hug <@mention>`
+### `/hug`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Hug someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to hug.
+* `Extra`: Optional. Extra users you wish to hug.
 
 **Example(s):**<br>
-* `~>hug @Kodehawa#3457`
+* `/hug user:@Kodehawa#3457`
+* `/hug user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>kiss <@mention>`
+### `/kiss`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Kiss someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to kiss.
+* `Extra`: Optional. Extra users you wish to kiss.
 
 **Example(s):**<br>
-* `~>kiss @Kodehawa#3457`
+* `/kiss user:@Kodehawa#3457`
+* `/kiss user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>lewd {@mention}`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Call something or someone lewd.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>lewd`
-* `~>lewd @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>lick <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Lick someone ~~kinky~~.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>lick @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>meow {@mention}`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Meow at something or someone.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>meow`
-* `~>meow @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>nom {@mention}`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Nom someone or something.
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>nom`
-* `~>nom @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>nuzzle <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Nuzzle someone on the server
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>nuzzle @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>pat <@mention>`
+### `/pat`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Pat someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to pat.
+* `Extra`: Optional. Extra users you wish to pat.
 
 **Example(s):**<br>
-* `~>pat @Kodehawa#3457`
+* `/pat user:@Kodehawa#3457`
+* `/pat user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>poke <@mention>`
+### `/poke`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Poke someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to poke.
+* `Extra`: Optional. Extra users you wish to poke.
 
 **Example(s):**<br>
-* `~>poke @Kodehawa#3457`
+* `/poke user:@Kodehawa#3457`
+* `/poke user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>pout <@mention>`
+### `/pout`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Pout at someone on the server
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to pout.
+* `Extra`: Optional. Extra users you wish to pout.
 
 **Example(s):**<br>
-* `~>pout @Kodehawa#3457`
+* `/pout user:@Kodehawa#3457`
+* `/pout user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>slap <@mention>`
+### `/slap`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Slap someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to slap.
+* `Extra`: Optional. Extra users you wish to slap.
 
 **Example(s):**<br>
-* `~>slap @Kodehawa#3457`
+* `/slap user:@Kodehawa#3457`
+* `/slap user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
 
 ---
 
-### `~>smile <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Smile at someone on the server
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>smile @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>stare <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Stare at someone on the server
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>stare @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>teehee <@mention>`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Tease someone on the server
-
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
-
-**Example(s):**<br>
-* `~>teehee @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>tickle <@mention>`
+### `/tickle`
 <details><summary>Click here for more details</summary>
 <p>
 
 **Description:**<br>
 Tickle someone on the server.
 
-**Requirement(s):**<br>
-* This command requires [**Embed** permissions](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation#basic-knowledge).
+**Option(s):**
+* `User`: **Required**. The user you want to tickle.
+* `Extra`: Optional. Extra users you wish to tickle.
 
 **Example(s):**<br>
-* `~>tickle @Kodehawa#3457`
-
-</p>
-</details>
-
----
-
-### `~>tsundere`
-<details><summary>Click here for more details</summary>
-<p>
-
-**Description:**<br>
-Deny that you are cute ~~like Lars~~.
-
-**Requirement(s):**<br>
-* This command does not have any specific requirements.
-
-**Example(s):**<br>
-* `~>tsundere`
+* `/tickle user:@Kodehawa#3457`
+* `/tickle user:@Kodehawa#3457 extra:@Mantaro Patreon#0569`
 
 </p>
 </details>
@@ -920,7 +558,7 @@ Shows a list of your own badges or a list of the badges from the given user. A f
 
 ---
 
-### 🏆 `~>balance {@mention/username/user tag}`
+### `~>balance {@mention/username/user tag}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -944,7 +582,7 @@ Returns your current amount of money or the amount of money of the person that w
 
 ---
 
-### 🏆 `~>buy {amount/all/quarter/half} <item>`
+### `~>buy {amount/all/quarter/half} <item>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -993,7 +631,7 @@ Different wrenches have different amounts of items they can cast at the same tim
 
 ---
 
-### 🏆 `~>chop`
+### `~>chop`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1012,7 +650,7 @@ Use one of your axes to chop down trees.
 
 ---
 
-### 🏆 `~>daily {@mention/-check}`
+### `~>daily {@mention/-check}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1072,7 +710,7 @@ Attend the single life again.
 
 ---
 
-### 🏆 `~>dump {amount} <item>`
+### `~>dump {amount} <item>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1093,7 +731,7 @@ Allows you to dump an item from your inventory. Using `allof` will dump all the 
 
 ---
 
-### 🏆 `~>equip <item>`
+### `~>equip <item>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1112,7 +750,7 @@ Allows you to equip an item (Picks, Rods or Axes).
 
 ---
 
-### 🏆 `~>fish`
+### `~>fish`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1131,7 +769,7 @@ Catch fish using one of your fishing rods.
 
 ---
 
-### 🏆 `~>gamble <all/half/quarter/amount/percentage>`
+### `~>gamble <all/half/quarter/amount/percentage>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1153,7 +791,7 @@ Gamble your credits for possible profit. The current max of credits you can gamb
 
 ---
 
-### 🏆 `~>inventory {@mention/username/tag/nickname} {-info/-calculate}`
+### `~>inventory {@mention/username/tag/nickname} {-info/-calculate}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1220,7 +858,7 @@ Transfer one of your items to someone else.
 
 ---
 
-### 🏆 `~>leaderboard {money/rep/lvl/streak/claim/slots/gamble}`
+### `~>leaderboard {money/rep/lvl/streak/claim/slots/gamble}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1278,7 +916,7 @@ Allows you to check your level or the level of someone else.
 
 ---
 
-### 🏆 `~>loot`
+### `~>loot`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1296,7 +934,7 @@ Loot the chat for possible credits and items. Some items are only obtained via l
 
 ---
 
-### 🏆 `~>market {sell/buy/dump} {amount/all/quarter/half} {item name/emoji}`
+### `~>market {sell/buy/dump} {amount/all/quarter/half} {item name/emoji}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1369,7 +1007,7 @@ Marry someone. The person you marry also appears on your profile.
 
 ---
 
-### 🏆 `~>mine`
+### `~>mine`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1388,7 +1026,7 @@ Use one of your pickaxes to mine minerals.
 
 ---
 
-### 🏆 `~>opencrate {crate name}`
+### `~>opencrate {crate name}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1448,7 +1086,7 @@ Allows you to buy a pet so that you can take care of it. A pet will also help yo
 
 ---
 
-### 🏆 `~>profile {mention/username/tag/nickname}`
+### `~>profile {mention/username/tag/nickname}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1489,7 +1127,7 @@ Look at your own or the given person's profile.
 
 ---
 
-### 🏆 `~>rep <mention/username/user tag>`
+### `~>rep <mention/username/user tag>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1563,7 +1201,7 @@ Allows you to salvage broken items. If a wrench isn't specified Mantaro will att
 
 ---
 
-### 🏆 `~>sell {amount/all/allof} <item>`
+### `~>sell {amount/all/allof} <item>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1644,7 +1282,7 @@ Transfer someone money. You can transfer a max of 500,000 credits, and you canno
 
 ---
 
-### 🏆 `~>unequip <pick/rod/axe>`
+### `~>unequip <pick/rod/axe>`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1664,7 +1302,7 @@ Allows you to unequip previously equipped items. Depending on how damaged the it
 
 ---
 
-### 🏆 `~>useitem <item> {-amount <amount>}`
+### `~>useitem <item> {-amount <amount>}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1730,7 +1368,7 @@ Manage your waifus. Using the command on its own (no subcommands) will show you 
 
 # 🕹️ Game Commands
 
-### 🏆 `~>game <game> {mention(s)/role(s)}`
+### `~>game <game> {mention(s)/role(s)}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -1760,7 +1398,7 @@ Starts a guessing game of either Pokemon, anime characters or guessing the numbe
 
 ---
 
-### 🏆 `~>trivia {mention(s)/role(s)} {easy/medium/hard}`
+### `~>trivia {mention(s)/role(s)} {easy/medium/hard}`
 <details><summary>Click here for more details</summary>
 <p>
 
@@ -2707,7 +2345,7 @@ Set/Remove your own birthday or show everyone with a birthday this month. The da
 
 **Requirements:**<br>
 * The `remove` subcommand requires you to have already set a birthday.
-* The `list` and `month` subcommand require users to use the `allowserver` subcommand to show them. This is due to a [recent discord limitation](https://github.com/Mantaro/MantaroBot/wiki/Changes-to-the-birthday-announcement-system).
+* The `list` and `month` subcommand require users to use the `allowserver` subcommand to show them.
 * The `denyserver` subcommand requires you to have already allowed yourself in a server.
 
 **Example(s):**<br>
@@ -2748,7 +2386,7 @@ Create a poll with options. The person that created the poll can cancel it by ty
 <p>
 
 **Description:**<br>
-Creates a custom command. For further info check our [Custom Commands Guide](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands).
+Creates a custom command. For further info check our [Custom Commands Guide](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101).
 
 **Subcommand(s):**<br>
 * `remove/rm <name>`: This will delete the specified custom command.

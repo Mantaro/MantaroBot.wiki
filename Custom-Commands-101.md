@@ -69,7 +69,7 @@ For more info on iam roles please check [here](https://github.com/Mantaro/Mantar
 ## What is new with this in v3?
 The syntax has changed from `embed:<json>` to `@{embed;<json>}`.
 
-Additionally you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi. You will need to add ``v3:`` before any of the command's contents for this to work as in this example:
+Additionally, you can now use embeds and normal text at once. For instance `This is text @{embed;title:"Hi"}` would both display the text "This is a text" and the embed with the title Hi. You will need to add ``v3:`` before any of the command's contents for this to work as in this example:
 
 ![](https://i.imgur.com/VGwGhwl.png)
 

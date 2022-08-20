@@ -2,10 +2,10 @@
 The Birthday Announcer is a function in Mantaro that allows her to send a birthday message to celebrate someone's birthday. Mantaro will send a message in the specified channel for each user and will provide them with the specified birthday role for that day.
 
 ## Important commands
-*   `~>birthday <date>` Allows you to specify your birthday (dd-mm format).
-*   `~>opts birthday enable <channel name> <role name>` Allows you to setup the Birthday Announcer.
+*   `/birthday set date:<dd-MM>` Allows you to specify your birthday (dd-mm format).
+*   `~>opts birthday enable <channel name> <role name>` Allows you to set up the Birthday Announcer.
 *   `~>opts birthday message set <message>` Allows you to set a Custom Birthday Message.
-*   `~>birthday allowserver` Allows your birthday to be announced in the server you use this command on.
+*   `/birthday allowserver` Allows your birthday to be announced in the server you use this command on.
 
 ## Other/Extra commands
 *   `~>opts birthday disable` Removes the Birthday Announcer.
@@ -18,7 +18,7 @@ The Birthday Announcer is a function in Mantaro that allows her to send a birthd
 *   You cannot add someone else's birthday for them. Every user needs to add their own birthday themselves.
 *   The list of users to announce each day is cached every 24 hours. Meaning that any changes to ones birthday will not be reflected until after the cache happens.
 *   Since changes are not reflected until after the cache happens, this also means that if a birthday is added before the actual day then it won't be announced. For example, if your birthday was June 6th and you add it on June 5th it will not be announced since it was not cached.
-*   **Users need to use `~>birthday allowserver` if they want their birthday announced. If they don't use the command it will not be announced.**
+*   **Users need to use `/birthday allowserver` if they want their birthday announced. If they don't use the command it will not be announced.**
 *   Birthdays are announced at midnight America/Chicago time. **This is a global setting and cannot be changed.**
 
 # How do I enable the Birthday Announcer?

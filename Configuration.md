@@ -38,7 +38,7 @@ Please note that the role you provide in the birthday announcer commands is **no
 
 ## Welcome and Leave messages
 These include all the things you need for Welcome and Leave messages, you can also use any of [these](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers#modifiers-for-welcomeleave-messages) in them. They also support embedded messages
-check the [custom command documentation.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands) for that.
+check the [custom command documentation.](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101) for that.
 For a detailed tutorial click [here](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
 
 | Type                                                                    | Command                                                                                    | Preview                                         |

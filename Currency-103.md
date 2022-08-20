@@ -26,20 +26,20 @@ Some tools allow you as well to get items you were not able to get before. As we
 Before you start casting items you will need a new tool, a wrench. As with the previous tools, wrenches have different tiers. Different tiers are needed to cast different items, so you will need them eventually.\
 Wrenches are different from other tools in that you don't need to equip them. Instead, you specify the wrench you want to use when you cast something.
 
-| Name           | Icon                                                                                       |
+|      Name      |                                            Icon                                            |
 |:--------------:|:------------------------------------------------------------------------------------------:|
-| Wrench         | <img src="https://discordapp.com/assets/eed642a423f5147c48ad395310a3d797.svg" width="64"/> |
+|     Wrench     | <img src="https://discordapp.com/assets/eed642a423f5147c48ad395310a3d797.svg" width="64"/> |
 
 For now go to market and get yourself a few of the default wrenches.
 
-You need to equip your wrench with the `~>equip` command, just like you equip your pick, rod or axe.
+You need to equip your wrench with the `/equip` command, just like you equip your pick, rod or axe.
 
 Casting is the main way in which you will be getting these new tools. You can start by viewing a list of all castable items with `~>cast list`. Check out the items and look at the recipes and prices of each of them.\
-To cast the item you can use `~>cast <item>`. For example, `~>cast comet gem`.
+To cast the item you can use `/cast item item:<name>`. For example, `/cast item item:Comet Gem`.
 
 ![](https://i.imgur.com/HBAvCxH.png)
 
-If you have a better wrench than the default one (which you can cast) you can also equip it to cast Items for cheaper as well as multiple items at once. To cast multiple items at once, put the amount before the item name (For example, `~>cast 5 star pickaxe`).
+If you have a better wrench than the default one (which you can cast) you can also equip it to cast Items for cheaper as well as multiple items at once. To cast multiple items at once, put the amount before the item name (For example, `/cast item item:Star Pickaxe amount:5`).
 
 
 As we mentioned before, remember that if your dust level is too high you won't be able to cast. We explain how to clean your dust a bit further on the Potions section.
@@ -48,15 +48,15 @@ If you don't know how to get an item then take a look at our [Item Documentation
 ## Repairing
 Sometimes when your tool breaks you will get a broken version back. With the repair command you can repair your broken tool to use it once again. Just as with cast, you will need a wrench to use this command.
 However, the default wrench from the market won't be enough, so cast yourself a better wrench before repairing.\
-First off, check out the list of repairable items and their recipes with `~>repair list`.
-You need to equip your wrench with the `~>equip` command, just like you equip your pick, rod or axe. If you have one equipped, you don't need to worry.
+First off, check out the list of repairable items and their recipes with `/repair list`.
+You need to equip your wrench with the `/equip` command, just like you equip your pick, rod or axe. If you have one equipped, you don't need to worry.
 
-After you found the recipe to repair your broken tool you can use `~>repair <name of the broken item>`
+After you found the recipe to repair your broken tool you can use `/repair item item:<name>`
 
 ## Salvaging
 Sometimes you don't want to spend resources repairing a tool, or you simply don't have them. In those cases you might want to consider salvaging your tool.
-When you salvage a tool you randomly get back one of its components. First off, check out the list of salvageable items and their possible drops with `~>salvage list`.\
-To salvage an item you can use `~>salvage <name of broken item>`. You can use any wrench tier to salvage items. Remember to have it equipped.
+When you salvage a tool you randomly get back one of its components. First off, check out the list of salvageable items and their possible drops with `/salvage list`.\
+To salvage an item you can use `/salvage item item:<name>`. You can use any wrench tier to salvage items. Remember to have it equipped.
 
 # Usable items - Where to start
 By now you may be wondering if all these items you are collecting have any use at all, and the answer to that is: yes, some of them do.
@@ -64,44 +64,44 @@ A full list of the items with actual uses (minus the ones needed for recipes) ca
 However, in this page we won't cover all the usable items, only a few of them.
 
 ## Potions
-While not all the items we will cover here are "potions", they fall under the same category. First off, use `~>useitem list` to see the items used in the `useitem` command.
-All the items we'll list here are used with `~>useitem <name of item>`. You can use several items at once with `~>useitem <name of item> -amount <amount>`.
+While not all the items we will cover here are "potions", they fall under the same category. First off, use `/use list` to see the items used in the `use` command.
+All the items we'll list here are used with `/use item item:<name>`. You can use several items at once with `~>use item item:<name> amount:<amount>`.
 
-| Name                       | Icon                                                                                              |  Use/Description                                                                                                                        |
-|:--------------------------:|:-------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------------:|
-| Haste Potion               | <img src="https://discordapp.com/assets/bbaf8d037b3f9be9c44f45dd8c6c0156.svg" width="64"/>        |  Allows you to collect more stuff from currency commands for 2 sessions.                                                                |
-| Milky Potion               | <img src="https://discordapp.com/assets/70de7399b20bad71f868ca5161d140d3.svg" width="64"/>        |  Clears all potion effects.                                                                                                             |
-| Energy Beverage            | <img src="https://discordapp.com/assets/600365a75232f047561f91e816ff1961.svg" width="64"/>        |  Makes a tool lose less durability per swing. Lasts 3 sessions.                                                                         |
-| Mop                        | <img src="https://discordapp.com/assets/ba5be176ff3630e7bd154623ebac6522.svg" width="64"/>        |  A delightful way to clean all the dust you have around. I bet there's a lot of it.                                                     |
-| Waifu Pill                 | <img src="https://discordapp.com/assets/d84e76e52edde463aa106a30db7d4908.svg" width="64"/>        |  Gives you a significant advantage on mine and fish if one of your waifus is valued at over 20,000. Lasts 3 sessions.                   |
-| Fishing Bait               | <img src="https://discordapp.com/assets/370f5af37229902609dec50690ec5f99.svg" width="64"/>        |  Gives you a higher chance of catching fish.                                                                                            |
+|      Name       |                                            Icon                                            |                                                            Use/Description                                                             |
+|:---------------:|:------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|
+|  Haste Potion   | <img src="https://discordapp.com/assets/bbaf8d037b3f9be9c44f45dd8c6c0156.svg" width="64"/> |                                Allows you to collect more stuff from currency commands for 2 sessions.                                 |
+|  Milky Potion   | <img src="https://discordapp.com/assets/70de7399b20bad71f868ca5161d140d3.svg" width="64"/> |                                                       Clears all potion effects.                                                       |
+| Energy Beverage | <img src="https://discordapp.com/assets/600365a75232f047561f91e816ff1961.svg" width="64"/> |                                     Makes a tool lose less durability per swing. Lasts 3 sessions.                                     |
+|       Mop       | <img src="https://discordapp.com/assets/ba5be176ff3630e7bd154623ebac6522.svg" width="64"/> |                           A delightful way to clean all the dust you have around. I bet there's a lot of it.                           |
+|   Waifu Pill    | <img src="https://discordapp.com/assets/d84e76e52edde463aa106a30db7d4908.svg" width="64"/> |          Gives you a significant advantage on mine and fish if one of your waifus is valued at over 20,000. Lasts 3 sessions.          |
+|  Fishing Bait   | <img src="https://discordapp.com/assets/370f5af37229902609dec50690ec5f99.svg" width="64"/> |                                              Gives you a higher chance of catching fish.                                               |
 
 *For potions that affect drop rates: These will affect the drop rate of all items minus Sparkle Fragments. 
 
 ## Crates
-If you were lucky (or if you have [Premium](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks) and used `~>dailycrate`) then you might have already found a Crate.
+If you were lucky (or if you have [Premium](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks) and used `/dailycrate`) then you might have already found a Crate.
 Crates are rare drops from some currency commands. When you open them you will get random items depending on the type of crate you open. To open a Crate first your need to buy a Crate Key from the market.
-After that you can use `~>opencrate <name of crate>` to open the Crate. If you are still having trouble, go to our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation#crate-items) you can find a section with all the Crate types and their specific commands. 
+After that you can use `/opencrate crate:<name of crate>` to open the Crate. If you are still having trouble, go to our [Item Documentation page](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation#crate-items) you can find a section with all the Crate types and their specific commands. 
 
 # Credits - More money commands
 You are probably wondering if there are any other ways of getting credits aside from the ones you have already learned, and yes, there are.
 In this section we'll try to teach you a few other commands that may be useful on getting more credits. Some are relatively safe, and some are more on the risky side. 
 
-## Itemtransfer/Transfer
+## Transferitems/Transfer
 Chances are, unless you are alone in a server with a bot, there are other people in the server with you.
 In those cases you can work together with friends, trade items and/or credits with them to reach your goals.\
-To transfer items you can use `~>itemtransfer <mention> <item name> {amount}`.
+To transfer items you can use `/transferitems user:<mention> item:<name> amount:{amount}`.
 
 ![](https://i.imgur.com/t1mgh3y.png)
 
-To transfer credits you can use `~>transfer <mention> <money>`.
+To transfer credits you can use `/transfer user:<mention> money:<amount>`.
 
 ![](https://i.imgur.com/mnUI1nZ.png)
 
 **Note on the Transfer command:**\
 Due to a previous iteration of the currency system that had several bugs, credits became heavily inflated. People were abusing this, and we had to introduce a transfer tax.
 Not long ago from the time of writing this (November 27, 2020) we performed a Currency reset to try to fix this issue. However, people still found ways to abuse the systems we have.
-For this reason, we decided to leave in the credit tax. As well, we made it so you **cannot** transfer credits to or from a new Discord account.
+For this reason, we decided to leave in the credit tax. As well, we made it so that you **cannot** transfer credits to or from a new Discord account.
 We also limited the max amount of credits you can transfer to 500,000 and increased considerably the ratelimit of the Transfer command.
 
 While these measures may disappear or be changed in the future, we feel the need to explain why they are there in the first place. We thank everyone for their understanding. 
@@ -138,20 +138,20 @@ You then get 4-5 attempts to guess either their full name, or their first name. 
 
 ## Gamble
 Gamble is arguably the best for making fast money however it does come with a risk. **The odds are not in your favor**\
-You can initiate a gamble by using `~>gamble <amount>`. The minimum amount is 100 credits, and the maximum is 10,000 credits. You can also type "all", "half" or "quarter" for the respective amount of your total credits (Assuming it falls in the range of credits given before).\
+You can initiate a gamble by using `/gamble amount:<amount>`. The minimum amount is 100 credits, and the maximum is 10,000 credits. You can also type "all", "half" or "quarter" for the respective amount of your total credits (Assuming it falls in the range of credits given before).\
 With a bit of luck you get to keep what you bet and win some extra credits, if you are out of luck you lose it all.\
 
 ## Slots
 Slot is very similar to gamble however it has a higher chance of winning at the cost of a lower reward.\
-You can roll the slots using `~>slots <amount>`. The minimum amount is 25 credits, and the maximum is 50,000 credits.\
+You can roll the slots using `/slots credits:<amount>`. The minimum amount is 25 credits, and the maximum is 50,000 credits.\
 You can also make use of slot tickets which you can buy from the market. You can however not combine tickets with credits and vice versa.
-Tickets can be used by issuing the command like so: `~>slots -useticket` or `~>slots -useticket -amount X` for multiple.
+Tickets can be used by issuing the command like so: `/slots useticket:True` or `~>slots useticket:True ticketamount:<amount>` for multiple.
 
 # More - A few other commands
 This section is to mention a few commands that are part of the currency system, but do not give credits or items.
 
 ## Reputation
-Reputation is basically just a number that you can be proud of. Every 12 hours you can give someone 1 reputation point using `~>rep <mention/name>`. You cannot give reputation to yourself.\
+Reputation is basically just a number that you can be proud of. Every 12 hours you can give someone 1 reputation point using `/reputation user:<mention>`. You cannot give reputation to yourself.\
 Your reputation counter does not affect you in most situations. It can serve as bragging rights, or to get you ranked on our leaderboards (which we'll cover later). 
 You can check your reputation on your profile.
 
@@ -161,27 +161,27 @@ You can check your reputation on your profile.
 While using Mantaro's currency you may stumble across the fact that you have earned badges.
 Badges essentially are achievements. Some are easy to get, some a hard to get.
 Some even are tied to riddles, and you won't know how to get them based on other people's badge list.\
-To check your badges use `~>badges`.
+To check your badges use `/badges show`.
 For more information regarding badges you can click [here](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation).
 
 ![](https://i.imgur.com/zSG2oRs.png)
 
 ## Marry
 The marry command allows you to marry another user. To do so, you will first need to own 2 Rings.
-Then, simply type `~>marry <mention>`. After that, the user you are marrying has to accept your marriage.\
+Then, simply type `/marry user user:<mention>`. After that, the user you are marrying has to accept your marriage.
 
 ![](https://i.imgur.com/xy6PGAC.png)
 
 Once you are married, you can set both a Marry House and a Marry Car.
-To set the Marry House you need to have a House on your inventory to set. Then, simply use `~>marry buyhouse <name of your house>`.
+To set the Marry House you need to have a House on your inventory to set. Then, simply use `/marry house name:<name of your house>`.
 
 ![](https://i.imgur.com/4uMUOjM.png)
 
-To set the Marry Car you need to have a Car on your inventory to set. Then, simply use `~>marry buycar <name of your house>`.
+To set the Marry Car you need to have a Car on your inventory to set. Then, simply use `/marry car name:<name of your car>`.
 
 ![](https://i.imgur.com/GMXVuje.png)
 
-You may also end your marriage by typing `~>divorce`.
+You may also end your marriage by typing `/divorce`.
 
 ![](https://i.imgur.com/Or5K0bY.png)
 
