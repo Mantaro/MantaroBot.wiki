@@ -1,1 +1,1 @@
-Copyright 2016-2022 [David Rubio Escares / Kodehawa](https://github.com/Kodehawa). Wiki maintained by [@Haxiz](https://github.com/Haxiz), majority written by [@MrLar](https://github.com/MrLar).
+Copyright 2016-2022 [David Rubio Escares / Kodehawa](https://github.com/Kodehawa). We have moved to <https://www.mantaro.site/mantaro-wiki/>!
