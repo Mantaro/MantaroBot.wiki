@@ -1,32 +1,24 @@
-## Welcome to the Mantaro's wiki!
-
-Currently, the wiki pages are up-to-date with the following Mantaro version: **7.0.0**. WORK IN PROGRESS
-
-I hope you like your time with the bot, in this page you'll find quite a lot of information in regards on how to use Mantaro and her features. \
-Use the links below to navigate to the section you would like to know more of. There's also a sidebar with links you can poke around.
-
-If you need any further help, you can join https://support.mantaro.site and ask in the #support server (on Discord).
-
-To get to the help command, use `/help`.
+# **Mantaro's wiki has moved to <https://www.mantaro.site/mantaro-wiki/>!**
+Below are links to important sections in the new wiki.
 
 ## Basics
-#### [Terms of Service](https://github.com/Mantaro/MantaroBot/wiki/Terms-of-Service)
-#### [Commands](https://github.com/Mantaro/MantaroBot/wiki/Command-reference-and-documentation)
-#### [Premium Perks](https://github.com/Mantaro/MantaroBot/wiki/Premium-Perks)
-#### [FAQ](https://github.com/Mantaro/MantaroBot/wiki/FAQ)
+#### [Terms of Service](https://www.mantaro.site/mantaro-wiki/legal/terms-of-service)
+#### [Commands](https://www.mantaro.site/mantaro-wiki/commands/permissions)
+#### [Premium Perks](https://www.mantaro.site/mantaro-wiki/basics/premium-perks)
+#### [FAQ](https://www.mantaro.site/mantaro-wiki/basics/FAQ)
 
 ## Configuration
-#### [Server Config](https://github.com/Mantaro/MantaroBot/wiki/Configuration)
-#### [Welcome/Leave Message Config](https://github.com/Mantaro/MantaroBot/wiki/Welcome-and-Leave-Messages-tutorial)
-#### [Birthday 101](https://github.com/Mantaro/MantaroBot/wiki/Birthday-101)
+#### [Server Config](https://www.mantaro.site/mantaro-wiki/basics/server-configuration)
+#### [Welcome/Leave Message Config](https://www.mantaro.site/mantaro-wiki/guides/welcome-and-leave-messages)
+#### [Birthday 101](https://www.mantaro.site/mantaro-wiki/guides/birthday-announcer)
 
 ## Custom Commands
-#### [Custom commands 101](https://github.com/Mantaro/MantaroBot/wiki/Custom-Commands-101)
-#### [Custom commands Modifiers](https://github.com/Mantaro/MantaroBot/wiki/Custom-Command-Modifiers)
+#### [Custom commands 101](https://www.mantaro.site/mantaro-wiki/guides/custom-commands)
+#### [Custom commands Modifiers](https://www.mantaro.site/mantaro-wiki/guides/modifiers)
 
 ## Currency
-#### [101 / Documentation / Tutorial](https://github.com/Mantaro/MantaroBot/wiki/Currency-101)
-#### [Badges](https://github.com/Mantaro/MantaroBot/wiki/Badge-reference-and-documentation)
-#### [Full Item Documentation](https://github.com/Mantaro/MantaroBot/wiki/Item-Documentation)
+#### [101 / Documentation / Tutorial](https://www.mantaro.site/mantaro-wiki/currency/101)
+#### [Badges](https://www.mantaro.site/mantaro-wiki/currency/badges)
+#### [Full Item Documentation](https://www.mantaro.site/mantaro-wiki/currency/items)
 
-See you and I hope you enjoy Mantaro!
+See you there and I hope you enjoy Mantaro!
